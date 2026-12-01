@@ -7,86 +7,68 @@ from compute import DATA, grade, load, result_for
 
 AWARDS = {
     "dlffl": {
-        "ownerOfWeek": "Scott Reisert",
-        "worstOwner": "Doug Fields",
-        "startOfWeek": "Scott Howard",
-        "sitOfWeek": "Geoff Cavender",
-        "wasteOfWeek": "Adam Calvelage",
+        "ownerOfWeek": "Spencer Lentz",
+        "worstOwner": "Ryan Reed",
+        "startOfWeek": "Doug Fields",
+        "sitOfWeek": "Kent Frenger",
+        "wasteOfWeek": "Scott Howard",
     },
     "foh": {
-        "ownerOfWeek": "Matt Davis",
-        "worstOwner": "Michael Turner",
-        "startOfWeek": "Michael Smith",
-        "sitOfWeek": "Billy Norton",
-        "wasteOfWeek": "Spencer Lentz",
+        "ownerOfWeek": "Bob Dorsch",
+        "worstOwner": "Aaron Jezioro",
+        "startOfWeek": "Spencer Lentz",
+        "sitOfWeek": "Eric Olson",
+        "wasteOfWeek": "Aron Rogers",
     },
 }
+
+def _h2h(w, l): return {"type": "h2h", "winner": w, "loser": l, "week": 13}
+def _pl(o, p, v): return {"type": "playerAtLeast", "owner": o, "week": 13, "player": p, "value": v}
 
 NEW = {
     "dlffl": [
-        ("Spencer Lentz", "C.J. Stroud starts for Spencer Lentz in Week 12.",
-         12, {"type": "startsPlayer", "owner": "Spencer Lentz", "week": 12, "player": "C.J. Stroud"}),
-        ("dennis couture", "DA beats Spencer Lentz.",
-         12, {"type": "h2h", "winner": "dennis couture", "loser": "Spencer Lentz", "week": 12}),
-        ("Kent Frenger", "Kent Frenger beats Adam Hershberger.",
-         12, {"type": "h2h", "winner": "Kent Frenger", "loser": "Adam Hershberger", "week": 12}),
-        ("Adam Hershberger", "Trevor Lawrence clears 20 for Adam Hershberger.",
-         12, {"type": "playerAtLeast", "owner": "Adam Hershberger", "week": 12, "player": "Trevor Lawrence", "value": 20}),
-        ("Scott Howard", "Scott Howard beats Geoff Cavender.",
-         12, {"type": "h2h", "winner": "Scott Howard", "loser": "Geoff Cavender", "week": 12}),
-        ("Geoff Cavender", "George Pickens clears 15 for Geoff Cavender.",
-         12, {"type": "playerAtLeast", "owner": "Geoff Cavender", "week": 12, "player": "George Pickens", "value": 15}),
-        ("Scott Reisert", "Scott Reisert beats Adam Calvelage.",
-         12, {"type": "h2h", "winner": "Scott Reisert", "loser": "Adam Calvelage", "week": 12}),
-        ("Adam Calvelage", "Jonah Coleman clears 15 for Adam Calvelage.",
-         12, {"type": "playerAtLeast", "owner": "Adam Calvelage", "week": 12, "player": "Jonah Coleman", "value": 15}),
-        ("Casey Couture", "Casey Couture beats Ryan Reed.",
-         12, {"type": "h2h", "winner": "Casey Couture", "loser": "Ryan Reed", "week": 12}),
-        ("Ryan Reed", "Ryan Reed scores 95 or more in Week 12.",
-         12, {"type": "scoreAtLeast", "owner": "Ryan Reed", "week": 12, "value": 95}),
-        ("Beth Couture", "Mama Beth beats Doug Fields.",
-         12, {"type": "h2h", "winner": "Beth Couture", "loser": "Doug Fields", "week": 12}),
-        ("Doug Fields", "Doug Fields scores 90 or more in Week 12.",
-         12, {"type": "scoreAtLeast", "owner": "Doug Fields", "week": 12, "value": 90}),
+        ("Spencer Lentz", "Jaxon Smith-Njigba clears 20 for Spencer Lentz.", 13, _pl("Spencer Lentz", "Jaxon Smith-Njigba", 20)),
+        ("Adam Calvelage", "Adam Calvelage beats Spencer Lentz.", 13, _h2h("Adam Calvelage", "Spencer Lentz")),
+        ("Kent Frenger", "Ja'Marr Chase clears 15 for Kent Frenger.", 13, _pl("Kent Frenger", "Ja'Marr Chase", 15)),
+        ("Scott Reisert", "Scott Reisert beats Kent Frenger.", 13, _h2h("Scott Reisert", "Kent Frenger")),
+        ("Geoff Cavender", "Geoff Cavender beats Adam Hershberger.", 13, _h2h("Geoff Cavender", "Adam Hershberger")),
+        ("Adam Hershberger", "Adam Hershberger leaves under 15 on his bench in Week 13.",
+         13, {"type": "benchUnder", "owner": "Adam Hershberger", "week": 13, "value": 15}),
+        ("Scott Howard", "Scott Howard beats Casey Couture.", 13, _h2h("Scott Howard", "Casey Couture")),
+        ("Casey Couture", "D'Andre Swift clears 15 for Casey Couture.", 13, _pl("Casey Couture", "D'Andre Swift", 15)),
+        ("Ryan Reed", "Bryce Young clears 15 for Ryan Reed.", 13, _pl("Ryan Reed", "Bryce Young", 15)),
+        ("Doug Fields", "Doug Fields beats Ryan Reed.", 13, _h2h("Doug Fields", "Ryan Reed")),
+        ("dennis couture", "Josh Allen clears 20 for DA.", 13, _pl("dennis couture", "Josh Allen", 20)),
+        ("Beth Couture", "Mama Beth beats DA.", 13, _h2h("Beth Couture", "dennis couture")),
     ],
     "foh": [
-        ("Michael Turner", "Michael Turner clears 80 in Week 12.",
-         12, {"type": "scoreAtLeast", "owner": "Michael Turner", "week": 12, "value": 80}),
-        ("Aron Rogers", "Aron Rogers beats Michael Turner.",
-         12, {"type": "h2h", "winner": "Aron Rogers", "loser": "Michael Turner", "week": 12}),
-        ("Matt Davis", "Matt Davis beats Michael Smith.",
-         12, {"type": "h2h", "winner": "Matt Davis", "loser": "Michael Smith", "week": 12}),
-        ("Michael Smith", "Dak Prescott clears 25 again for Michael Smith.",
-         12, {"type": "playerAtLeast", "owner": "Michael Smith", "week": 12, "player": "Dak Prescott", "value": 25}),
-        ("Rahul Pahuja", "Rahul Pahuja beats Bob Dorsch.",
-         12, {"type": "h2h", "winner": "Rahul Pahuja", "loser": "Bob Dorsch", "week": 12}),
-        ("Bob Dorsch", "Bob Dorsch scores 100 or more in Week 12.",
-         12, {"type": "scoreAtLeast", "owner": "Bob Dorsch", "week": 12, "value": 100}),
-        ("Eric Olson", "Josh Allen clears 20 for Eric Olson.",
-         12, {"type": "playerAtLeast", "owner": "Eric Olson", "week": 12, "player": "Josh Allen", "value": 20}),
-        ("Billy Norton", "Ladd McConkey starts for Billy Norton in Week 12.",
-         12, {"type": "startsPlayer", "owner": "Billy Norton", "week": 12, "player": "Ladd McConkey"}),
-        ("Aaron Jezioro", "Brock Purdy clears 20 again for Aaron Jezioro.",
-         12, {"type": "playerAtLeast", "owner": "Aaron Jezioro", "week": 12, "player": "Brock Purdy", "value": 20}),
-        ("Spencer Lentz", "Spencer Lentz leaves under ten on his bench in Week 12.",
-         12, {"type": "benchUnder", "owner": "Spencer Lentz", "week": 12, "value": 10}),
-        ("Ryan Kelly", "Ryan Kelly clears 100 on his bye.",
-         12, {"type": "scoreAtLeast", "owner": "Ryan Kelly", "week": 12, "value": 100}),
+        ("Michael Turner", "Jayden Daniels clears 20 for Michael Turner on the bye.", 13, _pl("Michael Turner", "Jayden Daniels", 20)),
+        ("Ryan Kelly", "Ryan Kelly beats Aaron Jezioro.", 13, _h2h("Ryan Kelly", "Aaron Jezioro")),
+        ("Aaron Jezioro", "Rome Odunze starts for Aaron Jezioro in Week 13.",
+         13, {"type": "startsPlayer", "owner": "Aaron Jezioro", "week": 13, "player": "Rome Odunze"}),
+        ("Aron Rogers", "Aron Rogers beats Billy Norton.", 13, _h2h("Aron Rogers", "Billy Norton")),
+        ("Billy Norton", "James Cook III clears 15 for Billy Norton.", 13, _pl("Billy Norton", "James Cook III", 15)),
+        ("Michael Smith", "Michael Smith beats Spencer Lentz.", 13, _h2h("Michael Smith", "Spencer Lentz")),
+        ("Spencer Lentz", "Patrick Mahomes clears 15 for Spencer Lentz.", 13, _pl("Spencer Lentz", "Patrick Mahomes", 15)),
+        ("Rahul Pahuja", "Rahul Pahuja beats Eric Olson.", 13, _h2h("Rahul Pahuja", "Eric Olson")),
+        ("Eric Olson", "Trey McBride clears 12 for Eric Olson.", 13, _pl("Eric Olson", "Trey McBride", 12)),
+        ("Matt Davis", "Jahmyr Gibbs clears 20 for Matt Davis.", 13, _pl("Matt Davis", "Jahmyr Gibbs", 20)),
+        ("Bob Dorsch", "Bob Dorsch beats Matt Davis.", 13, _h2h("Bob Dorsch", "Matt Davis")),
     ],
 }
 
-UPDATED = "2026-11-24"
+UPDATED = "2026-12-01"
 
 NOTE = {
     "dlffl": (
-        "Week 11 published 2026-11-24. Boomer went 4 and 8 and is 50 and 70 on the season. Boomer runs at full heat. "
+        "Week 12 published 2026-12-01. Boomer went 5 and 7 and is 55 and 77 on the season. Boomer runs at full heat. "
         "THE RACE (gen2/race.py, FantasyPros playoff and title odds) runs after the Scoreboard through the playoff cut. "
         "No series line on the cards and no Owner Spotlight (both pulled after Week 8). Mama Beth is never the headline, "
         "Worst Owner or a jab target. Grade every call that resolves at the TOP of the next issue, right or wrong, "
         "before anything else, then make a new call on every team at the bottom."
     ),
     "foh": (
-        "Week 11 published 2026-11-24. Boomer went 8 and 3 and is 53 and 56 on the season. THE RACE (gen2/race.py, "
+        "Week 12 published 2026-12-01. Boomer went 5 and 6 and is 58 and 62 on the season. THE RACE (gen2/race.py, "
         "FantasyPros playoff and title odds) runs after the Scoreboard through the playoff cut. No series line on the "
         "cards and no Owner Spotlight (both pulled after Week 8). Grade every call that resolves at the TOP of the next "
         "issue, right or wrong, before anything else, then make a new call on every team at the bottom."
@@ -95,7 +77,7 @@ NOTE = {
 
 
 def run(league):
-    facts = load(f"{league}_wk{os.environ.get('WEEK', '11')}_facts.json")
+    facts = load(f"{league}_wk{os.environ.get('WEEK', '12')}_facts.json")
     season = load(f"{league}_season.json")
     wk = facts["week"]
 

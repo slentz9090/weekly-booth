@@ -14,29 +14,29 @@ from compute import DATA, load
 DOCS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "docs")
 SITE = "https://slentz9090.github.io/weekly-booth"
 
-WK = int(os.environ.get("WEEK", "11"))
+WK = int(os.environ.get("WEEK", "12"))
 
 HEAD = {
     "dlffl": {
         "league": "Dewart Lake FFL",
-        "headline": "DA Scored 70.96, Lost By 48, And Still Holds The Last Playoff Spot. By 1.88 Points.",
+        "headline": "Kent Frenger Lost By 7.92. The Tight End On His Bench Scored 15.80. So Did The One He Cut.",
         "accent": "var(--gold)",
         "meta": "12 teams · snake · 0.5 PPR",
-        "note": ("Owner of the Week: Scott Reisert, 119.22 with a perfect lineup. "
-                 "Worst Owner: Doug Fields, 64.90, a week after 131.06."),
-        "date": "November 24, 2026",
-        "sub": "Six games, THE RACE with three weeks left, five pieces of hardware, the Bench Ledger, and twelve calls graded in public.",
+        "note": ("Owner of the Week: Spencer Lentz, 193.24. "
+                 "Worst Owner: Ryan Reed, 64.50."),
+        "date": "December 1, 2026",
+        "sub": "Six games, THE RACE with two weeks left, five pieces of hardware, the Bench Ledger, and twelve calls graded in public.",
     },
     "foh": {
         "league": "Friends of Herb",
-        "headline": "Michael Turner Started Three Players On Their Bye, Scored 54.06, And Left 35 Points On His Bench.",
+        "headline": "Bob Dorsch Scored 201.30, The Most This League Has On Record, Left 36 More On His Bench, And Was Eliminated The Same Week.",
         "accent": "var(--blue)",
         "indexAccent": "var(--gold)",
         "meta": "11 teams · auction · 0.5 PPR",
-        "note": ("Owner of the Week: Matt Davis, 146.20 with a perfect lineup. Worst Owner: "
-                 "Michael Turner, 54.06, with three starters on the bye."),
-        "date": "November 24, 2026",
-        "sub": "Five games, a bye, THE RACE with three weeks left, the Freiermuth Memorial Rule, and eleven calls graded in public.",
+        "note": ("Owner of the Week: Bob Dorsch, 201.30, the highest score on record. Worst Owner: "
+                 "Aaron Jezioro, 61.02, with a tight end in his lineup who did not play."),
+        "date": "December 1, 2026",
+        "sub": "Five games, a bye, THE RACE with two weeks left, the Freiermuth Rule, and eleven calls graded in public.",
     },
 }
 
@@ -50,43 +50,51 @@ EXTRA_CARDS = {
 }
 
 TEASERS = {
-    "dlffl": """Week 11 Booth is up.
+    "dlffl": """Week 12 Booth is up.
 
-DA scored 70.96. Lost by 48. Still holds the last playoff spot. By 1.88 points.
+Kent lost by 7.92. The tight end on his bench scored 15.80. So did the one he cut.
 
-Calvelage finally beat Kent. Took six tries and he left 22.94 on the bench doing it.
+Five teams at 6 and 6. Two weeks left.
 
-Doug Fields: 131 last week. 64.90 this week.
+Reisert took the last playoff spot from DA. Gibbs scored 50.70.
 
-Hershberger started the two backs he benched last week. They went from 44 to 15.
+Doug Fields: 131, then 64.90, then 149.84.
 
-Cavender had no quarterback, grabbed one off the wire, and scored 140.
+Casey is 6 and 6. Nobody knows how.
 
-Boomer bet Stroud would clear 20 for Spencer. Spencer grabbed Herbert instead and got 22.44. Stroud scored 20.46 on the bench. Boomer was right about the player and still lost.
+Howard won his fourth straight with 35 points on the bench.
 
-Boomer went 4 and 8 and is picking DA over Spencer this week.
+Hershberger benched a 30.50 and won anyway.
 
-{site}/dlffl/week-11.html
+Best waiver move of the week: Mama Beth.
+
+Spencer scored 193 and still benched a defense that scored 26.
+
+Boomer picked DA. DA lost by 96.90. Boomer went 5 and 7 and is picking Calvelage this week.
+
+{site}/dlffl/week-12.html
 """,
-    "foh": """Week 11 Booth is up.
+    "foh": """Week 12 Booth is up.
 
-Turner started three guys who were on their bye. Scored 54.06. Left Breece Hall and Aaron Rodgers on the bench with 35 between them.
+Dorsch scored 201.30. Highest score this league has on record. He left 36 more on the bench. He was eliminated the same week.
 
-Davis won by 75 with a perfect lineup.
+Davis beat Smith for the eighth straight time. Perfect lineup. Three in a row.
 
-Dak has scored 90 for Smith in two weeks. Smith is 7 and 3 and has a losing record against the league.
+Three teams at 8 and 3. Two weeks left.
 
-Pahuja set a perfect lineup and lost.
+Jezioro started a tight end who did not play. Second week in a row.
 
-Dorsch made seven moves and scored 69. He cut the Texans defense. Davis picked it up. It scored 13.
+Olson won with Josh Allen at 3.54.
 
-Norton won with 88 and 18 points of McConkey on his bench.
+Turner started two running backs who did not play. He has the bye this week.
 
-Spencer started a defense that scored zero. The one on his bench scored 14.
+Rahul lost by 90. He plays Olson Sunday and has to win.
 
-Four teams at 7 and 3. Boomer went 8 and 3.
+Spencer got 7.36 points from his quarterback, his tight end and a receiver. Combined.
 
-{site}/foh/week-11.html
+Boomer went 5 and 6.
+
+{site}/foh/week-12.html
 """,
 }
 

@@ -21,21 +21,21 @@ TX = "#e6eaf0"
 MUT = "#9aa4b2"
 
 CARDS = {
-    "dlffl-week-11.png": {
+    "dlffl-week-12.png": {
         "league": "Dewart Lake FFL",
-        "week": "Week 11 · 2026",
+        "week": "Week 12 · 2026",
         "accent": GOLD,
-        "headline": "DA Scored 70.96, Lost By 48, And Still Holds The Last Playoff Spot. By 1.88 Points.",
-        "owner": "Owner of the Week · Scott Reisert, 119.22",
-        "worst": "Worst Owner · Doug Fields, 64.90",
+        "headline": "Kent Frenger Lost By 7.92. The Tight End On His Bench Scored 15.80. So Did The One He Cut.",
+        "owner": "Owner of the Week · Spencer Lentz, 193.24",
+        "worst": "Worst Owner · Ryan Reed, 64.50",
     },
-    "foh-week-11.png": {
+    "foh-week-12.png": {
         "league": "Friends of Herb",
-        "week": "Week 11 · 2026",
+        "week": "Week 12 · 2026",
         "accent": BLUE,
-        "headline": "Michael Turner Started Three Players On Their Bye, Scored 54.06, And Left 35 Points On His Bench.",
-        "owner": "Owner of the Week · Matt Davis, 146.20",
-        "worst": "Worst Owner · Michael Turner, 54.06",
+        "headline": "Bob Dorsch Scored 201.30, The Most This League Has On Record, Left 36 More On His Bench, And Was Eliminated The Same Week.",
+        "owner": "Owner of the Week · Bob Dorsch, 201.30",
+        "worst": "Worst Owner · Aaron Jezioro, 61.02",
     },
 }
 
