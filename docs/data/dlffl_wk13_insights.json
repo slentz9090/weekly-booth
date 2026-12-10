@@ -1,0 +1,2098 @@
+{
+ "league": "dlffl",
+ "week": 13,
+ "tiers": {
+  "HEADLINE": 2,
+  "PROMOTE": 4,
+  "SUPPORT": 34,
+  "SUPPRESS": 43
+ },
+ "insights": [
+  {
+   "kind": "bust",
+   "owners": [
+    "Adam Calvelage"
+   ],
+   "value": -22.33,
+   "z": -2.05,
+   "tier": "HEADLINE",
+   "direction": "low",
+   "rarity": "the league sees this about once every 4 seasons",
+   "plain": "Jayden Daniels was projected 22.7 and gave Adam Calvelage 0.40, the 3rd-worst miss by a projected 10-point starter in 7,935 since 2018.",
+   "baseline": "7,935 starts projected 10+",
+   "scope": "since 2018",
+   "player": "Jayden Daniels",
+   "unitsPerWeek": 65.6,
+   "zUnit": -3.42,
+   "duplicate": false
+  },
+  {
+   "kind": "points_left",
+   "owners": [
+    "Geoff Cavender"
+   ],
+   "value": 63.38,
+   "z": 1.7,
+   "tier": "HEADLINE",
+   "direction": "high",
+   "rarity": "the league sees this about 1 week in 22",
+   "plain": "Geoff Cavender left 63.38 on the bench, the 6th-most in 1,453 team-weeks since 2018.",
+   "baseline": "1,453 team-weeks",
+   "scope": "since 2018",
+   "unitsPerWeek": 12,
+   "zUnit": 2.67,
+   "duplicate": false
+  },
+  {
+   "kind": "low_score_in_a_win",
+   "owners": [
+    "Scott Howard",
+    "Casey Couture"
+   ],
+   "value": 80.42,
+   "z": 1.31,
+   "tier": "PROMOTE",
+   "direction": "high",
+   "rarity": "the league sees this about 1 week in 11",
+   "plain": "Scott Howard won with 80.42, the 25th-fewest points in a win in 1,466 games since 2009.",
+   "baseline": "1,466 winning scores",
+   "scope": "since 2009",
+   "unitsPerWeek": 6,
+   "zUnit": 2.13,
+   "duplicate": false
+  },
+  {
+   "kind": "points_left",
+   "owners": [
+    "Adam Hershberger"
+   ],
+   "value": 49.4,
+   "z": 1.14,
+   "tier": "PROMOTE",
+   "direction": "high",
+   "rarity": "the league sees this about 1 week in 8",
+   "plain": "Adam Hershberger left 49.40 on the bench, the 17th-most in 1,453 team-weeks since 2018.",
+   "baseline": "1,453 team-weeks",
+   "scope": "since 2018",
+   "unitsPerWeek": 12,
+   "zUnit": 2.28,
+   "duplicate": false
+  },
+  {
+   "kind": "nail_biter",
+   "owners": [
+    "Beth Couture",
+    "Dennis Couture"
+   ],
+   "value": 1.3199999999999932,
+   "z": 1.06,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "the league sees this about 1 week in 7",
+   "plain": "Mama Beth beat DA by 1.32, the 38th-closest game in 1,468 since 2009.",
+   "baseline": "1,468 margins",
+   "scope": "since 2009",
+   "unitsPerWeek": 6,
+   "zUnit": 1.95,
+   "duplicate": false
+  },
+  {
+   "kind": "benched_the_win",
+   "owners": [
+    "Geoff Cavender"
+   ],
+   "value": 26.8,
+   "z": 0.99,
+   "tier": "PROMOTE",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Geoff Cavender lost by 36.58 with 63.38 on the bench (started George Pickens for 3.8, benched Carnell Tate for 31.7).",
+   "baseline": "losses where the bench held the margin",
+   "scope": "since 2018",
+   "decisive": false,
+   "unitsPerWeek": 12,
+   "zUnit": 2.18,
+   "duplicate": true
+  },
+  {
+   "kind": "bust",
+   "owners": [
+    "Spencer Lentz"
+   ],
+   "value": -18.18,
+   "z": -0.89,
+   "tier": "PROMOTE",
+   "direction": "low",
+   "rarity": "ordinary",
+   "plain": "Jaxon Smith-Njigba was projected 22.4 and gave Spencer Lentz 4.20, the 26th-worst miss by a projected 10-point starter in 7,935 since 2018.",
+   "baseline": "7,935 starts projected 10+",
+   "scope": "since 2018",
+   "player": "Jaxon Smith-Njigba",
+   "unitsPerWeek": 65.6,
+   "zUnit": -2.73,
+   "duplicate": false
+  },
+  {
+   "kind": "score_vs_league_all_time",
+   "owners": [
+    "Casey Couture"
+   ],
+   "value": 61.46,
+   "z": -0.75,
+   "tier": "PROMOTE",
+   "direction": "low",
+   "rarity": "ordinary",
+   "plain": "Casey Couture's 61.46 is the 62nd-lowest score in 2,935 team-weeks since 2009.",
+   "baseline": "2,935 single-week scores",
+   "scope": "since 2009",
+   "rankHigh": 2874,
+   "rankLow": 62,
+   "unitsPerWeek": 12,
+   "zUnit": -2.03,
+   "duplicate": false
+  },
+  {
+   "kind": "score_vs_league_all_time",
+   "owners": [
+    "Geoff Cavender"
+   ],
+   "value": 63.48,
+   "z": -0.6,
+   "tier": "SUPPORT",
+   "direction": "low",
+   "rarity": "ordinary",
+   "plain": "Geoff Cavender's 63.48 is the 77th-lowest score in 2,935 team-weeks since 2009.",
+   "baseline": "2,935 single-week scores",
+   "scope": "since 2009",
+   "rankHigh": 2859,
+   "rankLow": 77,
+   "unitsPerWeek": 12,
+   "zUnit": -1.94,
+   "duplicate": false
+  },
+  {
+   "kind": "score_vs_own_career",
+   "owners": [
+    "Casey Couture"
+   ],
+   "value": 61.46,
+   "z": -0.57,
+   "tier": "SUPPORT",
+   "direction": "low",
+   "rarity": "ordinary",
+   "plain": "Casey Couture scored 61.46, the 2nd-worst game of 259 in a career since 2009.",
+   "baseline": "own career mean 114.1, n=258",
+   "scope": "since 2009",
+   "rankHigh": 258,
+   "rankLow": 2,
+   "games": 259,
+   "unitsPerWeek": 12,
+   "zUnit": -1.92,
+   "duplicate": true
+  },
+  {
+   "kind": "score_vs_own_career",
+   "owners": [
+    "Geoff Cavender"
+   ],
+   "value": 63.48,
+   "z": -0.39,
+   "tier": "SUPPORT",
+   "direction": "low",
+   "rarity": "ordinary",
+   "plain": "Geoff Cavender scored 63.48, the 3rd-worst game of 41 in a career since 2009.",
+   "baseline": "own career mean 103.5, n=40",
+   "scope": "since 2009",
+   "rankHigh": 39,
+   "rankLow": 3,
+   "games": 41,
+   "unitsPerWeek": 12,
+   "zUnit": -1.81,
+   "duplicate": true
+  },
+  {
+   "kind": "bench_bomb",
+   "owners": [
+    "Adam Calvelage"
+   ],
+   "value": 32.32,
+   "z": 0.34,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Adam Calvelage left Brock Purdy on the bench for 32.32, the 56th-most points by one benched player in 7,063 since 2018.",
+   "baseline": "7,063 bench player-weeks",
+   "scope": "since 2018",
+   "player": "Brock Purdy",
+   "unitsPerWeek": 58.4,
+   "zUnit": 2.42,
+   "duplicate": false
+  },
+  {
+   "kind": "season_luck",
+   "owners": [
+    "Beth Couture"
+   ],
+   "value": -2.18,
+   "z": -0.27,
+   "tier": "SUPPORT",
+   "direction": "low",
+   "rarity": "ordinary",
+   "plain": "Mama Beth is 1-11 with an all-play record of 35-97: 2.2 wins unlucky so far.",
+   "baseline": "all-play expected wins",
+   "scope": "2026 season",
+   "unitsPerWeek": 12,
+   "zUnit": -1.74,
+   "duplicate": false
+  },
+  {
+   "kind": "bench_bomb",
+   "owners": [
+    "Geoff Cavender"
+   ],
+   "value": 31.7,
+   "z": 0.24,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Geoff Cavender left Carnell Tate on the bench for 31.70, the 64th-most points by one benched player in 7,063 since 2018.",
+   "baseline": "7,063 bench player-weeks",
+   "scope": "since 2018",
+   "player": "Carnell Tate",
+   "unitsPerWeek": 58.4,
+   "zUnit": 2.37,
+   "duplicate": false
+  },
+  {
+   "kind": "benched_the_win",
+   "owners": [
+    "Dennis Couture"
+   ],
+   "value": 15.48,
+   "z": 0.13,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "DA lost by 1.32 with 16.80 on the bench (started Kyren Williams for 2, benched Aaron Jones Sr. for 15.8).",
+   "baseline": "losses where the bench held the margin",
+   "scope": "since 2018",
+   "decisive": true,
+   "unitsPerWeek": 12,
+   "zUnit": 1.66,
+   "duplicate": false
+  },
+  {
+   "kind": "lifetime_series",
+   "owners": [
+    "Beth Couture",
+    "Dennis Couture"
+   ],
+   "value": "18-11",
+   "z": 0.11,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Mama Beth leads DA 18-11 all time (since 2009). By coin flip that lopsided a series is about 1 in 4.",
+   "baseline": "50/50 coin flip",
+   "scope": "since 2009",
+   "games": 29,
+   "unitsPerWeek": 6,
+   "zUnit": 1.3,
+   "duplicate": false
+  },
+  {
+   "kind": "high_score_in_a_loss",
+   "owners": [
+    "Dennis Couture",
+    "Beth Couture"
+   ],
+   "value": 120.18,
+   "z": 0.05,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "DA lost with 120.18, the 153rd-most points in a loss in 1,466 games since 2009.",
+   "baseline": "1,466 losing scores",
+   "scope": "since 2009",
+   "unitsPerWeek": 6,
+   "zUnit": 1.26,
+   "duplicate": true
+  },
+  {
+   "kind": "score_vs_own_career",
+   "owners": [
+    "Spencer Lentz"
+   ],
+   "value": 76.72,
+   "z": -0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Spencer Lentz scored 76.72, the 9th-worst game of 257 in a career since 2009.",
+   "baseline": "own career mean 119.3, n=256",
+   "scope": "since 2009",
+   "rankHigh": 249,
+   "rankLow": 9,
+   "games": 257,
+   "unitsPerWeek": 12,
+   "zUnit": -1.53,
+   "duplicate": false
+  },
+  {
+   "kind": "score_vs_league_all_time",
+   "owners": [
+    "Spencer Lentz"
+   ],
+   "value": 76.72,
+   "z": -0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Spencer Lentz's 76.72 is the 272nd-lowest score in 2,935 team-weeks since 2009.",
+   "baseline": "2,935 single-week scores",
+   "scope": "since 2009",
+   "rankHigh": 2663,
+   "rankLow": 272,
+   "unitsPerWeek": 12,
+   "zUnit": -1.33,
+   "duplicate": true
+  },
+  {
+   "kind": "score_vs_own_career",
+   "owners": [
+    "Dennis Couture"
+   ],
+   "value": 120.18,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "DA scored 120.18, the 68th-best game of 260 in a career since 2009.",
+   "baseline": "own career mean 104.5, n=259",
+   "scope": "since 2009",
+   "rankHigh": 68,
+   "rankLow": 193,
+   "games": 260,
+   "unitsPerWeek": 12,
+   "zUnit": 0.65,
+   "duplicate": false
+  },
+  {
+   "kind": "score_vs_league_all_time",
+   "owners": [
+    "Dennis Couture"
+   ],
+   "value": 120.18,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "DA's 120.18 is the 932nd-highest score in 2,935 team-weeks since 2009.",
+   "baseline": "2,935 single-week scores",
+   "scope": "since 2009",
+   "rankHigh": 932,
+   "rankLow": 2003,
+   "unitsPerWeek": 12,
+   "zUnit": 0.48,
+   "duplicate": true
+  },
+  {
+   "kind": "score_vs_own_career",
+   "owners": [
+    "Kent Frenger"
+   ],
+   "value": 119.66,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Kent Frenger scored 119.66, the 101st-best game of 273 in a career since 2009.",
+   "baseline": "own career mean 112.9, n=272",
+   "scope": "since 2009",
+   "rankHigh": 101,
+   "rankLow": 173,
+   "games": 273,
+   "unitsPerWeek": 12,
+   "zUnit": 0.28,
+   "duplicate": false
+  },
+  {
+   "kind": "score_vs_league_all_time",
+   "owners": [
+    "Kent Frenger"
+   ],
+   "value": 119.66,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Kent Frenger's 119.66 is the 956th-highest score in 2,935 team-weeks since 2009.",
+   "baseline": "2,935 single-week scores",
+   "scope": "since 2009",
+   "rankHigh": 956,
+   "rankLow": 1980,
+   "unitsPerWeek": 12,
+   "zUnit": 0.45,
+   "duplicate": true
+  },
+  {
+   "kind": "score_vs_own_career",
+   "owners": [
+    "Beth Couture"
+   ],
+   "value": 121.5,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Mama Beth scored 121.50, the 74th-best game of 227 in a career since 2009.",
+   "baseline": "own career mean 111.0, n=226",
+   "scope": "since 2009",
+   "rankHigh": 74,
+   "rankLow": 154,
+   "games": 227,
+   "unitsPerWeek": 12,
+   "zUnit": 0.43,
+   "duplicate": false
+  },
+  {
+   "kind": "score_vs_league_all_time",
+   "owners": [
+    "Beth Couture"
+   ],
+   "value": 121.5,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Mama Beth's 121.50 is the 872nd-highest score in 2,935 team-weeks since 2009.",
+   "baseline": "2,935 single-week scores",
+   "scope": "since 2009",
+   "rankHigh": 872,
+   "rankLow": 2063,
+   "unitsPerWeek": 12,
+   "zUnit": 0.53,
+   "duplicate": true
+  },
+  {
+   "kind": "score_vs_own_career",
+   "owners": [
+    "Adam Calvelage"
+   ],
+   "value": 96.6,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Adam Calvelage scored 96.60, the 31st-worst game of 69 in a career since 2009.",
+   "baseline": "own career mean 101.1, n=68",
+   "scope": "since 2009",
+   "rankHigh": 39,
+   "rankLow": 31,
+   "games": 69,
+   "unitsPerWeek": 12,
+   "zUnit": -0.2,
+   "duplicate": false
+  },
+  {
+   "kind": "score_vs_league_all_time",
+   "owners": [
+    "Adam Calvelage"
+   ],
+   "value": 96.6,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Adam Calvelage's 96.60 is the 965th-lowest score in 2,935 team-weeks since 2009.",
+   "baseline": "2,935 single-week scores",
+   "scope": "since 2009",
+   "rankHigh": 1971,
+   "rankLow": 965,
+   "unitsPerWeek": 12,
+   "zUnit": -0.44,
+   "duplicate": true
+  },
+  {
+   "kind": "score_vs_own_career",
+   "owners": [
+    "Adam Hershberger"
+   ],
+   "value": 100.06,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Adam Hershberger scored 100.06, the 60th-worst game of 125 in a career since 2009.",
+   "baseline": "own career mean 105.2, n=124",
+   "scope": "since 2009",
+   "rankHigh": 65,
+   "rankLow": 60,
+   "games": 125,
+   "unitsPerWeek": 12,
+   "zUnit": -0.21,
+   "duplicate": false
+  },
+  {
+   "kind": "score_vs_league_all_time",
+   "owners": [
+    "Adam Hershberger"
+   ],
+   "value": 100.06,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Adam Hershberger's 100.06 is the 1135th-lowest score in 2,935 team-weeks since 2009.",
+   "baseline": "2,935 single-week scores",
+   "scope": "since 2009",
+   "rankHigh": 1799,
+   "rankLow": 1135,
+   "unitsPerWeek": 12,
+   "zUnit": -0.29,
+   "duplicate": true
+  },
+  {
+   "kind": "score_vs_own_career",
+   "owners": [
+    "Scott Howard"
+   ],
+   "value": 80.42,
+   "z": -0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Scott Howard scored 80.42, the 14th-worst game of 109 in a career since 2009.",
+   "baseline": "own career mean 107.5, n=108",
+   "scope": "since 2009",
+   "rankHigh": 96,
+   "rankLow": 14,
+   "games": 109,
+   "unitsPerWeek": 12,
+   "zUnit": -1.1,
+   "duplicate": false
+  },
+  {
+   "kind": "score_vs_league_all_time",
+   "owners": [
+    "Scott Howard"
+   ],
+   "value": 80.42,
+   "z": -0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Scott Howard's 80.42 is the 374th-lowest score in 2,935 team-weeks since 2009.",
+   "baseline": "2,935 single-week scores",
+   "scope": "since 2009",
+   "rankHigh": 2562,
+   "rankLow": 374,
+   "unitsPerWeek": 12,
+   "zUnit": -1.14,
+   "duplicate": true
+  },
+  {
+   "kind": "score_vs_own_career",
+   "owners": [
+    "Scott Reisert"
+   ],
+   "value": 102.82,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Scott Reisert scored 102.82, the 31st-worst game of 69 in a career since 2009.",
+   "baseline": "own career mean 107.3, n=68",
+   "scope": "since 2009",
+   "rankHigh": 38,
+   "rankLow": 31,
+   "games": 69,
+   "unitsPerWeek": 12,
+   "zUnit": -0.19,
+   "duplicate": false
+  },
+  {
+   "kind": "score_vs_league_all_time",
+   "owners": [
+    "Scott Reisert"
+   ],
+   "value": 102.82,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Scott Reisert's 102.82 is the 1256th-lowest score in 2,935 team-weeks since 2009.",
+   "baseline": "2,935 single-week scores",
+   "scope": "since 2009",
+   "rankHigh": 1678,
+   "rankLow": 1256,
+   "unitsPerWeek": 12,
+   "zUnit": -0.18,
+   "duplicate": true
+  },
+  {
+   "kind": "score_vs_own_career",
+   "owners": [
+    "Doug Fields"
+   ],
+   "value": 121.64,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Doug Fields scored 121.64, the 50th-best game of 135 in a career since 2009.",
+   "baseline": "own career mean 113.2, n=134",
+   "scope": "since 2009",
+   "rankHigh": 50,
+   "rankLow": 86,
+   "games": 135,
+   "unitsPerWeek": 12,
+   "zUnit": 0.33,
+   "duplicate": false
+  },
+  {
+   "kind": "score_vs_league_all_time",
+   "owners": [
+    "Doug Fields"
+   ],
+   "value": 121.64,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Doug Fields's 121.64 is the 866th-highest score in 2,935 team-weeks since 2009.",
+   "baseline": "2,935 single-week scores",
+   "scope": "since 2009",
+   "rankHigh": 866,
+   "rankLow": 2069,
+   "unitsPerWeek": 12,
+   "zUnit": 0.54,
+   "duplicate": true
+  },
+  {
+   "kind": "score_vs_own_career",
+   "owners": [
+    "Ryan Reed"
+   ],
+   "value": 75.22,
+   "z": -0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Ryan Reed scored 75.22, the 16th-worst game of 88 in a career since 2009.",
+   "baseline": "own career mean 102.4, n=87",
+   "scope": "since 2009",
+   "rankHigh": 73,
+   "rankLow": 16,
+   "games": 88,
+   "unitsPerWeek": 12,
+   "zUnit": -1.11,
+   "duplicate": false
+  },
+  {
+   "kind": "score_vs_league_all_time",
+   "owners": [
+    "Ryan Reed"
+   ],
+   "value": 75.22,
+   "z": -0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Ryan Reed's 75.22 is the 242nd-lowest score in 2,935 team-weeks since 2009.",
+   "baseline": "2,935 single-week scores",
+   "scope": "since 2009",
+   "rankHigh": 2694,
+   "rankLow": 242,
+   "unitsPerWeek": 12,
+   "zUnit": -1.39,
+   "duplicate": true
+  },
+  {
+   "kind": "blowout",
+   "owners": [
+    "Adam Hershberger",
+    "Geoff Cavender"
+   ],
+   "value": 36.580000000000005,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Adam Hershberger beat Geoff Cavender by 36.58, the 420th-biggest margin in 1,468 games since 2009.",
+   "baseline": "1,468 margins",
+   "scope": "since 2009",
+   "unitsPerWeek": 6,
+   "zUnit": 0.57,
+   "duplicate": false
+  },
+  {
+   "kind": "high_score_in_a_loss",
+   "owners": [
+    "Geoff Cavender",
+    "Adam Hershberger"
+   ],
+   "value": 63.48,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Geoff Cavender lost with 63.48, the 1391st-most points in a loss in 1,466 games since 2009.",
+   "baseline": "1,466 losing scores",
+   "scope": "since 2009",
+   "unitsPerWeek": 6,
+   "zUnit": -0.0,
+   "duplicate": true
+  },
+  {
+   "kind": "low_score_in_a_win",
+   "owners": [
+    "Adam Hershberger",
+    "Geoff Cavender"
+   ],
+   "value": 100.06,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Adam Hershberger won with 100.06, the 229th-fewest points in a win in 1,466 games since 2009.",
+   "baseline": "1,466 winning scores",
+   "scope": "since 2009",
+   "unitsPerWeek": 6,
+   "zUnit": 1.01,
+   "duplicate": true
+  },
+  {
+   "kind": "nail_biter",
+   "owners": [
+    "Kent Frenger",
+    "Scott Reisert"
+   ],
+   "value": 16.840000000000003,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Kent Frenger beat Scott Reisert by 16.84, the 555th-closest game in 1,468 since 2009.",
+   "baseline": "1,468 margins",
+   "scope": "since 2009",
+   "unitsPerWeek": 6,
+   "zUnit": 0.31,
+   "duplicate": false
+  },
+  {
+   "kind": "high_score_in_a_loss",
+   "owners": [
+    "Scott Reisert",
+    "Kent Frenger"
+   ],
+   "value": 102.82,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Scott Reisert lost with 102.82, the 498th-most points in a loss in 1,466 games since 2009.",
+   "baseline": "1,466 losing scores",
+   "scope": "since 2009",
+   "unitsPerWeek": 6,
+   "zUnit": 0.41,
+   "duplicate": true
+  },
+  {
+   "kind": "low_score_in_a_win",
+   "owners": [
+    "Kent Frenger",
+    "Scott Reisert"
+   ],
+   "value": 119.66,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Kent Frenger won with 119.66, the 673rd-fewest points in a win in 1,466 games since 2009.",
+   "baseline": "1,466 winning scores",
+   "scope": "since 2009",
+   "unitsPerWeek": 6,
+   "zUnit": 0.1,
+   "duplicate": true
+  },
+  {
+   "kind": "nail_biter",
+   "owners": [
+    "Scott Howard",
+    "Casey Couture"
+   ],
+   "value": 18.96,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Scott Howard beat Casey Couture by 18.96, the 613th-closest game in 1,468 since 2009.",
+   "baseline": "1,468 margins",
+   "scope": "since 2009",
+   "unitsPerWeek": 6,
+   "zUnit": 0.21,
+   "duplicate": true
+  },
+  {
+   "kind": "high_score_in_a_loss",
+   "owners": [
+    "Casey Couture",
+    "Scott Howard"
+   ],
+   "value": 61.46,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Casey Couture lost with 61.46, the 1406th-most points in a loss in 1,466 games since 2009.",
+   "baseline": "1,466 losing scores",
+   "scope": "since 2009",
+   "unitsPerWeek": 6,
+   "zUnit": -0.0,
+   "duplicate": true
+  },
+  {
+   "kind": "lifetime_series",
+   "owners": [
+    "Casey Couture",
+    "Scott Howard"
+   ],
+   "value": "7-4",
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Casey Couture leads Scott Howard 7-4 all time (since 2009). By coin flip that lopsided a series is about 1 in 2.",
+   "baseline": "50/50 coin flip",
+   "scope": "since 2009",
+   "games": 11,
+   "unitsPerWeek": 6,
+   "zUnit": 0.9,
+   "duplicate": false
+  },
+  {
+   "kind": "streak_snapped",
+   "owners": [
+    "Scott Howard",
+    "Casey Couture"
+   ],
+   "value": 3,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Scott Howard beat Casey Couture, snapping Casey Couture's 3-game winning streak in the series (series now 4-7).",
+   "baseline": "coin flip per game",
+   "scope": "since 2009",
+   "unitsPerWeek": 6,
+   "zUnit": 1.15,
+   "duplicate": false
+  },
+  {
+   "kind": "nail_biter",
+   "owners": [
+    "Adam Calvelage",
+    "Spencer Lentz"
+   ],
+   "value": 19.879999999999995,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Adam Calvelage beat Spencer Lentz by 19.88, the 647th-closest game in 1,468 since 2009.",
+   "baseline": "1,468 margins",
+   "scope": "since 2009",
+   "unitsPerWeek": 6,
+   "zUnit": 0.15,
+   "duplicate": false
+  },
+  {
+   "kind": "high_score_in_a_loss",
+   "owners": [
+    "Spencer Lentz",
+    "Adam Calvelage"
+   ],
+   "value": 76.72,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Spencer Lentz lost with 76.72, the 1208th-most points in a loss in 1,466 games since 2009.",
+   "baseline": "1,466 losing scores",
+   "scope": "since 2009",
+   "unitsPerWeek": 6,
+   "zUnit": -0.0,
+   "duplicate": true
+  },
+  {
+   "kind": "low_score_in_a_win",
+   "owners": [
+    "Adam Calvelage",
+    "Spencer Lentz"
+   ],
+   "value": 96.6,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Adam Calvelage won with 96.60, the 167th-fewest points in a win in 1,466 games since 2009.",
+   "baseline": "1,466 winning scores",
+   "scope": "since 2009",
+   "unitsPerWeek": 6,
+   "zUnit": 1.21,
+   "duplicate": true
+  },
+  {
+   "kind": "lifetime_series",
+   "owners": [
+    "Spencer Lentz",
+    "Adam Calvelage"
+   ],
+   "value": "7-4",
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Spencer Lentz leads Adam Calvelage 7-4 all time (since 2009). By coin flip that lopsided a series is about 1 in 2.",
+   "baseline": "50/50 coin flip",
+   "scope": "since 2009",
+   "games": 11,
+   "unitsPerWeek": 6,
+   "zUnit": 0.9,
+   "duplicate": false
+  },
+  {
+   "kind": "active_streak",
+   "owners": [
+    "Adam Calvelage",
+    "Spencer Lentz"
+   ],
+   "value": 3,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Adam Calvelage has now beaten Spencer Lentz 3 straight times.",
+   "baseline": "coin flip per game",
+   "scope": "since 2009",
+   "unitsPerWeek": 6,
+   "zUnit": 1.15,
+   "duplicate": false
+  },
+  {
+   "kind": "blowout",
+   "owners": [
+    "Doug Fields",
+    "Ryan Reed"
+   ],
+   "value": 46.42,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Doug Fields beat Ryan Reed by 46.42, the 272nd-biggest margin in 1,468 games since 2009.",
+   "baseline": "1,468 margins",
+   "scope": "since 2009",
+   "unitsPerWeek": 6,
+   "zUnit": 0.9,
+   "duplicate": false
+  },
+  {
+   "kind": "high_score_in_a_loss",
+   "owners": [
+    "Ryan Reed",
+    "Doug Fields"
+   ],
+   "value": 75.22,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Ryan Reed lost with 75.22, the 1236th-most points in a loss in 1,466 games since 2009.",
+   "baseline": "1,466 losing scores",
+   "scope": "since 2009",
+   "unitsPerWeek": 6,
+   "zUnit": -0.0,
+   "duplicate": true
+  },
+  {
+   "kind": "low_score_in_a_win",
+   "owners": [
+    "Doug Fields",
+    "Ryan Reed"
+   ],
+   "value": 121.64,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Doug Fields won with 121.64, the 737th-fewest points in a win in 1,466 games since 2009.",
+   "baseline": "1,466 winning scores",
+   "scope": "since 2009",
+   "unitsPerWeek": 6,
+   "zUnit": -0.0,
+   "duplicate": true
+  },
+  {
+   "kind": "low_score_in_a_win",
+   "owners": [
+    "Beth Couture",
+    "Dennis Couture"
+   ],
+   "value": 121.5,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Mama Beth won with 121.50, the 732nd-fewest points in a win in 1,466 games since 2009.",
+   "baseline": "1,466 winning scores",
+   "scope": "since 2009",
+   "unitsPerWeek": 6,
+   "zUnit": 0.0,
+   "duplicate": true
+  },
+  {
+   "kind": "season_luck",
+   "owners": [
+    "Dennis Couture"
+   ],
+   "value": -0.64,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "DA is 6-6 with an all-play record of 73-59: 0.6 wins unlucky so far.",
+   "baseline": "all-play expected wins",
+   "scope": "2026 season",
+   "unitsPerWeek": 12,
+   "zUnit": -0.48,
+   "duplicate": false
+  },
+  {
+   "kind": "season_luck",
+   "owners": [
+    "Kent Frenger"
+   ],
+   "value": -1.18,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Kent Frenger is 7-5 with an all-play record of 90-42: 1.2 wins unlucky so far.",
+   "baseline": "all-play expected wins",
+   "scope": "2026 season",
+   "unitsPerWeek": 12,
+   "zUnit": -0.85,
+   "duplicate": false
+  },
+  {
+   "kind": "season_luck",
+   "owners": [
+    "Casey Couture"
+   ],
+   "value": 1.82,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Casey Couture is 6-6 with an all-play record of 46-86: 1.8 wins lucky so far.",
+   "baseline": "all-play expected wins",
+   "scope": "2026 season",
+   "unitsPerWeek": 12,
+   "zUnit": 1.54,
+   "duplicate": false
+  },
+  {
+   "kind": "season_luck",
+   "owners": [
+    "Spencer Lentz"
+   ],
+   "value": -0.09,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Spencer Lentz is 10-2 with an all-play record of 111-21: 0.1 wins unlucky so far.",
+   "baseline": "all-play expected wins",
+   "scope": "2026 season",
+   "unitsPerWeek": 12,
+   "zUnit": -0.08,
+   "duplicate": false
+  },
+  {
+   "kind": "season_luck",
+   "owners": [
+    "Ryan Reed"
+   ],
+   "value": -0.18,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Ryan Reed is 4-8 with an all-play record of 46-86: 0.2 wins unlucky so far.",
+   "baseline": "all-play expected wins",
+   "scope": "2026 season",
+   "unitsPerWeek": 12,
+   "zUnit": -0.13,
+   "duplicate": false
+  },
+  {
+   "kind": "season_luck",
+   "owners": [
+    "Scott Reisert"
+   ],
+   "value": 0.0,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Scott Reisert is 7-5 with an all-play record of 77-55: 0.0 wins unlucky so far.",
+   "baseline": "all-play expected wins",
+   "scope": "2026 season",
+   "unitsPerWeek": 12,
+   "zUnit": 0.0,
+   "duplicate": false
+  },
+  {
+   "kind": "season_luck",
+   "owners": [
+    "Doug Fields"
+   ],
+   "value": 0.82,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Doug Fields is 6-6 with an all-play record of 57-75: 0.8 wins lucky so far.",
+   "baseline": "all-play expected wins",
+   "scope": "2026 season",
+   "unitsPerWeek": 12,
+   "zUnit": 0.56,
+   "duplicate": false
+  },
+  {
+   "kind": "season_luck",
+   "owners": [
+    "Adam Hershberger"
+   ],
+   "value": -0.09,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Adam Hershberger is 5-7 with an all-play record of 56-76: 0.1 wins unlucky so far.",
+   "baseline": "all-play expected wins",
+   "scope": "2026 season",
+   "unitsPerWeek": 12,
+   "zUnit": -0.06,
+   "duplicate": false
+  },
+  {
+   "kind": "season_luck",
+   "owners": [
+    "Geoff Cavender"
+   ],
+   "value": 2.27,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Geoff Cavender is 8-4 with an all-play record of 63-69: 2.3 wins lucky so far.",
+   "baseline": "all-play expected wins",
+   "scope": "2026 season",
+   "unitsPerWeek": 12,
+   "zUnit": 1.47,
+   "duplicate": false
+  },
+  {
+   "kind": "season_luck",
+   "owners": [
+    "Scott Howard"
+   ],
+   "value": -0.91,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Scott Howard is 6-6 with an all-play record of 76-56: 0.9 wins unlucky so far.",
+   "baseline": "all-play expected wins",
+   "scope": "2026 season",
+   "unitsPerWeek": 12,
+   "zUnit": -0.68,
+   "duplicate": false
+  },
+  {
+   "kind": "season_luck",
+   "owners": [
+    "Adam Calvelage"
+   ],
+   "value": 0.36,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Adam Calvelage is 6-6 with an all-play record of 62-70: 0.4 wins lucky so far.",
+   "baseline": "all-play expected wins",
+   "scope": "2026 season",
+   "unitsPerWeek": 12,
+   "zUnit": 0.28,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start",
+   "owners": [
+    "Spencer Lentz"
+   ],
+   "value": 12.2,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Bijan Robinson gave Spencer Lentz 12.20, the 5204th-best start in 13,035 player-weeks since 2018.",
+   "baseline": "13,035 starts",
+   "scope": "since 2018",
+   "player": "Bijan Robinson",
+   "unitsPerWeek": 107.7,
+   "zUnit": 0.26,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start_in_a_loss",
+   "owners": [
+    "Spencer Lentz"
+   ],
+   "value": 12.2,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Spencer Lentz lost anyway with Bijan Robinson putting up 12.20, the 2174th-most by one starter in a loss in 6,511 since 2018.",
+   "baseline": "6,511 starts in losses",
+   "scope": "since 2018",
+   "player": "Bijan Robinson",
+   "unitsPerWeek": 53.8,
+   "zUnit": 0.43,
+   "duplicate": true
+  },
+  {
+   "kind": "bench_bomb",
+   "owners": [
+    "Spencer Lentz"
+   ],
+   "value": 10.7,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Spencer Lentz left Emanuel Wilson on the bench for 10.70, the 1828th-most points by one benched player in 7,063 since 2018.",
+   "baseline": "7,063 bench player-weeks",
+   "scope": "since 2018",
+   "player": "Emanuel Wilson",
+   "unitsPerWeek": 58.4,
+   "zUnit": 0.65,
+   "duplicate": false
+  },
+  {
+   "kind": "points_left",
+   "owners": [
+    "Spencer Lentz"
+   ],
+   "value": 7.5,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Spencer Lentz left 7.50 on the bench, the 923rd-most in 1,453 team-weeks since 2018.",
+   "baseline": "1,453 team-weeks",
+   "scope": "since 2018",
+   "unitsPerWeek": 12,
+   "zUnit": -0.0,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start",
+   "owners": [
+    "Dennis Couture"
+   ],
+   "value": 22.68,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Josh Allen gave DA 22.68, the 1696th-best start in 13,035 player-weeks since 2018.",
+   "baseline": "13,035 starts",
+   "scope": "since 2018",
+   "player": "Josh Allen",
+   "unitsPerWeek": 107.7,
+   "zUnit": 1.13,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start_in_a_loss",
+   "owners": [
+    "Dennis Couture"
+   ],
+   "value": 22.68,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "DA lost anyway with Josh Allen putting up 22.68, the 575th-most by one starter in a loss in 6,511 since 2018.",
+   "baseline": "6,511 starts in losses",
+   "scope": "since 2018",
+   "player": "Josh Allen",
+   "unitsPerWeek": 53.8,
+   "zUnit": 1.35,
+   "duplicate": true
+  },
+  {
+   "kind": "bench_bomb",
+   "owners": [
+    "Dennis Couture"
+   ],
+   "value": 15.8,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "DA left Aaron Jones Sr. on the bench for 15.80, the 978th-most points by one benched player in 7,063 since 2018.",
+   "baseline": "7,063 bench player-weeks",
+   "scope": "since 2018",
+   "player": "Aaron Jones Sr.",
+   "unitsPerWeek": 58.4,
+   "zUnit": 1.09,
+   "duplicate": false
+  },
+  {
+   "kind": "bust",
+   "owners": [
+    "Dennis Couture"
+   ],
+   "value": -12.69,
+   "z": -0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Kyren Williams was projected 14.7 and gave DA 2.00, the 251st-worst miss by a projected 10-point starter in 7,935 since 2018.",
+   "baseline": "7,935 starts projected 10+",
+   "scope": "since 2018",
+   "player": "Kyren Williams",
+   "unitsPerWeek": 65.6,
+   "zUnit": -1.86,
+   "duplicate": false
+  },
+  {
+   "kind": "points_left",
+   "owners": [
+    "Dennis Couture"
+   ],
+   "value": 16.8,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "DA left 16.80 on the bench, the 481st-most in 1,453 team-weeks since 2018.",
+   "baseline": "1,453 team-weeks",
+   "scope": "since 2018",
+   "unitsPerWeek": 12,
+   "zUnit": 0.44,
+   "duplicate": true
+  },
+  {
+   "kind": "top_start",
+   "owners": [
+    "Kent Frenger"
+   ],
+   "value": 26.2,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Ja'Marr Chase gave Kent Frenger 26.20, the 995th-best start in 13,035 player-weeks since 2018.",
+   "baseline": "13,035 starts",
+   "scope": "since 2018",
+   "player": "Ja'Marr Chase",
+   "unitsPerWeek": 107.7,
+   "zUnit": 1.43,
+   "duplicate": false
+  },
+  {
+   "kind": "bench_bomb",
+   "owners": [
+    "Kent Frenger"
+   ],
+   "value": 15.1,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Kent Frenger left RJ Harvey on the bench for 15.10, the 1075th-most points by one benched player in 7,063 since 2018.",
+   "baseline": "7,063 bench player-weeks",
+   "scope": "since 2018",
+   "player": "RJ Harvey",
+   "unitsPerWeek": 58.4,
+   "zUnit": 1.03,
+   "duplicate": false
+  },
+  {
+   "kind": "bust",
+   "owners": [
+    "Kent Frenger"
+   ],
+   "value": -6.63,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "DJ Moore was projected 12.1 and gave Kent Frenger 5.50, the 1959th-worst miss by a projected 10-point starter in 7,935 since 2018.",
+   "baseline": "7,935 starts projected 10+",
+   "scope": "since 2018",
+   "player": "DJ Moore",
+   "unitsPerWeek": 65.6,
+   "zUnit": -0.68,
+   "duplicate": false
+  },
+  {
+   "kind": "points_left",
+   "owners": [
+    "Kent Frenger"
+   ],
+   "value": 4.9,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Kent Frenger left 4.90 on the bench, the 1059th-most in 1,453 team-weeks since 2018.",
+   "baseline": "1,453 team-weeks",
+   "scope": "since 2018",
+   "unitsPerWeek": 12,
+   "zUnit": -0.0,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start",
+   "owners": [
+    "Casey Couture"
+   ],
+   "value": 19.36,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Baker Mayfield gave Casey Couture 19.36, the 2386th-best start in 13,035 player-weeks since 2018.",
+   "baseline": "13,035 starts",
+   "scope": "since 2018",
+   "player": "Baker Mayfield",
+   "unitsPerWeek": 107.7,
+   "zUnit": 0.9,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start_in_a_loss",
+   "owners": [
+    "Casey Couture"
+   ],
+   "value": 19.36,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Casey Couture lost anyway with Baker Mayfield putting up 19.36, the 848th-most by one starter in a loss in 6,511 since 2018.",
+   "baseline": "6,511 starts in losses",
+   "scope": "since 2018",
+   "player": "Baker Mayfield",
+   "unitsPerWeek": 53.8,
+   "zUnit": 1.13,
+   "duplicate": true
+  },
+  {
+   "kind": "bench_bomb",
+   "owners": [
+    "Casey Couture"
+   ],
+   "value": 10.8,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Casey Couture left Pat Freiermuth on the bench for 10.80, the 1806th-most points by one benched player in 7,063 since 2018.",
+   "baseline": "7,063 bench player-weeks",
+   "scope": "since 2018",
+   "player": "Pat Freiermuth",
+   "unitsPerWeek": 58.4,
+   "zUnit": 0.66,
+   "duplicate": false
+  },
+  {
+   "kind": "bust",
+   "owners": [
+    "Casey Couture"
+   ],
+   "value": -10.42,
+   "z": -0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Chris Olave was projected 11.8 and gave Casey Couture 1.40, the 653rd-worst miss by a projected 10-point starter in 7,935 since 2018.",
+   "baseline": "7,935 starts projected 10+",
+   "scope": "since 2018",
+   "player": "Chris Olave",
+   "unitsPerWeek": 65.6,
+   "zUnit": -1.39,
+   "duplicate": false
+  },
+  {
+   "kind": "points_left",
+   "owners": [
+    "Casey Couture"
+   ],
+   "value": 16,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Casey Couture left 16.00 on the bench, the 528th-most in 1,453 team-weeks since 2018.",
+   "baseline": "1,453 team-weeks",
+   "scope": "since 2018",
+   "unitsPerWeek": 12,
+   "zUnit": 0.35,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start",
+   "owners": [
+    "Beth Couture"
+   ],
+   "value": 39.4,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Justin Jefferson gave Mama Beth 39.40, the 109th-best start in 13,035 player-weeks since 2018.",
+   "baseline": "13,035 starts",
+   "scope": "since 2018",
+   "player": "Justin Jefferson",
+   "unitsPerWeek": 107.7,
+   "zUnit": 2.39,
+   "duplicate": false
+  },
+  {
+   "kind": "bench_bomb",
+   "owners": [
+    "Beth Couture"
+   ],
+   "value": 16.2,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Mama Beth left Patrick Mahomes on the bench for 16.20, the 925th-most points by one benched player in 7,063 since 2018.",
+   "baseline": "7,063 bench player-weeks",
+   "scope": "since 2018",
+   "player": "Patrick Mahomes",
+   "unitsPerWeek": 58.4,
+   "zUnit": 1.12,
+   "duplicate": false
+  },
+  {
+   "kind": "bust",
+   "owners": [
+    "Beth Couture"
+   ],
+   "value": -10.14,
+   "z": -0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Chris Rodriguez Jr. was projected 12.8 and gave Mama Beth 2.70, the 729th-worst miss by a projected 10-point starter in 7,935 since 2018.",
+   "baseline": "7,935 starts projected 10+",
+   "scope": "since 2018",
+   "player": "Chris Rodriguez Jr.",
+   "unitsPerWeek": 65.6,
+   "zUnit": -1.33,
+   "duplicate": false
+  },
+  {
+   "kind": "points_left",
+   "owners": [
+    "Beth Couture"
+   ],
+   "value": 6.4,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Mama Beth left 6.40 on the bench, the 991st-most in 1,453 team-weeks since 2018.",
+   "baseline": "1,453 team-weeks",
+   "scope": "since 2018",
+   "unitsPerWeek": 12,
+   "zUnit": -0.0,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start",
+   "owners": [
+    "Adam Calvelage"
+   ],
+   "value": 19.9,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Tetairoa McMillan gave Adam Calvelage 19.90, the 2243rd-best start in 13,035 player-weeks since 2018.",
+   "baseline": "13,035 starts",
+   "scope": "since 2018",
+   "player": "Tetairoa McMillan",
+   "unitsPerWeek": 107.7,
+   "zUnit": 0.95,
+   "duplicate": false
+  },
+  {
+   "kind": "points_left",
+   "owners": [
+    "Adam Calvelage"
+   ],
+   "value": 33.92,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Adam Calvelage left 33.92 on the bench, the 87th-most in 1,453 team-weeks since 2018.",
+   "baseline": "1,453 team-weeks",
+   "scope": "since 2018",
+   "unitsPerWeek": 12,
+   "zUnit": 1.56,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start",
+   "owners": [
+    "Adam Hershberger"
+   ],
+   "value": 28.5,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Zach Charbonnet gave Adam Hershberger 28.50, the 730th-best start in 13,035 player-weeks since 2018.",
+   "baseline": "13,035 starts",
+   "scope": "since 2018",
+   "player": "Zach Charbonnet",
+   "unitsPerWeek": 107.7,
+   "zUnit": 1.59,
+   "duplicate": false
+  },
+  {
+   "kind": "bench_bomb",
+   "owners": [
+    "Adam Hershberger"
+   ],
+   "value": 30.4,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Adam Hershberger left Rome Odunze on the bench for 30.40, the 86th-most points by one benched player in 7,063 since 2018.",
+   "baseline": "7,063 bench player-weeks",
+   "scope": "since 2018",
+   "player": "Rome Odunze",
+   "unitsPerWeek": 58.4,
+   "zUnit": 2.25,
+   "duplicate": false
+  },
+  {
+   "kind": "bust",
+   "owners": [
+    "Adam Hershberger"
+   ],
+   "value": -8.36,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Jameson Williams was projected 11.3 and gave Adam Hershberger 2.90, the 1296th-worst miss by a projected 10-point starter in 7,935 since 2018.",
+   "baseline": "7,935 starts projected 10+",
+   "scope": "since 2018",
+   "player": "Jameson Williams",
+   "unitsPerWeek": 65.6,
+   "zUnit": -0.98,
+   "duplicate": false
+  },
+  {
+   "kind": "bust",
+   "owners": [
+    "Adam Hershberger"
+   ],
+   "value": -9.61,
+   "z": -0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Malik Nabers was projected 13.3 and gave Adam Hershberger 3.70, the 882nd-worst miss by a projected 10-point starter in 7,935 since 2018.",
+   "baseline": "7,935 starts projected 10+",
+   "scope": "since 2018",
+   "player": "Malik Nabers",
+   "unitsPerWeek": 65.6,
+   "zUnit": -1.22,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start",
+   "owners": [
+    "Scott Howard"
+   ],
+   "value": 19.3,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Bucky Irving gave Scott Howard 19.30, the 2389th-best start in 13,035 player-weeks since 2018.",
+   "baseline": "13,035 starts",
+   "scope": "since 2018",
+   "player": "Bucky Irving",
+   "unitsPerWeek": 107.7,
+   "zUnit": 0.9,
+   "duplicate": false
+  },
+  {
+   "kind": "bench_bomb",
+   "owners": [
+    "Scott Howard"
+   ],
+   "value": 10.1,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Scott Howard left DeMario Douglas on the bench for 10.10, the 1932nd-most points by one benched player in 7,063 since 2018.",
+   "baseline": "7,063 bench player-weeks",
+   "scope": "since 2018",
+   "player": "DeMario Douglas",
+   "unitsPerWeek": 58.4,
+   "zUnit": 0.6,
+   "duplicate": false
+  },
+  {
+   "kind": "bust",
+   "owners": [
+    "Scott Howard"
+   ],
+   "value": -8.51,
+   "z": -0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Jalen Coker was projected 10.0 and gave Scott Howard 1.50, the 1246th-worst miss by a projected 10-point starter in 7,935 since 2018.",
+   "baseline": "7,935 starts projected 10+",
+   "scope": "since 2018",
+   "player": "Jalen Coker",
+   "unitsPerWeek": 65.6,
+   "zUnit": -1.01,
+   "duplicate": false
+  },
+  {
+   "kind": "points_left",
+   "owners": [
+    "Scott Howard"
+   ],
+   "value": 8.6,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Scott Howard left 8.60 on the bench, the 863rd-most in 1,453 team-weeks since 2018.",
+   "baseline": "1,453 team-weeks",
+   "scope": "since 2018",
+   "unitsPerWeek": 12,
+   "zUnit": -0.0,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start",
+   "owners": [
+    "Geoff Cavender"
+   ],
+   "value": 10.3,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Hunter Henry gave Geoff Cavender 10.30, the 6351st-best start in 13,035 player-weeks since 2018.",
+   "baseline": "13,035 starts",
+   "scope": "since 2018",
+   "player": "Hunter Henry",
+   "unitsPerWeek": 107.7,
+   "zUnit": 0.03,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start_in_a_loss",
+   "owners": [
+    "Geoff Cavender"
+   ],
+   "value": 10.3,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Geoff Cavender lost anyway with Hunter Henry putting up 10.30, the 2747th-most by one starter in a loss in 6,511 since 2018.",
+   "baseline": "6,511 starts in losses",
+   "scope": "since 2018",
+   "player": "Hunter Henry",
+   "unitsPerWeek": 53.8,
+   "zUnit": 0.2,
+   "duplicate": true
+  },
+  {
+   "kind": "bust",
+   "owners": [
+    "Geoff Cavender"
+   ],
+   "value": -9.11,
+   "z": -0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "George Pickens was projected 12.9 and gave Geoff Cavender 3.80, the 1042nd-worst miss by a projected 10-point starter in 7,935 since 2018.",
+   "baseline": "7,935 starts projected 10+",
+   "scope": "since 2018",
+   "player": "George Pickens",
+   "unitsPerWeek": 65.6,
+   "zUnit": -1.12,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start",
+   "owners": [
+    "Scott Reisert"
+   ],
+   "value": 21,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Jahmyr Gibbs gave Scott Reisert 21.00, the 1994th-best start in 13,035 player-weeks since 2018.",
+   "baseline": "13,035 starts",
+   "scope": "since 2018",
+   "player": "Jahmyr Gibbs",
+   "unitsPerWeek": 107.7,
+   "zUnit": 1.02,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start_in_a_loss",
+   "owners": [
+    "Scott Reisert"
+   ],
+   "value": 21,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Scott Reisert lost anyway with Jahmyr Gibbs putting up 21.00, the 680th-most by one starter in a loss in 6,511 since 2018.",
+   "baseline": "6,511 starts in losses",
+   "scope": "since 2018",
+   "player": "Jahmyr Gibbs",
+   "unitsPerWeek": 53.8,
+   "zUnit": 1.26,
+   "duplicate": true
+  },
+  {
+   "kind": "bench_bomb",
+   "owners": [
+    "Scott Reisert"
+   ],
+   "value": 27.1,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Scott Reisert left Cam Ward on the bench for 27.10, the 162nd-most points by one benched player in 7,063 since 2018.",
+   "baseline": "7,063 bench player-weeks",
+   "scope": "since 2018",
+   "player": "Cam Ward",
+   "unitsPerWeek": 58.4,
+   "zUnit": 2.0,
+   "duplicate": false
+  },
+  {
+   "kind": "bust",
+   "owners": [
+    "Scott Reisert"
+   ],
+   "value": -5.11,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Dominic Zvada was projected 10.1 and gave Scott Reisert 5.00, the 2618th-worst miss by a projected 10-point starter in 7,935 since 2018.",
+   "baseline": "7,935 starts projected 10+",
+   "scope": "since 2018",
+   "player": "Dominic Zvada",
+   "unitsPerWeek": 65.6,
+   "zUnit": -0.44,
+   "duplicate": false
+  },
+  {
+   "kind": "points_left",
+   "owners": [
+    "Scott Reisert"
+   ],
+   "value": 15.08,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Scott Reisert left 15.08 on the bench, the 567th-most in 1,453 team-weeks since 2018.",
+   "baseline": "1,453 team-weeks",
+   "scope": "since 2018",
+   "unitsPerWeek": 12,
+   "zUnit": 0.28,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start",
+   "owners": [
+    "Doug Fields"
+   ],
+   "value": 18.8,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Drake London gave Doug Fields 18.80, the 2570th-best start in 13,035 player-weeks since 2018.",
+   "baseline": "13,035 starts",
+   "scope": "since 2018",
+   "player": "Drake London",
+   "unitsPerWeek": 107.7,
+   "zUnit": 0.85,
+   "duplicate": false
+  },
+  {
+   "kind": "bench_bomb",
+   "owners": [
+    "Doug Fields"
+   ],
+   "value": 25.68,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Doug Fields left Kirk Cousins on the bench for 25.68, the 215th-most points by one benched player in 7,063 since 2018.",
+   "baseline": "7,063 bench player-weeks",
+   "scope": "since 2018",
+   "player": "Kirk Cousins",
+   "unitsPerWeek": 58.4,
+   "zUnit": 1.88,
+   "duplicate": false
+  },
+  {
+   "kind": "points_left",
+   "owners": [
+    "Doug Fields"
+   ],
+   "value": 12.44,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Doug Fields left 12.44 on the bench, the 684th-most in 1,453 team-weeks since 2018.",
+   "baseline": "1,453 team-weeks",
+   "scope": "since 2018",
+   "unitsPerWeek": 12,
+   "zUnit": 0.07,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start",
+   "owners": [
+    "Ryan Reed"
+   ],
+   "value": 22.42,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Bo Nix gave Ryan Reed 22.42, the 1743rd-best start in 13,035 player-weeks since 2018.",
+   "baseline": "13,035 starts",
+   "scope": "since 2018",
+   "player": "Bo Nix",
+   "unitsPerWeek": 107.7,
+   "zUnit": 1.11,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start_in_a_loss",
+   "owners": [
+    "Ryan Reed"
+   ],
+   "value": 22.42,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Ryan Reed lost anyway with Bo Nix putting up 22.42, the 591st-most by one starter in a loss in 6,511 since 2018.",
+   "baseline": "6,511 starts in losses",
+   "scope": "since 2018",
+   "player": "Bo Nix",
+   "unitsPerWeek": 53.8,
+   "zUnit": 1.34,
+   "duplicate": true
+  },
+  {
+   "kind": "bench_bomb",
+   "owners": [
+    "Ryan Reed"
+   ],
+   "value": 20.2,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Ryan Reed left Bryce Young on the bench for 20.20, the 516th-most points by one benched player in 7,063 since 2018.",
+   "baseline": "7,063 bench player-weeks",
+   "scope": "since 2018",
+   "player": "Bryce Young",
+   "unitsPerWeek": 58.4,
+   "zUnit": 1.45,
+   "duplicate": false
+  },
+  {
+   "kind": "bust",
+   "owners": [
+    "Ryan Reed"
+   ],
+   "value": -7.79,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Nico Collins was projected 10.8 and gave Ryan Reed 3.00, the 1504th-worst miss by a projected 10-point starter in 7,935 since 2018.",
+   "baseline": "7,935 starts projected 10+",
+   "scope": "since 2018",
+   "player": "Nico Collins",
+   "unitsPerWeek": 65.6,
+   "zUnit": -0.88,
+   "duplicate": false
+  },
+  {
+   "kind": "points_left",
+   "owners": [
+    "Ryan Reed"
+   ],
+   "value": 15.9,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Ryan Reed left 15.90 on the bench, the 530th-most in 1,453 team-weeks since 2018.",
+   "baseline": "1,453 team-weeks",
+   "scope": "since 2018",
+   "unitsPerWeek": 12,
+   "zUnit": 0.35,
+   "duplicate": false
+  }
+ ],
+ "note": "Generated by gen2/insights.py. The page never prints z or sigma; use `plain` and `rarity`."
+}

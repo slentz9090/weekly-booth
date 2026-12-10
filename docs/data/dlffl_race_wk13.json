@@ -1,0 +1,158 @@
+{
+ "league": "dlffl",
+ "week": 13,
+ "spots": 4,
+ "weeksLeft": 1,
+ "rounds": "two weeks each, Weeks 15 to 18",
+ "source": "FantasyPros League Analyzer, pulled after ESPN rolled Week 13 (2026-12-09)",
+ "teams": [
+  {
+   "owner": "Spencer Lentz",
+   "team": "Balls Deep",
+   "w": 10,
+   "l": 3,
+   "projW": 11,
+   "projL": 3,
+   "projRank": 1,
+   "playoffs": "100%",
+   "title": "36%"
+  },
+  {
+   "owner": "Kent Frenger",
+   "team": "Berlin Blitz",
+   "w": 8,
+   "l": 5,
+   "projW": 8,
+   "projL": 6,
+   "projRank": 2,
+   "playoffs": ">99%",
+   "title": "26%"
+  },
+  {
+   "owner": "Geoff Cavender",
+   "team": "Hawk Tua Tagovailoa",
+   "w": 8,
+   "l": 5,
+   "projW": 8,
+   "projL": 6,
+   "projRank": 3,
+   "playoffs": "75%",
+   "title": "16%"
+  },
+  {
+   "owner": "Scott Reisert",
+   "team": "Simba St. Gibbs Lion Kings",
+   "w": 7,
+   "l": 6,
+   "projW": 8,
+   "projL": 6,
+   "projRank": 4,
+   "playoffs": "50%",
+   "title": "9%"
+  },
+  {
+   "owner": "Scott Howard",
+   "team": "The Scranton Strangler",
+   "w": 7,
+   "l": 6,
+   "projW": 7,
+   "projL": 7,
+   "projRank": 5,
+   "playoffs": "31%",
+   "title": "5%"
+  },
+  {
+   "owner": "Adam Calvelage",
+   "team": "An alBum Cover",
+   "w": 7,
+   "l": 6,
+   "projW": 7,
+   "projL": 7,
+   "projRank": 6,
+   "playoffs": "25%",
+   "title": "4%"
+  },
+  {
+   "owner": "Doug Fields",
+   "team": "Cosby Copperheads",
+   "w": 7,
+   "l": 6,
+   "projW": 7,
+   "projL": 7,
+   "projRank": 7,
+   "playoffs": "19%",
+   "title": "3%"
+  },
+  {
+   "owner": "DA",
+   "team": "DA The Badenov's",
+   "w": 6,
+   "l": 7,
+   "projW": 7,
+   "projL": 7,
+   "projRank": 8,
+   "playoffs": "0%",
+   "title": "0%"
+  },
+  {
+   "owner": "Adam Hershberger",
+   "team": "Holy Rollers",
+   "w": 6,
+   "l": 7,
+   "projW": 6,
+   "projL": 8,
+   "projRank": 9,
+   "playoffs": "0%",
+   "title": "0%"
+  },
+  {
+   "owner": "Casey Couture",
+   "team": "One Under akaThe Mulligan",
+   "w": 6,
+   "l": 7,
+   "projW": 6,
+   "projL": 8,
+   "projRank": 10,
+   "playoffs": "0%",
+   "title": "0%"
+  },
+  {
+   "owner": "Ryan Reed",
+   "team": "BearDown",
+   "w": 4,
+   "l": 9,
+   "projW": 4,
+   "projL": 10,
+   "projRank": 11,
+   "playoffs": "0%",
+   "title": "0%"
+  },
+  {
+   "owner": "Mama Beth",
+   "team": "Momma's Boys",
+   "w": 2,
+   "l": 11,
+   "projW": 2,
+   "projL": 12,
+   "projRank": 12,
+   "playoffs": "0%",
+   "title": "0%"
+  }
+ ],
+ "seedsToday": [
+  "Spencer Lentz",
+  "Kent Frenger",
+  "Geoff Cavender",
+  "Scott Reisert"
+ ],
+ "bracket": [
+  [
+   "Spencer Lentz",
+   "Scott Reisert"
+  ],
+  [
+   "Kent Frenger",
+   "Geoff Cavender"
+  ]
+ ]
+}

@@ -1,0 +1,1827 @@
+{
+ "league": "foh",
+ "week": 13,
+ "tiers": {
+  "HEADLINE": 1,
+  "PROMOTE": 1,
+  "SUPPORT": 26,
+  "SUPPRESS": 44
+ },
+ "insights": [
+  {
+   "kind": "benched_the_win",
+   "owners": [
+    "Aaron Jezioro"
+   ],
+   "value": 44.26,
+   "z": 1.82,
+   "tier": "HEADLINE",
+   "direction": "high",
+   "rarity": "the league sees this about once every 2 seasons",
+   "plain": "Aaron Jezioro lost by 10.10 with 54.36 on the bench (started Trevor Lawrence for 10.56, benched Brock Purdy for 38.32).",
+   "baseline": "losses where the bench held the margin",
+   "scope": "since 2018",
+   "decisive": true,
+   "unitsPerWeek": 10,
+   "zUnit": 2.7,
+   "duplicate": false
+  },
+  {
+   "kind": "points_left",
+   "owners": [
+    "Aaron Jezioro"
+   ],
+   "value": 54.36,
+   "z": 1.37,
+   "tier": "PROMOTE",
+   "direction": "high",
+   "rarity": "the league sees this about 1 week in 12",
+   "plain": "Aaron Jezioro left 54.36 on the bench, the 12th-most in 1,277 team-weeks since 2018.",
+   "baseline": "1,277 team-weeks",
+   "scope": "since 2018",
+   "unitsPerWeek": 10,
+   "zUnit": 2.37,
+   "duplicate": true
+  },
+  {
+   "kind": "active_streak",
+   "owners": [
+    "Aron Rogers",
+    "Billy Norton"
+   ],
+   "value": 5,
+   "z": 1.05,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "the league sees this about 1 week in 7",
+   "plain": "Aron Rogers has now beaten Billy Norton 5 straight times.",
+   "baseline": "coin flip per game",
+   "scope": "since 2011",
+   "unitsPerWeek": 5,
+   "zUnit": 1.86,
+   "duplicate": false
+  },
+  {
+   "kind": "bench_bomb",
+   "owners": [
+    "Aaron Jezioro"
+   ],
+   "value": 38.32,
+   "z": 0.81,
+   "tier": "PROMOTE",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Aaron Jezioro left Brock Purdy on the bench for 38.32, the 29th-most points by one benched player in 5,416 since 2018.",
+   "baseline": "5,416 bench player-weeks",
+   "scope": "since 2018",
+   "player": "Brock Purdy",
+   "unitsPerWeek": 44.8,
+   "zUnit": 2.56,
+   "duplicate": false
+  },
+  {
+   "kind": "high_score_in_a_loss",
+   "owners": [
+    "Aaron Jezioro",
+    "Ryan Kelly"
+   ],
+   "value": 126.86,
+   "z": 0.69,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Aaron Jezioro lost with 126.86, the 76th-most points in a loss in 1,365 games since 2011.",
+   "baseline": "1,365 losing scores",
+   "scope": "since 2011",
+   "unitsPerWeek": 5,
+   "zUnit": 1.6,
+   "duplicate": false
+  },
+  {
+   "kind": "low_score_in_a_win",
+   "owners": [
+    "Michael Smith",
+    "Spencer Lentz"
+   ],
+   "value": 89.02,
+   "z": 0.69,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Michael Smith won with 89.02, the 75th-fewest points in a win in 1,365 games since 2011.",
+   "baseline": "1,365 winning scores",
+   "scope": "since 2011",
+   "unitsPerWeek": 5,
+   "zUnit": 1.6,
+   "duplicate": false
+  },
+  {
+   "kind": "season_luck",
+   "owners": [
+    "Michael Turner"
+   ],
+   "value": -1.78,
+   "z": -0.46,
+   "tier": "SUPPORT",
+   "direction": "low",
+   "rarity": "ordinary",
+   "plain": "Michael Turner is 1-10 with an all-play record of 25-74: 1.8 wins unlucky so far.",
+   "baseline": "all-play expected wins",
+   "scope": "2026 season",
+   "unitsPerWeek": 10,
+   "zUnit": -1.77,
+   "duplicate": false
+  },
+  {
+   "kind": "bust",
+   "owners": [
+    "Rahul Pahuja"
+   ],
+   "value": -17.79,
+   "z": -0.46,
+   "tier": "SUPPORT",
+   "direction": "low",
+   "rarity": "ordinary",
+   "plain": "Jaxon Smith-Njigba was projected 22.0 and gave Rahul Pahuja 4.20, the 48th-worst miss by a projected 10-point starter in 7,160 since 2018.",
+   "baseline": "7,160 starts projected 10+",
+   "scope": "since 2018",
+   "player": "Jaxon Smith-Njigba",
+   "unitsPerWeek": 59.2,
+   "zUnit": -2.48,
+   "duplicate": false
+  },
+  {
+   "kind": "lifetime_series",
+   "owners": [
+    "Matt Davis",
+    "Bob Dorsch"
+   ],
+   "value": "15-9",
+   "z": 0.14,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Matt Davis leads Bob Dorsch 15-9 all time (since 2011). By coin flip that lopsided a series is about 1 in 3.",
+   "baseline": "50/50 coin flip",
+   "scope": "since 2011",
+   "games": 24,
+   "unitsPerWeek": 5,
+   "zUnit": 1.22,
+   "duplicate": false
+  },
+  {
+   "kind": "active_streak",
+   "owners": [
+    "Michael Smith",
+    "Spencer Lentz"
+   ],
+   "value": 3,
+   "z": 0.03,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Michael Smith has now beaten Spencer Lentz 3 straight times.",
+   "baseline": "coin flip per game",
+   "scope": "since 2011",
+   "unitsPerWeek": 5,
+   "zUnit": 1.15,
+   "duplicate": false
+  },
+  {
+   "kind": "score_vs_own_career",
+   "owners": [
+    "Spencer Lentz"
+   ],
+   "value": 77.6,
+   "z": -0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Spencer Lentz scored 77.60, the 15th-worst game of 248 in a career since 2011.",
+   "baseline": "own career mean 115.7, n=247",
+   "scope": "since 2011",
+   "rankHigh": 234,
+   "rankLow": 15,
+   "games": 248,
+   "unitsPerWeek": 10,
+   "zUnit": -1.48,
+   "duplicate": false
+  },
+  {
+   "kind": "score_vs_league_all_time",
+   "owners": [
+    "Spencer Lentz"
+   ],
+   "value": 77.6,
+   "z": -0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Spencer Lentz's 77.60 is the 289th-lowest score in 2,729 team-weeks since 2011.",
+   "baseline": "2,729 single-week scores",
+   "scope": "since 2011",
+   "rankHigh": 2441,
+   "rankLow": 289,
+   "unitsPerWeek": 10,
+   "zUnit": -1.25,
+   "duplicate": true
+  },
+  {
+   "kind": "score_vs_own_career",
+   "owners": [
+    "Aaron Jezioro"
+   ],
+   "value": 126.86,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Aaron Jezioro scored 126.86, the 42nd-best game of 244 in a career since 2011.",
+   "baseline": "own career mean 101.8, n=243",
+   "scope": "since 2011",
+   "rankHigh": 42,
+   "rankLow": 203,
+   "games": 244,
+   "unitsPerWeek": 10,
+   "zUnit": 1.0,
+   "duplicate": false
+  },
+  {
+   "kind": "score_vs_league_all_time",
+   "owners": [
+    "Aaron Jezioro"
+   ],
+   "value": 126.86,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Aaron Jezioro's 126.86 is the 662nd-highest score in 2,729 team-weeks since 2011.",
+   "baseline": "2,729 single-week scores",
+   "scope": "since 2011",
+   "rankHigh": 662,
+   "rankLow": 2067,
+   "unitsPerWeek": 10,
+   "zUnit": 0.7,
+   "duplicate": true
+  },
+  {
+   "kind": "score_vs_own_career",
+   "owners": [
+    "Matt Davis"
+   ],
+   "value": 94.14,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Matt Davis scored 94.14, the 56th-worst game of 247 in a career since 2011.",
+   "baseline": "own career mean 116.2, n=246",
+   "scope": "since 2011",
+   "rankHigh": 192,
+   "rankLow": 56,
+   "games": 247,
+   "unitsPerWeek": 10,
+   "zUnit": -0.92,
+   "duplicate": false
+  },
+  {
+   "kind": "score_vs_league_all_time",
+   "owners": [
+    "Matt Davis"
+   ],
+   "value": 94.14,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Matt Davis's 94.14 is the 793rd-lowest score in 2,729 team-weeks since 2011.",
+   "baseline": "2,729 single-week scores",
+   "scope": "since 2011",
+   "rankHigh": 1937,
+   "rankLow": 793,
+   "unitsPerWeek": 10,
+   "zUnit": -0.55,
+   "duplicate": true
+  },
+  {
+   "kind": "score_vs_own_career",
+   "owners": [
+    "Bob Dorsch"
+   ],
+   "value": 117.16,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Bob Dorsch scored 117.16, the 123rd-best game of 246 in a career since 2011.",
+   "baseline": "own career mean 116.4, n=245",
+   "scope": "since 2011",
+   "rankHigh": 123,
+   "rankLow": 124,
+   "games": 246,
+   "unitsPerWeek": 10,
+   "zUnit": 0.03,
+   "duplicate": false
+  },
+  {
+   "kind": "score_vs_league_all_time",
+   "owners": [
+    "Bob Dorsch"
+   ],
+   "value": 117.16,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Bob Dorsch's 117.16 is the 1014th-highest score in 2,729 team-weeks since 2011.",
+   "baseline": "2,729 single-week scores",
+   "scope": "since 2011",
+   "rankHigh": 1014,
+   "rankLow": 1715,
+   "unitsPerWeek": 10,
+   "zUnit": 0.33,
+   "duplicate": true
+  },
+  {
+   "kind": "score_vs_own_career",
+   "owners": [
+    "Michael Smith"
+   ],
+   "value": 89.02,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Michael Smith scored 89.02, the 58th-worst game of 247 in a career since 2011.",
+   "baseline": "own career mean 106.9, n=246",
+   "scope": "since 2011",
+   "rankHigh": 190,
+   "rankLow": 58,
+   "games": 247,
+   "unitsPerWeek": 10,
+   "zUnit": -0.72,
+   "duplicate": false
+  },
+  {
+   "kind": "score_vs_league_all_time",
+   "owners": [
+    "Michael Smith"
+   ],
+   "value": 89.02,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Michael Smith's 89.02 is the 595th-lowest score in 2,729 team-weeks since 2011.",
+   "baseline": "2,729 single-week scores",
+   "scope": "since 2011",
+   "rankHigh": 2135,
+   "rankLow": 595,
+   "unitsPerWeek": 10,
+   "zUnit": -0.78,
+   "duplicate": true
+  },
+  {
+   "kind": "score_vs_own_career",
+   "owners": [
+    "Ryan Kelly"
+   ],
+   "value": 136.96,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Ryan Kelly scored 136.96, the 34th-best game of 244 in a career since 2011.",
+   "baseline": "own career mean 108.2, n=243",
+   "scope": "since 2011",
+   "rankHigh": 34,
+   "rankLow": 211,
+   "games": 244,
+   "unitsPerWeek": 10,
+   "zUnit": 1.09,
+   "duplicate": false
+  },
+  {
+   "kind": "score_vs_league_all_time",
+   "owners": [
+    "Ryan Kelly"
+   ],
+   "value": 136.96,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Ryan Kelly's 136.96 is the 367th-highest score in 2,729 team-weeks since 2011.",
+   "baseline": "2,729 single-week scores",
+   "scope": "since 2011",
+   "rankHigh": 367,
+   "rankLow": 2363,
+   "unitsPerWeek": 10,
+   "zUnit": 1.11,
+   "duplicate": true
+  },
+  {
+   "kind": "score_vs_own_career",
+   "owners": [
+    "Rahul Pahuja"
+   ],
+   "value": 115.92,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Rahul Pahuja scored 115.92, the 92nd-best game of 247 in a career since 2011.",
+   "baseline": "own career mean 110.5, n=246",
+   "scope": "since 2011",
+   "rankHigh": 92,
+   "rankLow": 156,
+   "games": 247,
+   "unitsPerWeek": 10,
+   "zUnit": 0.22,
+   "duplicate": false
+  },
+  {
+   "kind": "score_vs_league_all_time",
+   "owners": [
+    "Rahul Pahuja"
+   ],
+   "value": 115.92,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Rahul Pahuja's 115.92 is the 1068th-highest score in 2,729 team-weeks since 2011.",
+   "baseline": "2,729 single-week scores",
+   "scope": "since 2011",
+   "rankHigh": 1068,
+   "rankLow": 1662,
+   "unitsPerWeek": 10,
+   "zUnit": 0.28,
+   "duplicate": true
+  },
+  {
+   "kind": "score_vs_own_career",
+   "owners": [
+    "Billy Norton"
+   ],
+   "value": 74.38,
+   "z": -0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Billy Norton scored 74.38, the 21st-worst game of 215 in a career since 2011.",
+   "baseline": "own career mean 109.1, n=214",
+   "scope": "since 2011",
+   "rankHigh": 195,
+   "rankLow": 21,
+   "games": 215,
+   "unitsPerWeek": 10,
+   "zUnit": -1.36,
+   "duplicate": false
+  },
+  {
+   "kind": "score_vs_league_all_time",
+   "owners": [
+    "Billy Norton"
+   ],
+   "value": 74.38,
+   "z": -0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Billy Norton's 74.38 is the 230th-lowest score in 2,729 team-weeks since 2011.",
+   "baseline": "2,729 single-week scores",
+   "scope": "since 2011",
+   "rankHigh": 2500,
+   "rankLow": 230,
+   "unitsPerWeek": 10,
+   "zUnit": -1.38,
+   "duplicate": true
+  },
+  {
+   "kind": "score_vs_own_career",
+   "owners": [
+    "Aron Rogers"
+   ],
+   "value": 98.62,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Aron Rogers scored 98.62, the 52nd-worst game of 169 in a career since 2011.",
+   "baseline": "own career mean 111.9, n=168",
+   "scope": "since 2011",
+   "rankHigh": 118,
+   "rankLow": 52,
+   "games": 169,
+   "unitsPerWeek": 10,
+   "zUnit": -0.55,
+   "duplicate": false
+  },
+  {
+   "kind": "score_vs_league_all_time",
+   "owners": [
+    "Aron Rogers"
+   ],
+   "value": 98.62,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Aron Rogers's 98.62 is the 944th-lowest score in 2,729 team-weeks since 2011.",
+   "baseline": "2,729 single-week scores",
+   "scope": "since 2011",
+   "rankHigh": 1786,
+   "rankLow": 944,
+   "unitsPerWeek": 10,
+   "zUnit": -0.4,
+   "duplicate": true
+  },
+  {
+   "kind": "score_vs_own_career",
+   "owners": [
+    "Eric Olson"
+   ],
+   "value": 97.28,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Eric Olson scored 97.28, the 12th-worst game of 74 in a career since 2011.",
+   "baseline": "own career mean 117.7, n=73",
+   "scope": "since 2011",
+   "rankHigh": 63,
+   "rankLow": 12,
+   "games": 74,
+   "unitsPerWeek": 10,
+   "zUnit": -0.92,
+   "duplicate": false
+  },
+  {
+   "kind": "score_vs_league_all_time",
+   "owners": [
+    "Eric Olson"
+   ],
+   "value": 97.28,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Eric Olson's 97.28 is the 886th-lowest score in 2,729 team-weeks since 2011.",
+   "baseline": "2,729 single-week scores",
+   "scope": "since 2011",
+   "rankHigh": 1844,
+   "rankLow": 886,
+   "unitsPerWeek": 10,
+   "zUnit": -0.46,
+   "duplicate": true
+  },
+  {
+   "kind": "nail_biter",
+   "owners": [
+    "Ryan Kelly",
+    "Aaron Jezioro"
+   ],
+   "value": 10.100000000000009,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Ryan Kelly beat Aaron Jezioro by 10.10, the 307th-closest game in 1,365 since 2011.",
+   "baseline": "1,365 margins",
+   "scope": "since 2011",
+   "unitsPerWeek": 5,
+   "zUnit": 0.76,
+   "duplicate": true
+  },
+  {
+   "kind": "low_score_in_a_win",
+   "owners": [
+    "Ryan Kelly",
+    "Aaron Jezioro"
+   ],
+   "value": 136.96,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Ryan Kelly won with 136.96, the 1017th-fewest points in a win in 1,365 games since 2011.",
+   "baseline": "1,365 winning scores",
+   "scope": "since 2011",
+   "unitsPerWeek": 5,
+   "zUnit": -0.0,
+   "duplicate": true
+  },
+  {
+   "kind": "lifetime_series",
+   "owners": [
+    "Ryan Kelly",
+    "Aaron Jezioro"
+   ],
+   "value": "11-7",
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Ryan Kelly leads Aaron Jezioro 11-7 all time (since 2011). By coin flip that lopsided a series is about 1 in 2.",
+   "baseline": "50/50 coin flip",
+   "scope": "since 2011",
+   "games": 18,
+   "unitsPerWeek": 5,
+   "zUnit": 0.94,
+   "duplicate": false
+  },
+  {
+   "kind": "blowout",
+   "owners": [
+    "Aron Rogers",
+    "Billy Norton"
+   ],
+   "value": 24.24000000000001,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Aron Rogers beat Billy Norton by 24.24, the 672nd-biggest margin in 1,365 games since 2011.",
+   "baseline": "1,365 margins",
+   "scope": "since 2011",
+   "unitsPerWeek": 5,
+   "zUnit": 0.02,
+   "duplicate": false
+  },
+  {
+   "kind": "high_score_in_a_loss",
+   "owners": [
+    "Billy Norton",
+    "Aron Rogers"
+   ],
+   "value": 74.38,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Billy Norton lost with 74.38, the 1150th-most points in a loss in 1,365 games since 2011.",
+   "baseline": "1,365 losing scores",
+   "scope": "since 2011",
+   "unitsPerWeek": 5,
+   "zUnit": -0.0,
+   "duplicate": true
+  },
+  {
+   "kind": "low_score_in_a_win",
+   "owners": [
+    "Aron Rogers",
+    "Billy Norton"
+   ],
+   "value": 98.62,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Aron Rogers won with 98.62, the 190th-fewest points in a win in 1,365 games since 2011.",
+   "baseline": "1,365 winning scores",
+   "scope": "since 2011",
+   "unitsPerWeek": 5,
+   "zUnit": 1.09,
+   "duplicate": true
+  },
+  {
+   "kind": "lifetime_series",
+   "owners": [
+    "Aron Rogers",
+    "Billy Norton"
+   ],
+   "value": "10-8",
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Aron Rogers leads Billy Norton 10-8 all time (since 2011). By coin flip that lopsided a series is about 1 in 1.",
+   "baseline": "50/50 coin flip",
+   "scope": "since 2011",
+   "games": 18,
+   "unitsPerWeek": 5,
+   "zUnit": 0.47,
+   "duplicate": false
+  },
+  {
+   "kind": "nail_biter",
+   "owners": [
+    "Michael Smith",
+    "Spencer Lentz"
+   ],
+   "value": 11.420000000000002,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Michael Smith beat Spencer Lentz by 11.42, the 346th-closest game in 1,365 since 2011.",
+   "baseline": "1,365 margins",
+   "scope": "since 2011",
+   "unitsPerWeek": 5,
+   "zUnit": 0.66,
+   "duplicate": true
+  },
+  {
+   "kind": "high_score_in_a_loss",
+   "owners": [
+    "Spencer Lentz",
+    "Michael Smith"
+   ],
+   "value": 77.6,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Spencer Lentz lost with 77.60, the 1096th-most points in a loss in 1,365 games since 2011.",
+   "baseline": "1,365 losing scores",
+   "scope": "since 2011",
+   "unitsPerWeek": 5,
+   "zUnit": -0.0,
+   "duplicate": true
+  },
+  {
+   "kind": "lifetime_series",
+   "owners": [
+    "Michael Smith",
+    "Spencer Lentz"
+   ],
+   "value": "12-12",
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Michael Smith leads Spencer Lentz 12-12 all time (since 2011). By coin flip that lopsided a series is about 1 in 1.",
+   "baseline": "50/50 coin flip",
+   "scope": "since 2011",
+   "games": 24,
+   "unitsPerWeek": 5,
+   "zUnit": 0.0,
+   "duplicate": false
+  },
+  {
+   "kind": "nail_biter",
+   "owners": [
+    "Rahul Pahuja",
+    "Eric Olson"
+   ],
+   "value": 18.64,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Rahul Pahuja beat Eric Olson by 18.64, the 551st-closest game in 1,365 since 2011.",
+   "baseline": "1,365 margins",
+   "scope": "since 2011",
+   "unitsPerWeek": 5,
+   "zUnit": 0.24,
+   "duplicate": false
+  },
+  {
+   "kind": "high_score_in_a_loss",
+   "owners": [
+    "Eric Olson",
+    "Rahul Pahuja"
+   ],
+   "value": 97.28,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Eric Olson lost with 97.28, the 652nd-most points in a loss in 1,365 games since 2011.",
+   "baseline": "1,365 losing scores",
+   "scope": "since 2011",
+   "unitsPerWeek": 5,
+   "zUnit": 0.06,
+   "duplicate": true
+  },
+  {
+   "kind": "low_score_in_a_win",
+   "owners": [
+    "Rahul Pahuja",
+    "Eric Olson"
+   ],
+   "value": 115.92,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Rahul Pahuja won with 115.92, the 516th-fewest points in a win in 1,365 games since 2011.",
+   "baseline": "1,365 winning scores",
+   "scope": "since 2011",
+   "unitsPerWeek": 5,
+   "zUnit": 0.31,
+   "duplicate": true
+  },
+  {
+   "kind": "lifetime_series",
+   "owners": [
+    "Eric Olson",
+    "Rahul Pahuja"
+   ],
+   "value": "5-4",
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Eric Olson leads Rahul Pahuja 5-4 all time (since 2011). By coin flip that lopsided a series is about 1 in 1.",
+   "baseline": "50/50 coin flip",
+   "scope": "since 2011",
+   "games": 9,
+   "unitsPerWeek": 5,
+   "zUnit": 0.33,
+   "duplicate": false
+  },
+  {
+   "kind": "nail_biter",
+   "owners": [
+    "Bob Dorsch",
+    "Matt Davis"
+   ],
+   "value": 23.019999999999996,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Bob Dorsch beat Matt Davis by 23.02, the 666th-closest game in 1,365 since 2011.",
+   "baseline": "1,365 margins",
+   "scope": "since 2011",
+   "unitsPerWeek": 5,
+   "zUnit": 0.03,
+   "duplicate": false
+  },
+  {
+   "kind": "high_score_in_a_loss",
+   "owners": [
+    "Matt Davis",
+    "Bob Dorsch"
+   ],
+   "value": 94.14,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Matt Davis lost with 94.14, the 708th-most points in a loss in 1,365 games since 2011.",
+   "baseline": "1,365 losing scores",
+   "scope": "since 2011",
+   "unitsPerWeek": 5,
+   "zUnit": -0.0,
+   "duplicate": true
+  },
+  {
+   "kind": "low_score_in_a_win",
+   "owners": [
+    "Bob Dorsch",
+    "Matt Davis"
+   ],
+   "value": 117.16,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Bob Dorsch won with 117.16, the 543rd-fewest points in a win in 1,365 games since 2011.",
+   "baseline": "1,365 winning scores",
+   "scope": "since 2011",
+   "unitsPerWeek": 5,
+   "zUnit": 0.26,
+   "duplicate": true
+  },
+  {
+   "kind": "season_luck",
+   "owners": [
+    "Spencer Lentz"
+   ],
+   "value": 0.78,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Spencer Lentz is 9-2 with an all-play record of 74-25: 0.8 wins lucky so far.",
+   "baseline": "all-play expected wins",
+   "scope": "2026 season",
+   "unitsPerWeek": 10,
+   "zUnit": 0.61,
+   "duplicate": false
+  },
+  {
+   "kind": "season_luck",
+   "owners": [
+    "Eric Olson"
+   ],
+   "value": 0.89,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Eric Olson is 8-3 with an all-play record of 64-35: 0.9 wins lucky so far.",
+   "baseline": "all-play expected wins",
+   "scope": "2026 season",
+   "unitsPerWeek": 10,
+   "zUnit": 0.69,
+   "duplicate": false
+  },
+  {
+   "kind": "season_luck",
+   "owners": [
+    "Aron Rogers"
+   ],
+   "value": 0.67,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Aron Rogers is 8-3 with an all-play record of 66-33: 0.7 wins lucky so far.",
+   "baseline": "all-play expected wins",
+   "scope": "2026 season",
+   "unitsPerWeek": 10,
+   "zUnit": 0.49,
+   "duplicate": false
+  },
+  {
+   "kind": "season_luck",
+   "owners": [
+    "Matt Davis"
+   ],
+   "value": 0.0,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Matt Davis is 8-3 with an all-play record of 72-27: 0.0 wins unlucky so far.",
+   "baseline": "all-play expected wins",
+   "scope": "2026 season",
+   "unitsPerWeek": 10,
+   "zUnit": 0.0,
+   "duplicate": false
+  },
+  {
+   "kind": "season_luck",
+   "owners": [
+    "Ryan Kelly"
+   ],
+   "value": -0.44,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Ryan Kelly is 2-8 with an all-play record of 22-68: 0.4 wins unlucky so far.",
+   "baseline": "all-play expected wins",
+   "scope": "2026 season",
+   "unitsPerWeek": 10,
+   "zUnit": -0.41,
+   "duplicate": false
+  },
+  {
+   "kind": "season_luck",
+   "owners": [
+    "Rahul Pahuja"
+   ],
+   "value": -0.44,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Rahul Pahuja is 6-5 with an all-play record of 58-41: 0.4 wins unlucky so far.",
+   "baseline": "all-play expected wins",
+   "scope": "2026 season",
+   "unitsPerWeek": 10,
+   "zUnit": -0.33,
+   "duplicate": false
+  },
+  {
+   "kind": "season_luck",
+   "owners": [
+    "Bob Dorsch"
+   ],
+   "value": -0.22,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Bob Dorsch is 5-6 with an all-play record of 47-52: 0.2 wins unlucky so far.",
+   "baseline": "all-play expected wins",
+   "scope": "2026 season",
+   "unitsPerWeek": 10,
+   "zUnit": -0.17,
+   "duplicate": false
+  },
+  {
+   "kind": "season_luck",
+   "owners": [
+    "Billy Norton"
+   ],
+   "value": -0.78,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Billy Norton is 2-9 with an all-play record of 25-74: 0.8 wins unlucky so far.",
+   "baseline": "all-play expected wins",
+   "scope": "2026 season",
+   "unitsPerWeek": 10,
+   "zUnit": -0.57,
+   "duplicate": false
+  },
+  {
+   "kind": "season_luck",
+   "owners": [
+    "Michael Smith"
+   ],
+   "value": 1.56,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Michael Smith is 7-4 with an all-play record of 49-50: 1.6 wins lucky so far.",
+   "baseline": "all-play expected wins",
+   "scope": "2026 season",
+   "unitsPerWeek": 10,
+   "zUnit": 1.07,
+   "duplicate": false
+  },
+  {
+   "kind": "season_luck",
+   "owners": [
+    "Aaron Jezioro"
+   ],
+   "value": -0.22,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Aaron Jezioro is 4-7 with an all-play record of 38-61: 0.2 wins unlucky so far.",
+   "baseline": "all-play expected wins",
+   "scope": "2026 season",
+   "unitsPerWeek": 10,
+   "zUnit": -0.18,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start",
+   "owners": [
+    "Spencer Lentz"
+   ],
+   "value": 17.5,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Kenneth Walker III gave Spencer Lentz 17.50, the 2808th-best start in 11,396 player-weeks since 2018.",
+   "baseline": "11,396 starts",
+   "scope": "since 2018",
+   "player": "Kenneth Walker III",
+   "unitsPerWeek": 94.2,
+   "zUnit": 0.69,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start_in_a_loss",
+   "owners": [
+    "Spencer Lentz"
+   ],
+   "value": 17.5,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Spencer Lentz lost anyway with Kenneth Walker III putting up 17.50, the 1056th-most by one starter in a loss in 5,503 since 2018.",
+   "baseline": "5,503 starts in losses",
+   "scope": "since 2018",
+   "player": "Kenneth Walker III",
+   "unitsPerWeek": 45.5,
+   "zUnit": 0.87,
+   "duplicate": true
+  },
+  {
+   "kind": "bench_bomb",
+   "owners": [
+    "Spencer Lentz"
+   ],
+   "value": 5,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Spencer Lentz left 49ers D/ST on the bench for 5.00, the 3003rd-most points by one benched player in 5,416 since 2018.",
+   "baseline": "5,416 bench player-weeks",
+   "scope": "since 2018",
+   "player": "49ers D/ST",
+   "unitsPerWeek": 44.8,
+   "zUnit": -0.0,
+   "duplicate": false
+  },
+  {
+   "kind": "bust",
+   "owners": [
+    "Spencer Lentz"
+   ],
+   "value": -7.67,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Nico Collins was projected 10.7 and gave Spencer Lentz 3.00, the 1402nd-worst miss by a projected 10-point starter in 7,160 since 2018.",
+   "baseline": "7,160 starts projected 10+",
+   "scope": "since 2018",
+   "player": "Nico Collins",
+   "unitsPerWeek": 59.2,
+   "zUnit": -0.86,
+   "duplicate": false
+  },
+  {
+   "kind": "points_left",
+   "owners": [
+    "Spencer Lentz"
+   ],
+   "value": 1,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Spencer Lentz left 1.00 on the bench, the 1093rd-most in 1,277 team-weeks since 2018.",
+   "baseline": "1,277 team-weeks",
+   "scope": "since 2018",
+   "unitsPerWeek": 10,
+   "zUnit": -0.0,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start",
+   "owners": [
+    "Aaron Jezioro"
+   ],
+   "value": 32.7,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Carnell Tate gave Aaron Jezioro 32.70, the 447th-best start in 11,396 player-weeks since 2018.",
+   "baseline": "11,396 starts",
+   "scope": "since 2018",
+   "player": "Carnell Tate",
+   "unitsPerWeek": 94.2,
+   "zUnit": 1.76,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start_in_a_loss",
+   "owners": [
+    "Aaron Jezioro"
+   ],
+   "value": 32.7,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Aaron Jezioro lost anyway with Carnell Tate putting up 32.70, the 111th-most by one starter in a loss in 5,503 since 2018.",
+   "baseline": "5,503 starts in losses",
+   "scope": "since 2018",
+   "player": "Carnell Tate",
+   "unitsPerWeek": 45.5,
+   "zUnit": 2.05,
+   "duplicate": true
+  },
+  {
+   "kind": "bust",
+   "owners": [
+    "Aaron Jezioro"
+   ],
+   "value": -2.9,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Chase Brown was projected 11.2 and gave Aaron Jezioro 8.30, the 3109th-worst miss by a projected 10-point starter in 7,160 since 2018.",
+   "baseline": "7,160 starts projected 10+",
+   "scope": "since 2018",
+   "player": "Chase Brown",
+   "unitsPerWeek": 59.2,
+   "zUnit": -0.17,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start",
+   "owners": [
+    "Matt Davis"
+   ],
+   "value": 21,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Jahmyr Gibbs gave Matt Davis 21.00, the 1937th-best start in 11,396 player-weeks since 2018.",
+   "baseline": "11,396 starts",
+   "scope": "since 2018",
+   "player": "Jahmyr Gibbs",
+   "unitsPerWeek": 94.2,
+   "zUnit": 0.95,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start_in_a_loss",
+   "owners": [
+    "Matt Davis"
+   ],
+   "value": 21,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Matt Davis lost anyway with Jahmyr Gibbs putting up 21.00, the 670th-most by one starter in a loss in 5,503 since 2018.",
+   "baseline": "5,503 starts in losses",
+   "scope": "since 2018",
+   "player": "Jahmyr Gibbs",
+   "unitsPerWeek": 45.5,
+   "zUnit": 1.17,
+   "duplicate": true
+  },
+  {
+   "kind": "bench_bomb",
+   "owners": [
+    "Matt Davis"
+   ],
+   "value": 18.9,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Matt Davis left KC Concepcion on the bench for 18.90, the 669th-most points by one benched player in 5,416 since 2018.",
+   "baseline": "5,416 bench player-weeks",
+   "scope": "since 2018",
+   "player": "KC Concepcion",
+   "unitsPerWeek": 44.8,
+   "zUnit": 1.16,
+   "duplicate": false
+  },
+  {
+   "kind": "bust",
+   "owners": [
+    "Matt Davis"
+   ],
+   "value": -12.52,
+   "z": -0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Kyren Williams was projected 14.5 and gave Matt Davis 2.00, the 288th-worst miss by a projected 10-point starter in 7,160 since 2018.",
+   "baseline": "7,160 starts projected 10+",
+   "scope": "since 2018",
+   "player": "Kyren Williams",
+   "unitsPerWeek": 59.2,
+   "zUnit": -1.75,
+   "duplicate": false
+  },
+  {
+   "kind": "bust",
+   "owners": [
+    "Matt Davis"
+   ],
+   "value": -8.26,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Jameson Williams was projected 11.2 and gave Matt Davis 2.90, the 1198th-worst miss by a projected 10-point starter in 7,160 since 2018.",
+   "baseline": "7,160 starts projected 10+",
+   "scope": "since 2018",
+   "player": "Jameson Williams",
+   "unitsPerWeek": 59.2,
+   "zUnit": -0.97,
+   "duplicate": false
+  },
+  {
+   "kind": "points_left",
+   "owners": [
+    "Matt Davis"
+   ],
+   "value": 24.4,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Matt Davis left 24.40 on the bench, the 234th-most in 1,277 team-weeks since 2018.",
+   "baseline": "1,277 team-weeks",
+   "scope": "since 2018",
+   "unitsPerWeek": 10,
+   "zUnit": 0.9,
+   "duplicate": false
+  },
+  {
+   "kind": "benched_the_win",
+   "owners": [
+    "Matt Davis"
+   ],
+   "value": 1.38,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Matt Davis lost by 23.02 with 24.40 on the bench (started Jameson Williams for 2.9, benched KC Concepcion for 18.9).",
+   "baseline": "losses where the bench held the margin",
+   "scope": "since 2018",
+   "decisive": false,
+   "unitsPerWeek": 10,
+   "zUnit": 1.12,
+   "duplicate": true
+  },
+  {
+   "kind": "top_start",
+   "owners": [
+    "Bob Dorsch"
+   ],
+   "value": 30.76,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Jordan Love gave Bob Dorsch 30.76, the 582nd-best start in 11,396 player-weeks since 2018.",
+   "baseline": "11,396 starts",
+   "scope": "since 2018",
+   "player": "Jordan Love",
+   "unitsPerWeek": 94.2,
+   "zUnit": 1.63,
+   "duplicate": false
+  },
+  {
+   "kind": "bench_bomb",
+   "owners": [
+    "Bob Dorsch"
+   ],
+   "value": 11.5,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Bob Dorsch left Jordan Mason on the bench for 11.50, the 1569th-most points by one benched player in 5,416 since 2018.",
+   "baseline": "5,416 bench player-weeks",
+   "scope": "since 2018",
+   "player": "Jordan Mason",
+   "unitsPerWeek": 44.8,
+   "zUnit": 0.55,
+   "duplicate": false
+  },
+  {
+   "kind": "points_left",
+   "owners": [
+    "Bob Dorsch"
+   ],
+   "value": 1,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Bob Dorsch left 1.00 on the bench, the 1093rd-most in 1,277 team-weeks since 2018.",
+   "baseline": "1,277 team-weeks",
+   "scope": "since 2018",
+   "unitsPerWeek": 10,
+   "zUnit": -0.0,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start",
+   "owners": [
+    "Michael Smith"
+   ],
+   "value": 20.5,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Khalil Shakir gave Michael Smith 20.50, the 2033rd-best start in 11,396 player-weeks since 2018.",
+   "baseline": "11,396 starts",
+   "scope": "since 2018",
+   "player": "Khalil Shakir",
+   "unitsPerWeek": 94.2,
+   "zUnit": 0.92,
+   "duplicate": false
+  },
+  {
+   "kind": "bench_bomb",
+   "owners": [
+    "Michael Smith"
+   ],
+   "value": 19.4,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Michael Smith left Keenan Allen on the bench for 19.40, the 626th-most points by one benched player in 5,416 since 2018.",
+   "baseline": "5,416 bench player-weeks",
+   "scope": "since 2018",
+   "player": "Keenan Allen",
+   "unitsPerWeek": 44.8,
+   "zUnit": 1.2,
+   "duplicate": false
+  },
+  {
+   "kind": "points_left",
+   "owners": [
+    "Michael Smith"
+   ],
+   "value": 13.2,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Michael Smith left 13.20 on the bench, the 583rd-most in 1,277 team-weeks since 2018.",
+   "baseline": "1,277 team-weeks",
+   "scope": "since 2018",
+   "unitsPerWeek": 10,
+   "zUnit": 0.11,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start",
+   "owners": [
+    "Ryan Kelly"
+   ],
+   "value": 41.4,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Justin Jefferson gave Ryan Kelly 41.40, the 99th-best start in 11,396 player-weeks since 2018.",
+   "baseline": "11,396 starts",
+   "scope": "since 2018",
+   "player": "Justin Jefferson",
+   "unitsPerWeek": 94.2,
+   "zUnit": 2.38,
+   "duplicate": false
+  },
+  {
+   "kind": "bench_bomb",
+   "owners": [
+    "Ryan Kelly"
+   ],
+   "value": 14,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Ryan Kelly left Blake Corum on the bench for 14.00, the 1221st-most points by one benched player in 5,416 since 2018.",
+   "baseline": "5,416 bench player-weeks",
+   "scope": "since 2018",
+   "player": "Blake Corum",
+   "unitsPerWeek": 44.8,
+   "zUnit": 0.75,
+   "duplicate": false
+  },
+  {
+   "kind": "points_left",
+   "owners": [
+    "Ryan Kelly"
+   ],
+   "value": 13.1,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Ryan Kelly left 13.10 on the bench, the 587th-most in 1,277 team-weeks since 2018.",
+   "baseline": "1,277 team-weeks",
+   "scope": "since 2018",
+   "unitsPerWeek": 10,
+   "zUnit": 0.1,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start",
+   "owners": [
+    "Rahul Pahuja"
+   ],
+   "value": 24.6,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Matthew Golden gave Rahul Pahuja 24.60, the 1277th-best start in 11,396 player-weeks since 2018.",
+   "baseline": "11,396 starts",
+   "scope": "since 2018",
+   "player": "Matthew Golden",
+   "unitsPerWeek": 94.2,
+   "zUnit": 1.22,
+   "duplicate": false
+  },
+  {
+   "kind": "bench_bomb",
+   "owners": [
+    "Rahul Pahuja"
+   ],
+   "value": 24.2,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Rahul Pahuja left Bryce Young on the bench for 24.20, the 349th-most points by one benched player in 5,416 since 2018.",
+   "baseline": "5,416 bench player-weeks",
+   "scope": "since 2018",
+   "player": "Bryce Young",
+   "unitsPerWeek": 44.8,
+   "zUnit": 1.52,
+   "duplicate": false
+  },
+  {
+   "kind": "points_left",
+   "owners": [
+    "Rahul Pahuja"
+   ],
+   "value": 20.48,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Rahul Pahuja left 20.48 on the bench, the 328th-most in 1,277 team-weeks since 2018.",
+   "baseline": "1,277 team-weeks",
+   "scope": "since 2018",
+   "unitsPerWeek": 10,
+   "zUnit": 0.65,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start",
+   "owners": [
+    "Billy Norton"
+   ],
+   "value": 26.68,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Kirk Cousins gave Billy Norton 26.68, the 994th-best start in 11,396 player-weeks since 2018.",
+   "baseline": "11,396 starts",
+   "scope": "since 2018",
+   "player": "Kirk Cousins",
+   "unitsPerWeek": 94.2,
+   "zUnit": 1.36,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start_in_a_loss",
+   "owners": [
+    "Billy Norton"
+   ],
+   "value": 26.68,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Billy Norton lost anyway with Kirk Cousins putting up 26.68, the 317th-most by one starter in a loss in 5,503 since 2018.",
+   "baseline": "5,503 starts in losses",
+   "scope": "since 2018",
+   "player": "Kirk Cousins",
+   "unitsPerWeek": 45.5,
+   "zUnit": 1.58,
+   "duplicate": true
+  },
+  {
+   "kind": "bench_bomb",
+   "owners": [
+    "Billy Norton"
+   ],
+   "value": 16.2,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Billy Norton left Ladd McConkey on the bench for 16.20, the 957th-most points by one benched player in 5,416 since 2018.",
+   "baseline": "5,416 bench player-weeks",
+   "scope": "since 2018",
+   "player": "Ladd McConkey",
+   "unitsPerWeek": 44.8,
+   "zUnit": 0.93,
+   "duplicate": false
+  },
+  {
+   "kind": "points_left",
+   "owners": [
+    "Billy Norton"
+   ],
+   "value": 28.3,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Billy Norton left 28.30 on the bench, the 153rd-most in 1,277 team-weeks since 2018.",
+   "baseline": "1,277 team-weeks",
+   "scope": "since 2018",
+   "unitsPerWeek": 10,
+   "zUnit": 1.18,
+   "duplicate": false
+  },
+  {
+   "kind": "benched_the_win",
+   "owners": [
+    "Billy Norton"
+   ],
+   "value": 4.06,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Billy Norton lost by 24.24 with 28.30 on the bench (started Malik Nabers for 3.7, benched Ladd McConkey for 16.2).",
+   "baseline": "losses where the bench held the margin",
+   "scope": "since 2018",
+   "decisive": false,
+   "unitsPerWeek": 10,
+   "zUnit": 1.2,
+   "duplicate": true
+  },
+  {
+   "kind": "top_start",
+   "owners": [
+    "Aron Rogers"
+   ],
+   "value": 21.4,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "CeeDee Lamb gave Aron Rogers 21.40, the 1857th-best start in 11,396 player-weeks since 2018.",
+   "baseline": "11,396 starts",
+   "scope": "since 2018",
+   "player": "CeeDee Lamb",
+   "unitsPerWeek": 94.2,
+   "zUnit": 0.98,
+   "duplicate": false
+  },
+  {
+   "kind": "bench_bomb",
+   "owners": [
+    "Aron Rogers"
+   ],
+   "value": 12.6,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Aron Rogers left Josh Downs on the bench for 12.60, the 1413th-most points by one benched player in 5,416 since 2018.",
+   "baseline": "5,416 bench player-weeks",
+   "scope": "since 2018",
+   "player": "Josh Downs",
+   "unitsPerWeek": 44.8,
+   "zUnit": 0.64,
+   "duplicate": false
+  },
+  {
+   "kind": "bust",
+   "owners": [
+    "Aron Rogers"
+   ],
+   "value": -9.35,
+   "z": -0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "D'Andre Swift was projected 12.8 and gave Aron Rogers 3.50, the 881st-worst miss by a projected 10-point starter in 7,160 since 2018.",
+   "baseline": "7,160 starts projected 10+",
+   "scope": "since 2018",
+   "player": "D'Andre Swift",
+   "unitsPerWeek": 59.2,
+   "zUnit": -1.16,
+   "duplicate": false
+  },
+  {
+   "kind": "bust",
+   "owners": [
+    "Aron Rogers"
+   ],
+   "value": -8.91,
+   "z": -0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "George Pickens was projected 12.7 and gave Aron Rogers 3.80, the 1006th-worst miss by a projected 10-point starter in 7,160 since 2018.",
+   "baseline": "7,160 starts projected 10+",
+   "scope": "since 2018",
+   "player": "George Pickens",
+   "unitsPerWeek": 59.2,
+   "zUnit": -1.08,
+   "duplicate": false
+  },
+  {
+   "kind": "points_left",
+   "owners": [
+    "Aron Rogers"
+   ],
+   "value": 16.7,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Aron Rogers left 16.70 on the bench, the 450th-most in 1,277 team-weeks since 2018.",
+   "baseline": "1,277 team-weeks",
+   "scope": "since 2018",
+   "unitsPerWeek": 10,
+   "zUnit": 0.38,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start",
+   "owners": [
+    "Eric Olson"
+   ],
+   "value": 25.68,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Josh Allen gave Eric Olson 25.68, the 1118th-best start in 11,396 player-weeks since 2018.",
+   "baseline": "11,396 starts",
+   "scope": "since 2018",
+   "player": "Josh Allen",
+   "unitsPerWeek": 94.2,
+   "zUnit": 1.29,
+   "duplicate": false
+  },
+  {
+   "kind": "top_start_in_a_loss",
+   "owners": [
+    "Eric Olson"
+   ],
+   "value": 25.68,
+   "z": 0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Eric Olson lost anyway with Josh Allen putting up 25.68, the 354th-most by one starter in a loss in 5,503 since 2018.",
+   "baseline": "5,503 starts in losses",
+   "scope": "since 2018",
+   "player": "Josh Allen",
+   "unitsPerWeek": 45.5,
+   "zUnit": 1.52,
+   "duplicate": true
+  },
+  {
+   "kind": "bench_bomb",
+   "owners": [
+    "Eric Olson"
+   ],
+   "value": 8.1,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Eric Olson left Jaylen Waddle on the bench for 8.10, the 2217th-most points by one benched player in 5,416 since 2018.",
+   "baseline": "5,416 bench player-weeks",
+   "scope": "since 2018",
+   "player": "Jaylen Waddle",
+   "unitsPerWeek": 44.8,
+   "zUnit": 0.23,
+   "duplicate": false
+  },
+  {
+   "kind": "bust",
+   "owners": [
+    "Eric Olson"
+   ],
+   "value": -8.09,
+   "z": -0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Cam Little was projected 10.1 and gave Eric Olson 2.00, the 1256th-worst miss by a projected 10-point starter in 7,160 since 2018.",
+   "baseline": "7,160 starts projected 10+",
+   "scope": "since 2018",
+   "player": "Cam Little",
+   "unitsPerWeek": 59.2,
+   "zUnit": -0.93,
+   "duplicate": false
+  },
+  {
+   "kind": "bust",
+   "owners": [
+    "Eric Olson"
+   ],
+   "value": -9.89,
+   "z": -0.0,
+   "tier": "SUPPORT",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Chris Rodriguez Jr. was projected 12.6 and gave Eric Olson 2.70, the 747th-worst miss by a projected 10-point starter in 7,160 since 2018.",
+   "baseline": "7,160 starts projected 10+",
+   "scope": "since 2018",
+   "player": "Chris Rodriguez Jr.",
+   "unitsPerWeek": 59.2,
+   "zUnit": -1.26,
+   "duplicate": false
+  },
+  {
+   "kind": "points_left",
+   "owners": [
+    "Eric Olson"
+   ],
+   "value": 5.4,
+   "z": 0.0,
+   "tier": "SUPPRESS",
+   "direction": "high",
+   "rarity": "ordinary",
+   "plain": "Eric Olson left 5.40 on the bench, the 907th-most in 1,277 team-weeks since 2018.",
+   "baseline": "1,277 team-weeks",
+   "scope": "since 2018",
+   "unitsPerWeek": 10,
+   "zUnit": -0.0,
+   "duplicate": false
+  }
+ ],
+ "note": "Generated by gen2/insights.py. The page never prints z or sigma; use `plain` and `rarity`."
+}
