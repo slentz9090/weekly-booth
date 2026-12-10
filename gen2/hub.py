@@ -14,29 +14,29 @@ from compute import DATA, load
 DOCS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "docs")
 SITE = "https://slentz9090.github.io/weekly-booth"
 
-WK = int(os.environ.get("WEEK", "12"))
+WK = int(os.environ.get("WEEK", "13"))
 
 HEAD = {
     "dlffl": {
         "league": "Dewart Lake FFL",
-        "headline": "Kent Frenger Lost By 7.92. The Tight End On His Bench Scored 15.80. So Did The One He Cut.",
+        "headline": "Adam Calvelage's Quarterback Scored 0.40. He Beat The First Place Team By 19.88 Anyway.",
         "accent": "var(--gold)",
         "meta": "12 teams · snake · 0.5 PPR",
-        "note": ("Owner of the Week: Spencer Lentz, 193.24. "
-                 "Worst Owner: Ryan Reed, 64.50."),
-        "date": "December 1, 2026",
-        "sub": "Six games, THE RACE with two weeks left, five pieces of hardware, the Bench Ledger, and twelve calls graded in public.",
+        "note": ("Owner of the Week: Doug Fields, 121.64. "
+                 "Worst Owner: Geoff Cavender, 63.48, with 63.38 left on his bench."),
+        "date": "December 10, 2026",
+        "sub": "Six games, THE RACE with one week left, five pieces of hardware, the Bench Ledger, and twelve calls graded in public.",
     },
     "foh": {
         "league": "Friends of Herb",
-        "headline": "Bob Dorsch Scored 201.30, The Most This League Has On Record, Left 36 More On His Bench, And Was Eliminated The Same Week.",
+        "headline": "Aaron Jezioro Benched Brock Purdy, Who Scored 38.32, And Lost By 10.10.",
         "accent": "var(--blue)",
         "indexAccent": "var(--gold)",
         "meta": "11 teams · auction · 0.5 PPR",
-        "note": ("Owner of the Week: Bob Dorsch, 201.30, the highest score on record. Worst Owner: "
-                 "Aaron Jezioro, 61.02, with a tight end in his lineup who did not play."),
-        "date": "December 1, 2026",
-        "sub": "Five games, a bye, THE RACE with two weeks left, the Freiermuth Rule, and eleven calls graded in public.",
+        "note": ("Owner of the Week: Ryan Kelly, 136.96. Worst Owner: "
+                 "Billy Norton, 74.38, with a defense in his lineup that was on its bye."),
+        "date": "December 10, 2026",
+        "sub": "Five games, a bye, THE RACE with one week left, the Freiermuth Rule, and eleven calls graded in public.",
     },
 }
 
@@ -50,51 +50,37 @@ EXTRA_CARDS = {
 }
 
 TEASERS = {
-    "dlffl": """Week 12 Booth is up.
+    "dlffl": """Week 13 Booth is up.
 
-Kent lost by 7.92. The tight end on his bench scored 15.80. So did the one he cut.
+Calvelage's quarterback scored 0.40. He beat first place by 19.88 anyway.
 
-Five teams at 6 and 6. Two weeks left.
+Cavender scored 63.48. He left 63.38 on his bench.
 
-Reisert took the last playoff spot from DA. Gibbs scored 50.70.
+Mama Beth beat DA by 1.32. DA is out.
 
-Doug Fields: 131, then 64.90, then 149.84.
+Howard won his fifth straight. Sunday he plays Doug Fields to stay alive. He is 0 and 13 against Doug.
 
-Casey is 6 and 6. Nobody knows how.
+Three spots left. Six teams. One week.
 
-Howard won his fourth straight with 35 points on the bench.
+Boomer went 6 and 6 and is picking against first place again.
 
-Hershberger benched a 30.50 and won anyway.
-
-Best waiver move of the week: Mama Beth.
-
-Spencer scored 193 and still benched a defense that scored 26.
-
-Boomer picked DA. DA lost by 96.90. Boomer went 5 and 7 and is picking Calvelage this week.
-
-{site}/dlffl/week-12.html
+{site}/dlffl/week-13.html
 """,
-    "foh": """Week 12 Booth is up.
+    "foh": """Week 13 Booth is up.
 
-Dorsch scored 201.30. Highest score this league has on record. He left 36 more on the bench. He was eliminated the same week.
+Jezioro benched Brock Purdy. Purdy scored 38.32. Jezioro lost by 10.10.
 
-Davis beat Smith for the eighth straight time. Perfect lineup. Three in a row.
+Smith ended Spencer's streak at eight, one short of the record Smith shares.
 
-Three teams at 8 and 3. Two weeks left.
+Davis went three weeks without leaving a point on his bench. Then he left the win there.
 
-Jezioro started a tight end who did not play. Second week in a row.
+Norton started a defense that was on its bye.
 
-Olson won with Josh Allen at 3.54.
+Four teams want the last two spots.
 
-Turner started two running backs who did not play. He has the bye this week.
+Boomer went 6 and 5.
 
-Rahul lost by 90. He plays Olson Sunday and has to win.
-
-Spencer got 7.36 points from his quarterback, his tight end and a receiver. Combined.
-
-Boomer went 5 and 6.
-
-{site}/foh/week-12.html
+{site}/foh/week-13.html
 """,
 }
 

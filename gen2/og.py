@@ -21,21 +21,21 @@ TX = "#e6eaf0"
 MUT = "#9aa4b2"
 
 CARDS = {
-    "dlffl-week-12.png": {
+    "dlffl-week-13.png": {
         "league": "Dewart Lake FFL",
-        "week": "Week 12 · 2026",
+        "week": "Week 13 · 2026",
         "accent": GOLD,
-        "headline": "Kent Frenger Lost By 7.92. The Tight End On His Bench Scored 15.80. So Did The One He Cut.",
-        "owner": "Owner of the Week · Spencer Lentz, 193.24",
-        "worst": "Worst Owner · Ryan Reed, 64.50",
+        "headline": "Adam Calvelage's Quarterback Scored 0.40. He Beat The First Place Team By 19.88 Anyway.",
+        "owner": "Owner of the Week · Doug Fields, 121.64",
+        "worst": "Worst Owner · Geoff Cavender, 63.48",
     },
-    "foh-week-12.png": {
+    "foh-week-13.png": {
         "league": "Friends of Herb",
-        "week": "Week 12 · 2026",
+        "week": "Week 13 · 2026",
         "accent": BLUE,
-        "headline": "Bob Dorsch Scored 201.30, The Most This League Has On Record, Left 36 More On His Bench, And Was Eliminated The Same Week.",
-        "owner": "Owner of the Week · Bob Dorsch, 201.30",
-        "worst": "Worst Owner · Aaron Jezioro, 61.02",
+        "headline": "Aaron Jezioro Benched Brock Purdy, Who Scored 38.32, And Lost By 10.10.",
+        "owner": "Owner of the Week · Ryan Kelly, 136.96",
+        "worst": "Worst Owner · Billy Norton, 74.38",
     },
 }
 
