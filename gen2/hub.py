@@ -54,7 +54,7 @@ TEASERS = {
 
 Howard beat Doug Fields for the first time in 14 tries. Perfect lineup. Sixth straight win. He missed the playoffs on points.
 
-Reisert got the last spot by 0.84. Hershberger had 31.50 on his bench in that game.
+Reisert won by 0.84 to take the last spot. Hershberger had 31.50 on his bench in that game.
 
 Cavender is the two seed. Six teams outscored him.
 
@@ -64,9 +64,11 @@ Semifinals, two weeks: Lentz vs Reisert, Cavender vs Frenger.
 
 Boomer went 7 and 5.
 
+Stay to the end of the page for the Custer Awards.
+
 {site}/dlffl/week-14.html
 """,
-    "foh": """Week 14 Booth is up. The bracket is set.
+    "foh": """Week 14 Booth is up. Four teams left, and the guy with the most points is not one of them.
 
 Davis led the league in points and missed the playoffs. Olson beat him for the ninth time in ten.
 
@@ -79,6 +81,8 @@ Smith is the four seed. He is seventh in points.
 Semifinals this week: Lentz vs Smith, Rogers vs Olson.
 
 Boomer went 6 and 5 and picked Smith.
+
+Stay to the end of the page for the Custer Awards.
 
 {site}/foh/week-14.html
 """,

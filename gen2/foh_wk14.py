@@ -15,6 +15,7 @@ import os
 
 import booth
 import race
+import custer_wk14
 from booth import award, boomer, byecard, calls_list, gil, graded_list, jump, ledger, mcard
 from compute import DATA, by_owner, ledger_rows, load
 
@@ -35,7 +36,8 @@ NAV = (
     '<li><a href="#hardware">The Hardware</a></li>'
     '<li><a href="#ledger">The Bench Ledger</a></li>'
     '<li><a href="#wire">The Waiver Wire</a></li>'
-    '<li><a href="#next">The Playoffs</a></li></ul></nav>'
+    '<li><a href="#next">The Playoffs</a></li>'
+    '<li><a href="#custer">The Custer Awards</a></li></ul></nav>'
 )
 
 HEADLINE = "Matt Davis Scored More Points Than Anyone In The League This Season. He Missed The Playoffs."
@@ -273,6 +275,7 @@ def build():
         "The semifinals are one week, Week 15. Spencer Lentz, the first seed, plays Michael Smith, the fourth. The series is 12 and 12, and Smith won both meetings this season. Aron Rogers, the second seed, plays Eric Olson, the third. Rogers won their only meeting this season, 163.62 to 102.14 in Week 10. The final is Week 16. In the consolation games, Matt Davis plays Rahul Pahuja, Bob Dorsch plays Aaron Jezioro, and Ryan Kelly plays Michael Turner. Billy Norton has the bye. The 49ers and Chargers start it Thursday night."))
     parts.append(boomer(
         "One week. No second chances, no averaging it out. Spencer Lentz gets the one man in this league who beat him twice this year, and Smith did it with 89 points the last time. Rogers gets Olson, who just watched his quarterback score 43 and now has to ask for it again. And over in the other bracket, the two best teams that did not make it play each other for fifth place. Davis against Pahuja. Three thousand three hundred points between them and nothing to win. I picked Smith. Every number on this page says I am wrong. I have read them."))
+    parts.append(custer_wk14.foh())
     return "".join(parts)
 
 

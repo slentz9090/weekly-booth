@@ -17,6 +17,7 @@ import os
 
 import booth
 import race
+import custer_wk14
 from booth import award, boomer, calls_list, gil, graded_list, jump, ledger, mcard
 from compute import DATA, by_owner, ledger_rows, load
 
@@ -36,7 +37,8 @@ NAV = (
     '<li><a href="#hardware">The Hardware</a></li>'
     '<li><a href="#ledger">The Bench Ledger</a></li>'
     '<li><a href="#wire">The Waiver Wire</a></li>'
-    '<li><a href="#next">The Playoffs</a></li></ul></nav>'
+    '<li><a href="#next">The Playoffs</a></li>'
+    '<li><a href="#custer">The Custer Awards</a></li></ul></nav>'
 )
 
 HEADLINE = "Scott Howard Beat Doug Fields For The First Time In 14 Tries. He Missed The Playoffs Anyway."
@@ -274,6 +276,7 @@ def build():
         "The semifinals run two weeks, Weeks 15 and 16 added together. Spencer Lentz, the first seed, plays Scott Reisert, the fourth. Reisert leads the series 5 and 4, and Lentz won 165.18 to 137.68 in Week 4. Geoff Cavender, the second seed, plays Kent Frenger, the third. Frenger has won all three of their meetings, including 133.52 to 110.86 in Week 7. In the consolation games, Scott Howard plays Adam Calvelage, DA plays Doug Fields, Adam Hershberger plays Casey Couture, and Ryan Reed plays Mama Beth. The 49ers and Chargers start it Thursday night."))
     parts.append(boomer(
         "Four teams. The one in first place, the one with all the wins and none of the points, the defending champion, and the one that got in by 0.84 on a perfect lineup. Scotty won this league in 2023 and he may get Jahmyr Gibbs back, and he leads the series against first place. I have bet against Spencer Lentz four weeks running and I will make my call when Week 15 is in, but I will say this. The best record does not mean a thing now. Ask DA how far the points get you."))
+    parts.append(custer_wk14.dlffl())
     return "".join(parts)
 
 
