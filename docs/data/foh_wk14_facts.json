@@ -1,0 +1,2501 @@
+{
+ "league": "foh",
+ "leagueId": 757898,
+ "leagueName": "Friends of Herb",
+ "week": 14,
+ "generatedAt": "2026-12-17T02:16:52.481Z",
+ "matchups": [
+  {
+   "homeId": 14,
+   "home": "I Loved You Tom Brady",
+   "homeOwner": "Billy Norton",
+   "homeScore": 95.54,
+   "awayId": 1,
+   "away": "Napoleon's Army",
+   "awayOwner": "Michael Turner",
+   "awayScore": 113.56,
+   "winnerId": 1,
+   "winner": "Napoleon's Army",
+   "loserId": 14,
+   "margin": 18.02
+  },
+  {
+   "homeId": 9,
+   "home": "Midget Grinders",
+   "homeOwner": "Michael Smith",
+   "homeScore": 96.24,
+   "awayId": 10,
+   "away": "Old Man Smashers",
+   "awayOwner": "Ryan Kelly",
+   "awayScore": 85.28,
+   "winnerId": 9,
+   "winner": "Midget Grinders",
+   "loserId": 10,
+   "margin": 10.96
+  },
+  {
+   "homeId": 11,
+   "home": "Pack Up",
+   "homeOwner": "Rahul Pahuja",
+   "homeScore": 147.56,
+   "awayId": 15,
+   "away": "Kim Jong Un Pleasure Squad",
+   "awayOwner": "Aron Rogers",
+   "awayScore": 123.24,
+   "winnerId": 11,
+   "winner": "Pack Up",
+   "loserId": 15,
+   "margin": 24.32
+  },
+  {
+   "homeId": 7,
+   "home": "WPB Steel City",
+   "homeOwner": "Bob Dorsch",
+   "homeScore": 99.38,
+   "awayId": 2,
+   "away": "Balls Deep",
+   "awayOwner": "Spencer Lentz",
+   "awayScore": 129.22,
+   "winnerId": 2,
+   "winner": "Balls Deep",
+   "loserId": 7,
+   "margin": 29.84
+  },
+  {
+   "homeId": 6,
+   "home": "Dallas Dawgs",
+   "homeOwner": "Matt Davis",
+   "homeScore": 96.88,
+   "awayId": 16,
+   "away": "Colorado Narcoleptic Kestrels",
+   "awayOwner": "Eric Olson",
+   "awayScore": 113.44,
+   "winnerId": 16,
+   "winner": "Colorado Narcoleptic Kestrels",
+   "loserId": 6,
+   "margin": 16.56
+  }
+ ],
+ "byes": [
+  {
+   "teamId": 5,
+   "name": "| croup",
+   "owner": "Aaron Jezioro",
+   "score": 116.18
+  }
+ ],
+ "perTeam": [
+  {
+   "teamId": 1,
+   "name": "Napoleon's Army",
+   "owner": "Michael Turner",
+   "score": 113.56,
+   "actual": 113.56,
+   "optimal": 120.06,
+   "left": 6.5,
+   "eff": 94.6,
+   "worst": {
+    "delta": 1.3,
+    "slot": "FLEX",
+    "started": "Zach Charbonnet",
+    "startedPts": 15.9,
+    "benched": "Tre Tucker",
+    "benchedPts": 17.2
+   },
+   "top": [
+    {
+     "n": "Chris Olave",
+     "pos": "WR",
+     "pts": 26.1,
+     "proj": 11.88
+    },
+    {
+     "n": "Drake London",
+     "pos": "WR",
+     "pts": 24.6,
+     "proj": 11.25
+    },
+    {
+     "n": "Jayden Daniels",
+     "pos": "QB",
+     "pts": 16.66,
+     "proj": 20.46
+    }
+   ],
+   "bust": {
+    "n": "Chase McLaughlin",
+    "pos": "K",
+    "pts": 2,
+    "proj": 8.56,
+    "miss": -6.56
+   },
+   "bestBench": {
+    "n": "Tre Tucker",
+    "pos": "WR",
+    "pts": 17.2
+   },
+   "benchTop": [
+    {
+     "n": "Tre Tucker",
+     "pos": "WR",
+     "pts": 17.2,
+     "proj": 7.22
+    },
+    {
+     "n": "Garrett Wilson",
+     "pos": "WR",
+     "pts": 7.1,
+     "proj": 10.93
+    }
+   ],
+   "starterLow": [
+    {
+     "n": "Dallas Goedert",
+     "pos": "TE",
+     "slot": "TE",
+     "pts": 0,
+     "proj": 0
+    },
+    {
+     "n": "Broncos D/ST",
+     "pos": "D/ST",
+     "slot": "D/ST",
+     "pts": 1,
+     "proj": 6.62
+    }
+   ],
+   "starters": [
+    {
+     "n": "Drake London",
+     "pos": "WR",
+     "slot": "WR",
+     "pts": 24.6,
+     "proj": 11.25
+    },
+    {
+     "n": "Chris Olave",
+     "pos": "WR",
+     "slot": "WR",
+     "pts": 26.1,
+     "proj": 11.88
+    },
+    {
+     "n": "Dallas Goedert",
+     "pos": "TE",
+     "slot": "TE",
+     "pts": 0,
+     "proj": 0
+    },
+    {
+     "n": "Broncos D/ST",
+     "pos": "D/ST",
+     "slot": "D/ST",
+     "pts": 1,
+     "proj": 6.62
+    },
+    {
+     "n": "J.K. Dobbins",
+     "pos": "RB",
+     "slot": "RB",
+     "pts": 10.7,
+     "proj": 3.37
+    },
+    {
+     "n": "Zach Charbonnet",
+     "pos": "RB",
+     "slot": "FLEX",
+     "pts": 15.9,
+     "proj": 17.26
+    },
+    {
+     "n": "Josh Jacobs",
+     "pos": "RB",
+     "slot": "RB",
+     "pts": 16.6,
+     "proj": 14.15
+    },
+    {
+     "n": "Chase McLaughlin",
+     "pos": "K",
+     "slot": "K",
+     "pts": 2,
+     "proj": 8.56
+    },
+    {
+     "n": "Jayden Daniels",
+     "pos": "QB",
+     "slot": "QB",
+     "pts": 16.66,
+     "proj": 20.46
+    }
+   ],
+   "bench": [
+    {
+     "n": "Lamar Jackson",
+     "pos": "QB",
+     "pts": 0,
+     "proj": 0
+    },
+    {
+     "n": "Garrett Wilson",
+     "pos": "WR",
+     "pts": 7.1,
+     "proj": 10.93
+    },
+    {
+     "n": "Breece Hall",
+     "pos": "RB",
+     "pts": 7.1,
+     "proj": 11.43
+    },
+    {
+     "n": "Aaron Rodgers",
+     "pos": "QB",
+     "pts": 0,
+     "proj": 0
+    },
+    {
+     "n": "Tre Tucker",
+     "pos": "WR",
+     "pts": 17.2,
+     "proj": 7.22
+    }
+   ],
+   "allPlay": "6-3",
+   "expWins": 0.667
+  },
+  {
+   "teamId": 2,
+   "name": "Balls Deep",
+   "owner": "Spencer Lentz",
+   "score": 129.22,
+   "actual": 129.22,
+   "optimal": 137.84,
+   "left": 8.62,
+   "eff": 93.7,
+   "worst": {
+    "delta": 7.62,
+    "slot": "QB",
+    "started": "Patrick Mahomes",
+    "startedPts": 17.92,
+    "benched": "Cam Ward",
+    "benchedPts": 25.54
+   },
+   "top": [
+    {
+     "n": "Chuba Hubbard",
+     "pos": "RB",
+     "pts": 40.5,
+     "proj": 22.04
+    },
+    {
+     "n": "Patrick Mahomes",
+     "pos": "QB",
+     "pts": 17.92,
+     "proj": 20.79
+    },
+    {
+     "n": "Ka'imi Fairbairn",
+     "pos": "K",
+     "pts": 15,
+     "proj": 10.27
+    }
+   ],
+   "bust": {
+    "n": "Kenneth Walker III",
+    "pos": "RB",
+    "pts": 9,
+    "proj": 21.2,
+    "miss": -12.2
+   },
+   "bestBench": {
+    "n": "Cam Ward",
+    "pos": "QB",
+    "pts": 25.54
+   },
+   "benchTop": [
+    {
+     "n": "Cam Ward",
+     "pos": "QB",
+     "pts": 25.54,
+     "proj": 19.08
+    },
+    {
+     "n": "49ers D/ST",
+     "pos": "D/ST",
+     "pts": 11,
+     "proj": 6.29
+    }
+   ],
+   "starterLow": [
+    {
+     "n": "Sione Vaki",
+     "pos": "RB",
+     "slot": "FLEX",
+     "pts": 5.4,
+     "proj": 15.91
+    },
+    {
+     "n": "Tee Higgins",
+     "pos": "WR",
+     "slot": "WR",
+     "pts": 6.1,
+     "proj": 11.09
+    }
+   ],
+   "starters": [
+    {
+     "n": "Nico Collins",
+     "pos": "WR",
+     "slot": "WR",
+     "pts": 11.8,
+     "proj": 12.09
+    },
+    {
+     "n": "Kenneth Walker III",
+     "pos": "RB",
+     "slot": "RB",
+     "pts": 9,
+     "proj": 21.2
+    },
+    {
+     "n": "Tee Higgins",
+     "pos": "WR",
+     "slot": "WR",
+     "pts": 6.1,
+     "proj": 11.09
+    },
+    {
+     "n": "Chuba Hubbard",
+     "pos": "RB",
+     "slot": "RB",
+     "pts": 40.5,
+     "proj": 22.04
+    },
+    {
+     "n": "Patrick Mahomes",
+     "pos": "QB",
+     "slot": "QB",
+     "pts": 17.92,
+     "proj": 20.79
+    },
+    {
+     "n": "Vikings D/ST",
+     "pos": "D/ST",
+     "slot": "D/ST",
+     "pts": 10,
+     "proj": 7.8
+    },
+    {
+     "n": "Ka'imi Fairbairn",
+     "pos": "K",
+     "slot": "K",
+     "pts": 15,
+     "proj": 10.27
+    },
+    {
+     "n": "Harold Fannin Jr.",
+     "pos": "TE",
+     "slot": "TE",
+     "pts": 13.5,
+     "proj": 9.17
+    },
+    {
+     "n": "Sione Vaki",
+     "pos": "RB",
+     "slot": "FLEX",
+     "pts": 5.4,
+     "proj": 15.91
+    }
+   ],
+   "bench": [
+    {
+     "n": "Javonte Williams",
+     "pos": "RB",
+     "pts": 0,
+     "proj": 0
+    },
+    {
+     "n": "Parker Washington",
+     "pos": "WR",
+     "pts": 0,
+     "proj": 0
+    },
+    {
+     "n": "49ers D/ST",
+     "pos": "D/ST",
+     "pts": 11,
+     "proj": 6.29
+    },
+    {
+     "n": "Emmett Johnson",
+     "pos": "RB",
+     "pts": 0.4,
+     "proj": 5.62
+    },
+    {
+     "n": "Cam Ward",
+     "pos": "QB",
+     "pts": 25.54,
+     "proj": 19.08
+    }
+   ],
+   "allPlay": "8-1",
+   "expWins": 0.889
+  },
+  {
+   "teamId": 5,
+   "name": "| croup",
+   "owner": "Aaron Jezioro",
+   "score": 116.18,
+   "actual": 116.18,
+   "optimal": 117.38,
+   "left": 1.2,
+   "eff": 99,
+   "worst": {
+    "delta": 1.2,
+    "slot": "TE",
+    "started": "Dalton Kincaid",
+    "startedPts": 5.8,
+    "benched": "Brock Bowers",
+    "benchedPts": 7
+   },
+   "top": [
+    {
+     "n": "Brock Purdy",
+     "pos": "QB",
+     "pts": 23.48,
+     "proj": 24.21
+    },
+    {
+     "n": "Carnell Tate",
+     "pos": "WR",
+     "pts": 22.2,
+     "proj": 12.86
+    },
+    {
+     "n": "Chase Brown",
+     "pos": "RB",
+     "pts": 19,
+     "proj": 10.1
+    }
+   ],
+   "bust": {
+    "n": "Ja'Marr Chase",
+    "pos": "WR",
+    "pts": 11.5,
+    "proj": 17.7,
+    "miss": -6.2
+   },
+   "bestBench": {
+    "n": "Trevor Lawrence",
+    "pos": "QB",
+    "pts": 9.2
+   },
+   "benchTop": [
+    {
+     "n": "Trevor Lawrence",
+     "pos": "QB",
+     "pts": 9.2,
+     "proj": 18.41
+    },
+    {
+     "n": "Braelon Allen",
+     "pos": "RB",
+     "pts": 7.8,
+     "proj": 8.71
+    }
+   ],
+   "starterLow": [
+    {
+     "n": "Dalton Kincaid",
+     "pos": "TE",
+     "slot": "TE",
+     "pts": 5.8,
+     "proj": 6.17
+    },
+    {
+     "n": "Will Reichard",
+     "pos": "K",
+     "slot": "K",
+     "pts": 6,
+     "proj": 10.23
+    }
+   ],
+   "starters": [
+    {
+     "n": "Ja'Marr Chase",
+     "pos": "WR",
+     "slot": "WR",
+     "pts": 11.5,
+     "proj": 17.7
+    },
+    {
+     "n": "Chase Brown",
+     "pos": "RB",
+     "slot": "RB",
+     "pts": 19,
+     "proj": 10.1
+    },
+    {
+     "n": "Rome Odunze",
+     "pos": "WR",
+     "slot": "WR",
+     "pts": 8.3,
+     "proj": 11.47
+    },
+    {
+     "n": "Carnell Tate",
+     "pos": "WR",
+     "slot": "FLEX",
+     "pts": 22.2,
+     "proj": 12.86
+    },
+    {
+     "n": "Jaylen Warren",
+     "pos": "RB",
+     "slot": "RB",
+     "pts": 7.9,
+     "proj": 12
+    },
+    {
+     "n": "Brock Purdy",
+     "pos": "QB",
+     "slot": "QB",
+     "pts": 23.48,
+     "proj": 24.21
+    },
+    {
+     "n": "Will Reichard",
+     "pos": "K",
+     "slot": "K",
+     "pts": 6,
+     "proj": 10.23
+    },
+    {
+     "n": "Buccaneers D/ST",
+     "pos": "D/ST",
+     "slot": "D/ST",
+     "pts": 12,
+     "proj": 6.3
+    },
+    {
+     "n": "Dalton Kincaid",
+     "pos": "TE",
+     "slot": "TE",
+     "pts": 5.8,
+     "proj": 6.17
+    }
+   ],
+   "bench": [
+    {
+     "n": "Brock Bowers",
+     "pos": "TE",
+     "pts": 7,
+     "proj": 13.53
+    },
+    {
+     "n": "Trevor Lawrence",
+     "pos": "QB",
+     "pts": 9.2,
+     "proj": 18.41
+    },
+    {
+     "n": "Denzel Boston",
+     "pos": "WR",
+     "pts": 2.2,
+     "proj": 9.84
+    },
+    {
+     "n": "Konata Mumpfield",
+     "pos": "WR",
+     "pts": 7.2,
+     "proj": 7.79
+    },
+    {
+     "n": "Braelon Allen",
+     "pos": "RB",
+     "pts": 7.8,
+     "proj": 8.71
+    }
+   ],
+   "allPlay": "0-0",
+   "expWins": null
+  },
+  {
+   "teamId": 6,
+   "name": "Dallas Dawgs",
+   "owner": "Matt Davis",
+   "score": 96.88,
+   "actual": 96.88,
+   "optimal": 112.78,
+   "left": 15.9,
+   "eff": 85.9,
+   "worst": {
+    "delta": 12.4,
+    "slot": "FLEX",
+    "started": "Quinshon Judkins",
+    "startedPts": 0,
+    "benched": "KC Concepcion",
+    "benchedPts": 12.4
+   },
+   "top": [
+    {
+     "n": "Jameson Williams",
+     "pos": "WR",
+     "pts": 30.5,
+     "proj": 12.93
+    },
+    {
+     "n": "Jason Sanders",
+     "pos": "K",
+     "pts": 19,
+     "proj": 10.98
+    },
+    {
+     "n": "Tetairoa McMillan",
+     "pos": "WR",
+     "pts": 15.6,
+     "proj": 13.15
+    }
+   ],
+   "bust": {
+    "n": "Bucky Irving",
+    "pos": "RB",
+    "pts": 7.8,
+    "proj": 19.57,
+    "miss": -11.77
+   },
+   "bestBench": {
+    "n": "KC Concepcion",
+    "pos": "WR",
+    "pts": 12.4
+   },
+   "benchTop": [
+    {
+     "n": "KC Concepcion",
+     "pos": "WR",
+     "pts": 12.4,
+     "proj": 10.21
+    },
+    {
+     "n": "Matthew Stafford",
+     "pos": "QB",
+     "pts": 5.04,
+     "proj": 15.49
+    }
+   ],
+   "starterLow": [
+    {
+     "n": "Jahmyr Gibbs",
+     "pos": "RB",
+     "slot": "RB",
+     "pts": 0,
+     "proj": 0
+    },
+    {
+     "n": "Quinshon Judkins",
+     "pos": "RB",
+     "slot": "FLEX",
+     "pts": 0,
+     "proj": 0
+    }
+   ],
+   "starters": [
+    {
+     "n": "Jahmyr Gibbs",
+     "pos": "RB",
+     "slot": "RB",
+     "pts": 0,
+     "proj": 0
+    },
+    {
+     "n": "Bucky Irving",
+     "pos": "RB",
+     "slot": "RB",
+     "pts": 7.8,
+     "proj": 19.57
+    },
+    {
+     "n": "Tetairoa McMillan",
+     "pos": "WR",
+     "slot": "WR",
+     "pts": 15.6,
+     "proj": 13.15
+    },
+    {
+     "n": "Quinshon Judkins",
+     "pos": "RB",
+     "slot": "FLEX",
+     "pts": 0,
+     "proj": 0
+    },
+    {
+     "n": "Joe Burrow",
+     "pos": "QB",
+     "slot": "QB",
+     "pts": 14.68,
+     "proj": 22.55
+    },
+    {
+     "n": "Jameson Williams",
+     "pos": "WR",
+     "slot": "WR",
+     "pts": 30.5,
+     "proj": 12.93
+    },
+    {
+     "n": "T.J. Hockenson",
+     "pos": "TE",
+     "slot": "TE",
+     "pts": 7.3,
+     "proj": 9.24
+    },
+    {
+     "n": "Jason Sanders",
+     "pos": "K",
+     "slot": "K",
+     "pts": 19,
+     "proj": 10.98
+    },
+    {
+     "n": "Raiders D/ST",
+     "pos": "D/ST",
+     "slot": "D/ST",
+     "pts": 2,
+     "proj": 7.89
+    }
+   ],
+   "bench": [
+    {
+     "n": "Kyren Williams",
+     "pos": "RB",
+     "pts": 3.5,
+     "proj": 10.74
+    },
+    {
+     "n": "Tyler Warren",
+     "pos": "TE",
+     "pts": 4.9,
+     "proj": 7.17
+    },
+    {
+     "n": "Matthew Stafford",
+     "pos": "QB",
+     "pts": 5.04,
+     "proj": 15.49
+    },
+    {
+     "n": "Brandon Aubrey",
+     "pos": "K",
+     "pts": 0,
+     "proj": 0
+    },
+    {
+     "n": "KC Concepcion",
+     "pos": "WR",
+     "pts": 12.4,
+     "proj": 10.21
+    }
+   ],
+   "allPlay": "3-6",
+   "expWins": 0.333
+  },
+  {
+   "teamId": 7,
+   "name": "WPB Steel City",
+   "owner": "Bob Dorsch",
+   "score": 99.38,
+   "actual": 99.38,
+   "optimal": 128.38,
+   "left": 29,
+   "eff": 77.4,
+   "worst": {
+    "delta": 13,
+    "slot": "WR",
+    "started": "DeVonta Smith",
+    "startedPts": 0,
+    "benched": "Jalen Coker",
+    "benchedPts": 13
+   },
+   "top": [
+    {
+     "n": "Jordan Love",
+     "pos": "QB",
+     "pts": 35.28,
+     "proj": 19.39
+    },
+    {
+     "n": "Zay Flowers",
+     "pos": "WR",
+     "pts": 19.8,
+     "proj": 11.8
+    },
+    {
+     "n": "Bijan Robinson",
+     "pos": "RB",
+     "pts": 12.9,
+     "proj": 17.37
+    }
+   ],
+   "bust": {
+    "n": "DeVonta Smith",
+    "pos": "WR",
+    "pts": 0,
+    "proj": 15.71,
+    "miss": -15.71
+   },
+   "bestBench": {
+    "n": "Seahawks D/ST",
+    "pos": "D/ST",
+    "pts": 15
+   },
+   "benchTop": [
+    {
+     "n": "Seahawks D/ST",
+     "pos": "D/ST",
+     "pts": 15,
+     "proj": 7.99
+    },
+    {
+     "n": "Jalen Coker",
+     "pos": "WR",
+     "pts": 13,
+     "proj": 9.84
+    }
+   ],
+   "starterLow": [
+    {
+     "n": "DeVonta Smith",
+     "pos": "WR",
+     "slot": "WR",
+     "pts": 0,
+     "proj": 15.71
+    },
+    {
+     "n": "Steelers D/ST",
+     "pos": "D/ST",
+     "slot": "D/ST",
+     "pts": 4,
+     "proj": 6.64
+    }
+   ],
+   "starters": [
+    {
+     "n": "Bijan Robinson",
+     "pos": "RB",
+     "slot": "RB",
+     "pts": 12.9,
+     "proj": 17.37
+    },
+    {
+     "n": "Zay Flowers",
+     "pos": "WR",
+     "slot": "WR",
+     "pts": 19.8,
+     "proj": 11.8
+    },
+    {
+     "n": "DeVonta Smith",
+     "pos": "WR",
+     "slot": "WR",
+     "pts": 0,
+     "proj": 15.71
+    },
+    {
+     "n": "Sam LaPorta",
+     "pos": "TE",
+     "slot": "TE",
+     "pts": 4.3,
+     "proj": 10.62
+    },
+    {
+     "n": "Jordan Love",
+     "pos": "QB",
+     "slot": "QB",
+     "pts": 35.28,
+     "proj": 19.39
+    },
+    {
+     "n": "Steelers D/ST",
+     "pos": "D/ST",
+     "slot": "D/ST",
+     "pts": 4,
+     "proj": 6.64
+    },
+    {
+     "n": "Spencer Shrader",
+     "pos": "K",
+     "slot": "K",
+     "pts": 9,
+     "proj": 10.36
+    },
+    {
+     "n": "Rhamondre Stevenson",
+     "pos": "RB",
+     "slot": "RB",
+     "pts": 5.5,
+     "proj": 15.06
+    },
+    {
+     "n": "Derrick Henry",
+     "pos": "RB",
+     "slot": "FLEX",
+     "pts": 8.6,
+     "proj": 15.87
+    }
+   ],
+   "bench": [
+    {
+     "n": "Saquon Barkley",
+     "pos": "RB",
+     "pts": 5.6,
+     "proj": 13.41
+    },
+    {
+     "n": "Jordan Mason",
+     "pos": "RB",
+     "pts": 10.5,
+     "proj": 9.96
+    },
+    {
+     "n": "Jalen Coker",
+     "pos": "WR",
+     "pts": 13,
+     "proj": 9.84
+    },
+    {
+     "n": "Josh Cameron",
+     "pos": "WR",
+     "pts": 7.4,
+     "proj": 8.1
+    },
+    {
+     "n": "Seahawks D/ST",
+     "pos": "D/ST",
+     "pts": 15,
+     "proj": 7.99
+    }
+   ],
+   "allPlay": "4-5",
+   "expWins": 0.444
+  },
+  {
+   "teamId": 9,
+   "name": "Midget Grinders",
+   "owner": "Michael Smith",
+   "score": 96.24,
+   "actual": 96.24,
+   "optimal": 105.14,
+   "left": 8.9,
+   "eff": 91.5,
+   "worst": {
+    "delta": 8.9,
+    "slot": "FLEX",
+    "started": "Mike Evans",
+    "startedPts": 2.3,
+    "benched": "Deebo Samuel Sr.",
+    "benchedPts": 11.2
+   },
+   "top": [
+    {
+     "n": "Jonathan Taylor",
+     "pos": "RB",
+     "pts": 23.5,
+     "proj": 16.56
+    },
+    {
+     "n": "Travis Kelce",
+     "pos": "TE",
+     "pts": 21.5,
+     "proj": 9.12
+    },
+    {
+     "n": "Khalil Shakir",
+     "pos": "WR",
+     "pts": 16.8,
+     "proj": 8.57
+    }
+   ],
+   "bust": {
+    "n": "Fernando Mendoza",
+    "pos": "QB",
+    "pts": 10.34,
+    "proj": 21.74,
+    "miss": -11.4
+   },
+   "bestBench": {
+    "n": "Deebo Samuel Sr.",
+    "pos": "WR",
+    "pts": 11.2
+   },
+   "benchTop": [
+    {
+     "n": "Deebo Samuel Sr.",
+     "pos": "WR",
+     "pts": 11.2,
+     "proj": 10.64
+    },
+    {
+     "n": "Woody Marks",
+     "pos": "RB",
+     "pts": 7,
+     "proj": 9.53
+    }
+   ],
+   "starterLow": [
+    {
+     "n": "Packers D/ST",
+     "pos": "D/ST",
+     "slot": "D/ST",
+     "pts": 1,
+     "proj": 5.94
+    },
+    {
+     "n": "Tyler Bass",
+     "pos": "K",
+     "slot": "K",
+     "pts": 2,
+     "proj": 10.26
+    }
+   ],
+   "starters": [
+    {
+     "n": "Jonathan Taylor",
+     "pos": "RB",
+     "slot": "RB",
+     "pts": 23.5,
+     "proj": 16.56
+    },
+    {
+     "n": "Mike Evans",
+     "pos": "WR",
+     "slot": "FLEX",
+     "pts": 2.3,
+     "proj": 12.58
+    },
+    {
+     "n": "DK Metcalf",
+     "pos": "WR",
+     "slot": "WR",
+     "pts": 10.6,
+     "proj": 8.43
+    },
+    {
+     "n": "Travis Kelce",
+     "pos": "TE",
+     "slot": "TE",
+     "pts": 21.5,
+     "proj": 9.12
+    },
+    {
+     "n": "Aaron Jones Sr.",
+     "pos": "RB",
+     "slot": "RB",
+     "pts": 8.2,
+     "proj": 9.86
+    },
+    {
+     "n": "Tyler Bass",
+     "pos": "K",
+     "slot": "K",
+     "pts": 2,
+     "proj": 10.26
+    },
+    {
+     "n": "Khalil Shakir",
+     "pos": "WR",
+     "slot": "WR",
+     "pts": 16.8,
+     "proj": 8.57
+    },
+    {
+     "n": "Packers D/ST",
+     "pos": "D/ST",
+     "slot": "D/ST",
+     "pts": 1,
+     "proj": 5.94
+    },
+    {
+     "n": "Fernando Mendoza",
+     "pos": "QB",
+     "slot": "QB",
+     "pts": 10.34,
+     "proj": 21.74
+    }
+   ],
+   "bench": [
+    {
+     "n": "Dak Prescott",
+     "pos": "QB",
+     "pts": 0,
+     "proj": 0
+    },
+    {
+     "n": "Deebo Samuel Sr.",
+     "pos": "WR",
+     "pts": 11.2,
+     "proj": 10.64
+    },
+    {
+     "n": "Woody Marks",
+     "pos": "RB",
+     "pts": 7,
+     "proj": 9.53
+    },
+    {
+     "n": "Keenan Allen",
+     "pos": "WR",
+     "pts": 4.4,
+     "proj": 6.85
+    },
+    {
+     "n": "Samaje Perine",
+     "pos": "RB",
+     "pts": 2.6,
+     "proj": 7.4
+    }
+   ],
+   "allPlay": "2-7",
+   "expWins": 0.222
+  },
+  {
+   "teamId": 10,
+   "name": "Old Man Smashers",
+   "owner": "Ryan Kelly",
+   "score": 85.28,
+   "actual": 85.28,
+   "optimal": 93.68,
+   "left": 8.4,
+   "eff": 91,
+   "worst": {
+    "delta": 5.7,
+    "slot": "RB",
+    "started": "Ameer Abdullah",
+    "startedPts": 0,
+    "benched": "Cam Skattebo",
+    "benchedPts": 5.7
+   },
+   "top": [
+    {
+     "n": "Caleb Williams",
+     "pos": "QB",
+     "pts": 20.88,
+     "proj": 22.59
+    },
+    {
+     "n": "Jakobi Meyers",
+     "pos": "WR",
+     "pts": 19.3,
+     "proj": 10.65
+    },
+    {
+     "n": "Justin Jefferson",
+     "pos": "WR",
+     "pts": 11.8,
+     "proj": 17.17
+    }
+   ],
+   "bust": {
+    "n": "Justin Jefferson",
+    "pos": "WR",
+    "pts": 11.8,
+    "proj": 17.17,
+    "miss": -5.37
+   },
+   "bestBench": {
+    "n": "Cam Skattebo",
+    "pos": "RB",
+    "pts": 5.7
+   },
+   "benchTop": [
+    {
+     "n": "Cam Skattebo",
+     "pos": "RB",
+     "pts": 5.7,
+     "proj": 7.78
+    },
+    {
+     "n": "Kyle Pitts Sr.",
+     "pos": "TE",
+     "pts": 4.8,
+     "proj": 5.6
+    }
+   ],
+   "starterLow": [
+    {
+     "n": "Ameer Abdullah",
+     "pos": "RB",
+     "slot": "RB",
+     "pts": 0,
+     "proj": 2.2
+    },
+    {
+     "n": "Chig Okonkwo",
+     "pos": "TE",
+     "slot": "TE",
+     "pts": 2.7,
+     "proj": 6.69
+    }
+   ],
+   "starters": [
+    {
+     "n": "Justin Jefferson",
+     "pos": "WR",
+     "slot": "WR",
+     "pts": 11.8,
+     "proj": 17.17
+    },
+    {
+     "n": "Rashee Rice",
+     "pos": "WR",
+     "slot": "WR",
+     "pts": 4,
+     "proj": 8.46
+    },
+    {
+     "n": "Caleb Williams",
+     "pos": "QB",
+     "slot": "QB",
+     "pts": 20.88,
+     "proj": 22.59
+    },
+    {
+     "n": "Jakobi Meyers",
+     "pos": "WR",
+     "slot": "FLEX",
+     "pts": 19.3,
+     "proj": 10.65
+    },
+    {
+     "n": "Blake Corum",
+     "pos": "RB",
+     "slot": "RB",
+     "pts": 11.6,
+     "proj": 16.51
+    },
+    {
+     "n": "Chris Boswell",
+     "pos": "K",
+     "slot": "K",
+     "pts": 11,
+     "proj": 8.97
+    },
+    {
+     "n": "Lions D/ST",
+     "pos": "D/ST",
+     "slot": "D/ST",
+     "pts": 4,
+     "proj": 5.93
+    },
+    {
+     "n": "Chig Okonkwo",
+     "pos": "TE",
+     "slot": "TE",
+     "pts": 2.7,
+     "proj": 6.69
+    },
+    {
+     "n": "Ameer Abdullah",
+     "pos": "RB",
+     "slot": "RB",
+     "pts": 0,
+     "proj": 2.2
+    }
+   ],
+   "bench": [
+    {
+     "n": "TreVeyon Henderson",
+     "pos": "RB",
+     "pts": 0,
+     "proj": 0
+    },
+    {
+     "n": "Kyle Pitts Sr.",
+     "pos": "TE",
+     "pts": 4.8,
+     "proj": 5.6
+    },
+    {
+     "n": "Tyler Allgeier",
+     "pos": "RB",
+     "pts": 0,
+     "proj": 0
+    },
+    {
+     "n": "Cam Skattebo",
+     "pos": "RB",
+     "pts": 5.7,
+     "proj": 7.78
+    },
+    {
+     "n": "Devaughn Vele",
+     "pos": "WR",
+     "pts": 4.6,
+     "proj": 6.91
+    }
+   ],
+   "allPlay": "0-9",
+   "expWins": 0
+  },
+  {
+   "teamId": 11,
+   "name": "Pack Up",
+   "owner": "Rahul Pahuja",
+   "score": 147.56,
+   "actual": 147.56,
+   "optimal": 175.18,
+   "left": 27.62,
+   "eff": 84.2,
+   "worst": {
+    "delta": 21.92,
+    "slot": "QB",
+    "started": "C.J. Stroud",
+    "startedPts": 15.26,
+    "benched": "Bryce Young",
+    "benchedPts": 37.18
+   },
+   "top": [
+    {
+     "n": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "pts": 43.6,
+     "proj": 17.47
+    },
+    {
+     "n": "Matthew Golden",
+     "pos": "WR",
+     "pts": 23.4,
+     "proj": 14.77
+    },
+    {
+     "n": "Isaiah Likely",
+     "pos": "TE",
+     "pts": 16.1,
+     "proj": 9.03
+    }
+   ],
+   "bust": {
+    "n": "C.J. Stroud",
+    "pos": "QB",
+    "pts": 15.26,
+    "proj": 23.28,
+    "miss": -8.02
+   },
+   "bestBench": {
+    "n": "Bryce Young",
+    "pos": "QB",
+    "pts": 37.18
+   },
+   "benchTop": [
+    {
+     "n": "Bryce Young",
+     "pos": "QB",
+     "pts": 37.18,
+     "proj": 21.68
+    },
+    {
+     "n": "Luther Burden III",
+     "pos": "WR",
+     "pts": 16.1,
+     "proj": 10.86
+    }
+   ],
+   "starterLow": [
+    {
+     "n": "Bears D/ST",
+     "pos": "D/ST",
+     "slot": "D/ST",
+     "pts": 2,
+     "proj": 8.31
+    },
+    {
+     "n": "Jake Bates",
+     "pos": "K",
+     "slot": "K",
+     "pts": 9,
+     "proj": 11.18
+    }
+   ],
+   "starters": [
+    {
+     "n": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "slot": "WR",
+     "pts": 43.6,
+     "proj": 17.47
+    },
+    {
+     "n": "Christian McCaffrey",
+     "pos": "RB",
+     "slot": "RB",
+     "pts": 12.1,
+     "proj": 16.86
+    },
+    {
+     "n": "Kyle Monangai",
+     "pos": "RB",
+     "slot": "FLEX",
+     "pts": 15.7,
+     "proj": 16.75
+    },
+    {
+     "n": "Matthew Golden",
+     "pos": "WR",
+     "slot": "WR",
+     "pts": 23.4,
+     "proj": 14.77
+    },
+    {
+     "n": "Isaiah Likely",
+     "pos": "TE",
+     "slot": "TE",
+     "pts": 16.1,
+     "proj": 9.03
+    },
+    {
+     "n": "C.J. Stroud",
+     "pos": "QB",
+     "slot": "QB",
+     "pts": 15.26,
+     "proj": 23.28
+    },
+    {
+     "n": "Jonah Coleman",
+     "pos": "RB",
+     "slot": "RB",
+     "pts": 10.4,
+     "proj": 16.09
+    },
+    {
+     "n": "Bears D/ST",
+     "pos": "D/ST",
+     "slot": "D/ST",
+     "pts": 2,
+     "proj": 8.31
+    },
+    {
+     "n": "Jake Bates",
+     "pos": "K",
+     "slot": "K",
+     "pts": 9,
+     "proj": 11.18
+    }
+   ],
+   "bench": [
+    {
+     "n": "Bryce Young",
+     "pos": "QB",
+     "pts": 37.18,
+     "proj": 21.68
+    },
+    {
+     "n": "Luther Burden III",
+     "pos": "WR",
+     "pts": 16.1,
+     "proj": 10.86
+    },
+    {
+     "n": "Rachaad White",
+     "pos": "RB",
+     "pts": 3,
+     "proj": 2.01
+    },
+    {
+     "n": "Tank Dell",
+     "pos": "WR",
+     "pts": 4.5,
+     "proj": 7.32
+    },
+    {
+     "n": "Bills D/ST",
+     "pos": "D/ST",
+     "pts": -3,
+     "proj": 6.69
+    }
+   ],
+   "allPlay": "9-0",
+   "expWins": 1
+  },
+  {
+   "teamId": 14,
+   "name": "I Loved You Tom Brady",
+   "owner": "Billy Norton",
+   "score": 95.54,
+   "actual": 95.54,
+   "optimal": 105.24,
+   "left": 9.7,
+   "eff": 90.8,
+   "worst": {
+    "delta": 8.2,
+    "slot": "FLEX",
+    "started": "Stefon Diggs",
+    "startedPts": 6.8,
+    "benched": "Ladd McConkey",
+    "benchedPts": 15
+   },
+   "top": [
+    {
+     "n": "James Cook III",
+     "pos": "RB",
+     "pts": 25.2,
+     "proj": 17.9
+    },
+    {
+     "n": "DJ Moore",
+     "pos": "WR",
+     "pts": 16.5,
+     "proj": 10.54
+    },
+    {
+     "n": "Omarion Hampton",
+     "pos": "RB",
+     "pts": 12.4,
+     "proj": 15.96
+    }
+   ],
+   "bust": {
+    "n": "Kirk Cousins",
+    "pos": "QB",
+    "pts": 4.54,
+    "proj": 19.48,
+    "miss": -14.94
+   },
+   "bestBench": {
+    "n": "Ladd McConkey",
+    "pos": "WR",
+    "pts": 15
+   },
+   "benchTop": [
+    {
+     "n": "Ladd McConkey",
+     "pos": "WR",
+     "pts": 15,
+     "proj": 10.15
+    },
+    {
+     "n": "RJ Harvey",
+     "pos": "RB",
+     "pts": 11.6,
+     "proj": 9.34
+    }
+   ],
+   "starterLow": [
+    {
+     "n": "Kirk Cousins",
+     "pos": "QB",
+     "slot": "QB",
+     "pts": 4.54,
+     "proj": 19.48
+    },
+    {
+     "n": "Jets D/ST",
+     "pos": "D/ST",
+     "slot": "D/ST",
+     "pts": 5,
+     "proj": 5.21
+    }
+   ],
+   "starters": [
+    {
+     "n": "James Cook III",
+     "pos": "RB",
+     "slot": "RB",
+     "pts": 25.2,
+     "proj": 17.9
+    },
+    {
+     "n": "Omarion Hampton",
+     "pos": "RB",
+     "slot": "RB",
+     "pts": 12.4,
+     "proj": 15.96
+    },
+    {
+     "n": "Malik Nabers",
+     "pos": "WR",
+     "slot": "WR",
+     "pts": 10.1,
+     "proj": 11.5
+    },
+    {
+     "n": "DJ Moore",
+     "pos": "WR",
+     "slot": "WR",
+     "pts": 16.5,
+     "proj": 10.54
+    },
+    {
+     "n": "Stefon Diggs",
+     "pos": "WR",
+     "slot": "FLEX",
+     "pts": 6.8,
+     "proj": 8.58
+    },
+    {
+     "n": "Kirk Cousins",
+     "pos": "QB",
+     "slot": "QB",
+     "pts": 4.54,
+     "proj": 19.48
+    },
+    {
+     "n": "Jets D/ST",
+     "pos": "D/ST",
+     "slot": "D/ST",
+     "pts": 5,
+     "proj": 5.21
+    },
+    {
+     "n": "Juwan Johnson",
+     "pos": "TE",
+     "slot": "TE",
+     "pts": 10,
+     "proj": 3.73
+    },
+    {
+     "n": "Cameron Dicker",
+     "pos": "K",
+     "slot": "K",
+     "pts": 5,
+     "proj": 10.17
+    }
+   ],
+   "bench": [
+    {
+     "n": "Ladd McConkey",
+     "pos": "WR",
+     "pts": 15,
+     "proj": 10.15
+    },
+    {
+     "n": "RJ Harvey",
+     "pos": "RB",
+     "pts": 11.6,
+     "proj": 9.34
+    },
+    {
+     "n": "DeMario Douglas",
+     "pos": "WR",
+     "pts": 6.6,
+     "proj": 6.82
+    },
+    {
+     "n": "Jaylin Noel",
+     "pos": "WR",
+     "pts": 0,
+     "proj": 0
+    },
+    {
+     "n": "Kendre Miller",
+     "pos": "RB",
+     "pts": 0,
+     "proj": 0
+    }
+   ],
+   "allPlay": "1-8",
+   "expWins": 0.111
+  },
+  {
+   "teamId": 15,
+   "name": "Kim Jong Un Pleasure Squad",
+   "owner": "Aron Rogers",
+   "score": 123.24,
+   "actual": 123.24,
+   "optimal": 138.64,
+   "left": 15.4,
+   "eff": 88.9,
+   "worst": {
+    "delta": 13.2,
+    "slot": "WR",
+    "started": "Josh Downs",
+    "startedPts": 2.7,
+    "benched": "Pat Bryant",
+    "benchedPts": 15.9
+   },
+   "top": [
+    {
+     "n": "Jared Goff",
+     "pos": "QB",
+     "pts": 29.84,
+     "proj": 27.76
+    },
+    {
+     "n": "Tony Pollard",
+     "pos": "RB",
+     "pts": 22.3,
+     "proj": 16.11
+    },
+    {
+     "n": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "pts": 20.2,
+     "proj": 19.34
+    }
+   ],
+   "bust": {
+    "n": "Josh Downs",
+    "pos": "WR",
+    "pts": 2.7,
+    "proj": 9.13,
+    "miss": -6.43
+   },
+   "bestBench": {
+    "n": "Pat Bryant",
+    "pos": "WR",
+    "pts": 15.9
+   },
+   "benchTop": [
+    {
+     "n": "Pat Bryant",
+     "pos": "WR",
+     "pts": 15.9,
+     "proj": 8.1
+    },
+    {
+     "n": "Rico Dowdle",
+     "pos": "RB",
+     "pts": 3,
+     "proj": 6.25
+    }
+   ],
+   "starterLow": [
+    {
+     "n": "Audric Estime",
+     "pos": "RB",
+     "slot": "RB",
+     "pts": 0.8,
+     "proj": 6.85
+    },
+    {
+     "n": "Josh Downs",
+     "pos": "WR",
+     "slot": "WR",
+     "pts": 2.7,
+     "proj": 9.13
+    }
+   ],
+   "starters": [
+    {
+     "n": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "slot": "WR",
+     "pts": 20.2,
+     "proj": 19.34
+    },
+    {
+     "n": "Tony Pollard",
+     "pos": "RB",
+     "slot": "RB",
+     "pts": 22.3,
+     "proj": 16.11
+    },
+    {
+     "n": "George Kittle",
+     "pos": "TE",
+     "slot": "TE",
+     "pts": 9.5,
+     "proj": 11.5
+    },
+    {
+     "n": "Josh Downs",
+     "pos": "WR",
+     "slot": "WR",
+     "pts": 2.7,
+     "proj": 9.13
+    },
+    {
+     "n": "Jared Goff",
+     "pos": "QB",
+     "slot": "QB",
+     "pts": 29.84,
+     "proj": 27.76
+    },
+    {
+     "n": "Jacory Croskey-Merritt",
+     "pos": "RB",
+     "slot": "FLEX",
+     "pts": 15.9,
+     "proj": 9.78
+    },
+    {
+     "n": "Evan McPherson",
+     "pos": "K",
+     "slot": "K",
+     "pts": 16,
+     "proj": 7.5
+    },
+    {
+     "n": "Browns D/ST",
+     "pos": "D/ST",
+     "slot": "D/ST",
+     "pts": 6,
+     "proj": 7.55
+    },
+    {
+     "n": "Audric Estime",
+     "pos": "RB",
+     "slot": "RB",
+     "pts": 0.8,
+     "proj": 6.85
+    }
+   ],
+   "bench": [
+    {
+     "n": "CeeDee Lamb",
+     "pos": "WR",
+     "pts": 0,
+     "proj": 0
+    },
+    {
+     "n": "George Pickens",
+     "pos": "WR",
+     "pts": 0,
+     "proj": 0
+    },
+    {
+     "n": "D'Andre Swift",
+     "pos": "RB",
+     "pts": 0,
+     "proj": 0
+    },
+    {
+     "n": "Rico Dowdle",
+     "pos": "RB",
+     "pts": 3,
+     "proj": 6.25
+    },
+    {
+     "n": "Pat Bryant",
+     "pos": "WR",
+     "pts": 15.9,
+     "proj": 8.1
+    }
+   ],
+   "allPlay": "7-2",
+   "expWins": 0.778
+  },
+  {
+   "teamId": 16,
+   "name": "Colorado Narcoleptic Kestrels",
+   "owner": "Eric Olson",
+   "score": 113.44,
+   "actual": 113.44,
+   "optimal": 120.94,
+   "left": 7.5,
+   "eff": 93.8,
+   "worst": {
+    "delta": 6.2,
+    "slot": "FLEX",
+    "started": "Jaylen Waddle",
+    "startedPts": 7.7,
+    "benched": "Bhayshul Tuten",
+    "benchedPts": 13.9
+   },
+   "top": [
+    {
+     "n": "Josh Allen",
+     "pos": "QB",
+     "pts": 43.14,
+     "proj": 22.09
+    },
+    {
+     "n": "Christian Watson",
+     "pos": "WR",
+     "pts": 13.8,
+     "proj": 12.32
+    },
+    {
+     "n": "Travis Etienne Jr.",
+     "pos": "RB",
+     "pts": 13.4,
+     "proj": 11.74
+    }
+   ],
+   "bust": {
+    "n": "AJ Barner",
+    "pos": "TE",
+    "pts": 1.5,
+    "proj": 7.34,
+    "miss": -5.84
+   },
+   "bestBench": {
+    "n": "Bhayshul Tuten",
+    "pos": "RB",
+    "pts": 13.9
+   },
+   "benchTop": [
+    {
+     "n": "Bhayshul Tuten",
+     "pos": "RB",
+     "pts": 13.9,
+     "proj": 11.49
+    },
+    {
+     "n": "Trey McBride",
+     "pos": "TE",
+     "pts": 0,
+     "proj": 0
+    }
+   ],
+   "starterLow": [
+    {
+     "n": "AJ Barner",
+     "pos": "TE",
+     "slot": "TE",
+     "pts": 1.5,
+     "proj": 7.34
+    },
+    {
+     "n": "Emeka Egbuka",
+     "pos": "WR",
+     "slot": "WR",
+     "pts": 6.4,
+     "proj": 9.8
+    }
+   ],
+   "starters": [
+    {
+     "n": "Ashton Jeanty",
+     "pos": "RB",
+     "slot": "RB",
+     "pts": 10.5,
+     "proj": 14.86
+    },
+    {
+     "n": "Josh Allen",
+     "pos": "QB",
+     "slot": "QB",
+     "pts": 43.14,
+     "proj": 22.09
+    },
+    {
+     "n": "Emeka Egbuka",
+     "pos": "WR",
+     "slot": "WR",
+     "pts": 6.4,
+     "proj": 9.8
+    },
+    {
+     "n": "Christian Watson",
+     "pos": "WR",
+     "slot": "WR",
+     "pts": 13.8,
+     "proj": 12.32
+    },
+    {
+     "n": "Cam Little",
+     "pos": "K",
+     "slot": "K",
+     "pts": 9,
+     "proj": 10.61
+    },
+    {
+     "n": "Jaylen Waddle",
+     "pos": "WR",
+     "slot": "FLEX",
+     "pts": 7.7,
+     "proj": 8.04
+    },
+    {
+     "n": "Travis Etienne Jr.",
+     "pos": "RB",
+     "slot": "RB",
+     "pts": 13.4,
+     "proj": 11.74
+    },
+    {
+     "n": "AJ Barner",
+     "pos": "TE",
+     "slot": "TE",
+     "pts": 1.5,
+     "proj": 7.34
+    },
+    {
+     "n": "Jaguars D/ST",
+     "pos": "D/ST",
+     "slot": "D/ST",
+     "pts": 8,
+     "proj": 6.96
+    }
+   ],
+   "bench": [
+    {
+     "n": "Trey McBride",
+     "pos": "TE",
+     "pts": 0,
+     "proj": 0
+    },
+    {
+     "n": "Bhayshul Tuten",
+     "pos": "RB",
+     "pts": 13.9,
+     "proj": 11.49
+    },
+    {
+     "n": "Ollie Gordon II",
+     "pos": "RB",
+     "pts": 0,
+     "proj": 0
+    },
+    {
+     "n": "Chris Rodriguez Jr.",
+     "pos": "RB",
+     "pts": 0,
+     "proj": 0
+    },
+    {
+     "n": "Malachi Fields",
+     "pos": "WR",
+     "pts": 0,
+     "proj": 8.17
+    }
+   ],
+   "allPlay": "5-4",
+   "expWins": 0.556
+  }
+ ],
+ "standings": [
+  {
+   "teamId": 2,
+   "name": "Balls Deep",
+   "owner": "Spencer Lentz",
+   "w": 10,
+   "l": 3,
+   "tie": 0,
+   "pf": 1681.28,
+   "pa": 1262.38,
+   "seed": 1,
+   "eff": 93.7,
+   "allPlay": "8-1"
+  },
+  {
+   "teamId": 15,
+   "name": "Kim Jong Un Pleasure Squad",
+   "owner": "Aron Rogers",
+   "w": 9,
+   "l": 4,
+   "tie": 0,
+   "pf": 1593.4,
+   "pa": 1396.74,
+   "seed": 2,
+   "eff": 88.9,
+   "allPlay": "7-2"
+  },
+  {
+   "teamId": 16,
+   "name": "Colorado Narcoleptic Kestrels",
+   "owner": "Eric Olson",
+   "w": 9,
+   "l": 4,
+   "tie": 0,
+   "pf": 1516.64,
+   "pa": 1408.68,
+   "seed": 3,
+   "eff": 93.8,
+   "allPlay": "5-4"
+  },
+  {
+   "teamId": 9,
+   "name": "Midget Grinders",
+   "owner": "Michael Smith",
+   "w": 9,
+   "l": 4,
+   "tie": 0,
+   "pf": 1431.72,
+   "pa": 1348.24,
+   "seed": 4,
+   "eff": 91.5,
+   "allPlay": "2-7"
+  },
+  {
+   "teamId": 6,
+   "name": "Dallas Dawgs",
+   "owner": "Matt Davis",
+   "w": 8,
+   "l": 5,
+   "tie": 0,
+   "pf": 1682.38,
+   "pa": 1454.72,
+   "seed": 5,
+   "eff": 85.9,
+   "allPlay": "3-6"
+  },
+  {
+   "teamId": 11,
+   "name": "Pack Up",
+   "owner": "Rahul Pahuja",
+   "w": 8,
+   "l": 5,
+   "tie": 0,
+   "pf": 1633.22,
+   "pa": 1516.7,
+   "seed": 6,
+   "eff": 84.2,
+   "allPlay": "9-0"
+  },
+  {
+   "teamId": 7,
+   "name": "WPB Steel City",
+   "owner": "Bob Dorsch",
+   "w": 6,
+   "l": 7,
+   "tie": 0,
+   "pf": 1466.3,
+   "pa": 1379.32,
+   "seed": 7,
+   "eff": 77.4,
+   "allPlay": "4-5"
+  },
+  {
+   "teamId": 5,
+   "name": "| croup",
+   "owner": "Aaron Jezioro",
+   "w": 4,
+   "l": 8,
+   "tie": 0,
+   "pf": 1240.64,
+   "pa": 1474.88,
+   "seed": 8,
+   "eff": 99,
+   "allPlay": "0-0"
+  },
+  {
+   "teamId": 10,
+   "name": "Old Man Smashers",
+   "owner": "Ryan Kelly",
+   "w": 3,
+   "l": 9,
+   "tie": 0,
+   "pf": 1045.22,
+   "pa": 1473.32,
+   "seed": 9,
+   "eff": 91,
+   "allPlay": "0-9"
+  },
+  {
+   "teamId": 1,
+   "name": "Napoleon's Army",
+   "owner": "Michael Turner",
+   "w": 2,
+   "l": 10,
+   "tie": 0,
+   "pf": 1089.44,
+   "pa": 1333.88,
+   "seed": 10,
+   "eff": 94.6,
+   "allPlay": "6-3"
+  },
+  {
+   "teamId": 14,
+   "name": "I Loved You Tom Brady",
+   "owner": "Billy Norton",
+   "w": 2,
+   "l": 11,
+   "tie": 0,
+   "pf": 1151.98,
+   "pa": 1483.36,
+   "seed": 11,
+   "eff": 90.8,
+   "allPlay": "1-8"
+  }
+ ],
+ "moves": [
+  {
+   "type": "FREEAGENT",
+   "sp": 14,
+   "team": "Dallas Dawgs",
+   "owner": "Matt Davis",
+   "added": [
+    {
+     "n": "Jason Sanders",
+     "pos": "K",
+     "pts": 19
+    }
+   ],
+   "dropped": [
+    {
+     "n": "David Montgomery",
+     "pos": "RB",
+     "pts": 0
+    }
+   ]
+  },
+  {
+   "type": "FREEAGENT",
+   "sp": 14,
+   "team": "Dallas Dawgs",
+   "owner": "Matt Davis",
+   "added": [
+    {
+     "n": "Raiders D/ST",
+     "pos": "D/ST",
+     "pts": 2
+    }
+   ],
+   "dropped": [
+    {
+     "n": "Rams D/ST",
+     "pos": "D/ST",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "type": "FREEAGENT",
+   "sp": 14,
+   "team": "Balls Deep",
+   "owner": "Spencer Lentz",
+   "added": [
+    {
+     "n": "Sione Vaki",
+     "pos": "RB",
+     "pts": 5.4
+    }
+   ],
+   "dropped": [
+    {
+     "n": "Caleb Douglas",
+     "pos": "WR",
+     "pts": 10.9
+    }
+   ]
+  },
+  {
+   "type": "FREEAGENT",
+   "sp": 14,
+   "team": "Kim Jong Un Pleasure Squad",
+   "owner": "Aron Rogers",
+   "added": [
+    {
+     "n": "Audric Estime",
+     "pos": "RB",
+     "pts": 0.8
+    }
+   ],
+   "dropped": [
+    {
+     "n": "Chiefs D/ST",
+     "pos": "D/ST",
+     "pts": 4
+    }
+   ]
+  },
+  {
+   "type": "WAIVER",
+   "sp": 14,
+   "team": "WPB Steel City",
+   "owner": "Bob Dorsch",
+   "added": [
+    {
+     "n": "Seahawks D/ST",
+     "pos": "D/ST",
+     "pts": 15
+    }
+   ],
+   "dropped": [
+    {
+     "n": "Drew Stevens",
+     "pos": "K",
+     "pts": 9
+    }
+   ]
+  },
+  {
+   "type": "FREEAGENT",
+   "sp": 14,
+   "team": "Kim Jong Un Pleasure Squad",
+   "owner": "Aron Rogers",
+   "added": [
+    {
+     "n": "Pat Bryant",
+     "pos": "WR",
+     "pts": 15.9
+    }
+   ],
+   "dropped": [
+    {
+     "n": "Tyler Shough",
+     "pos": "QB",
+     "pts": 0
+    }
+   ]
+  },
+  {
+   "type": "FREEAGENT",
+   "sp": 14,
+   "team": "Colorado Narcoleptic Kestrels",
+   "owner": "Eric Olson",
+   "added": [
+    {
+     "n": "Jaguars D/ST",
+     "pos": "D/ST",
+     "pts": 8
+    }
+   ],
+   "dropped": [
+    {
+     "n": "Bengals D/ST",
+     "pos": "D/ST",
+     "pts": 14
+    }
+   ]
+  },
+  {
+   "type": "FREEAGENT",
+   "sp": 14,
+   "team": "Kim Jong Un Pleasure Squad",
+   "owner": "Aron Rogers",
+   "added": [
+    {
+     "n": "Browns D/ST",
+     "pos": "D/ST",
+     "pts": 6
+    }
+   ],
+   "dropped": [
+    {
+     "n": "Eagles D/ST",
+     "pos": "D/ST",
+     "pts": 4
+    }
+   ]
+  },
+  {
+   "type": "FREEAGENT",
+   "sp": 14,
+   "team": "Midget Grinders",
+   "owner": "Michael Smith",
+   "added": [
+    {
+     "n": "Fernando Mendoza",
+     "pos": "QB",
+     "pts": 10.34
+    }
+   ],
+   "dropped": [
+    {
+     "n": "Jadarian Price",
+     "pos": "RB",
+     "pts": 0
+    }
+   ]
+  },
+  {
+   "type": "WAIVER",
+   "sp": 14,
+   "team": "Colorado Narcoleptic Kestrels",
+   "owner": "Eric Olson",
+   "added": [
+    {
+     "n": "AJ Barner",
+     "pos": "TE",
+     "pts": 1.5
+    }
+   ],
+   "dropped": [
+    {
+     "n": "Antonio Williams",
+     "pos": "WR",
+     "pts": 0
+    }
+   ]
+  },
+  {
+   "type": "FREEAGENT",
+   "sp": 14,
+   "team": "Balls Deep",
+   "owner": "Spencer Lentz",
+   "added": [
+    {
+     "n": "Cam Ward",
+     "pos": "QB",
+     "pts": 25.54
+    }
+   ],
+   "dropped": [
+    {
+     "n": "Colston Loveland",
+     "pos": "TE",
+     "pts": 0
+    }
+   ]
+  }
+ ],
+ "nextWeek": [
+  {
+   "home": "Balls Deep",
+   "homeOwner": "Spencer Lentz",
+   "away": "Midget Grinders",
+   "awayOwner": "Michael Smith"
+  },
+  {
+   "home": "Kim Jong Un Pleasure Squad",
+   "homeOwner": "Aron Rogers",
+   "away": "Colorado Narcoleptic Kestrels",
+   "awayOwner": "Eric Olson"
+  },
+  {
+   "home": "Dallas Dawgs",
+   "homeOwner": "Matt Davis",
+   "away": "Pack Up",
+   "awayOwner": "Rahul Pahuja"
+  },
+  {
+   "home": "WPB Steel City",
+   "homeOwner": "Bob Dorsch",
+   "away": "| croup",
+   "awayOwner": "Aaron Jezioro"
+  },
+  {
+   "home": "Old Man Smashers",
+   "homeOwner": "Ryan Kelly",
+   "away": "Napoleon's Army",
+   "awayOwner": "Michael Turner"
+  },
+  {
+   "home": "I Loved You Tom Brady",
+   "homeOwner": "Billy Norton",
+   "away": null,
+   "awayOwner": null
+  }
+ ],
+ "high": {
+  "name": "Pack Up",
+  "owner": "Rahul Pahuja",
+  "score": 147.56
+ },
+ "low": {
+  "name": "Old Man Smashers",
+  "owner": "Ryan Kelly",
+  "score": 85.28
+ },
+ "biggestMargin": {
+  "homeId": 7,
+  "home": "WPB Steel City",
+  "homeOwner": "Bob Dorsch",
+  "homeScore": 99.38,
+  "awayId": 2,
+  "away": "Balls Deep",
+  "awayOwner": "Spencer Lentz",
+  "awayScore": 129.22,
+  "winnerId": 2,
+  "winner": "Balls Deep",
+  "loserId": 7,
+  "margin": 29.84
+ },
+ "closest": {
+  "homeId": 9,
+  "home": "Midget Grinders",
+  "homeOwner": "Michael Smith",
+  "homeScore": 96.24,
+  "awayId": 10,
+  "away": "Old Man Smashers",
+  "awayOwner": "Ryan Kelly",
+  "awayScore": 85.28,
+  "winnerId": 9,
+  "winner": "Midget Grinders",
+  "loserId": 10,
+  "margin": 10.96
+ }
+}
