@@ -21,21 +21,21 @@ TX = "#e6eaf0"
 MUT = "#9aa4b2"
 
 CARDS = {
-    "dlffl-week-13.png": {
+    "dlffl-week-14.png": {
         "league": "Dewart Lake FFL",
-        "week": "Week 13 · 2026",
+        "week": "Week 14 · 2026",
         "accent": GOLD,
-        "headline": "Adam Calvelage's Quarterback Scored 0.40. He Beat The First Place Team By 19.88 Anyway.",
-        "owner": "Owner of the Week · Doug Fields, 121.64",
-        "worst": "Worst Owner · Geoff Cavender, 63.48",
+        "headline": "Scott Howard Beat Doug Fields For The First Time In 14 Tries. He Missed The Playoffs Anyway.",
+        "owner": "Owner of the Week · Scott Howard, 114.70",
+        "worst": "Worst Owner · Doug Fields, 89.34",
     },
-    "foh-week-13.png": {
+    "foh-week-14.png": {
         "league": "Friends of Herb",
-        "week": "Week 13 · 2026",
+        "week": "Week 14 · 2026",
         "accent": BLUE,
-        "headline": "Aaron Jezioro Benched Brock Purdy, Who Scored 38.32, And Lost By 10.10.",
-        "owner": "Owner of the Week · Ryan Kelly, 136.96",
-        "worst": "Worst Owner · Billy Norton, 74.38",
+        "headline": "Matt Davis Scored More Points Than Anyone In The League This Season. He Missed The Playoffs.",
+        "owner": "Owner of the Week · Rahul Pahuja, 147.56",
+        "worst": "Worst Owner · Matt Davis, 96.88",
     },
 }
 

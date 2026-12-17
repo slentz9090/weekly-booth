@@ -14,29 +14,29 @@ from compute import DATA, load
 DOCS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "docs")
 SITE = "https://slentz9090.github.io/weekly-booth"
 
-WK = int(os.environ.get("WEEK", "13"))
+WK = int(os.environ.get("WEEK", "14"))
 
 HEAD = {
     "dlffl": {
         "league": "Dewart Lake FFL",
-        "headline": "Adam Calvelage's Quarterback Scored 0.40. He Beat The First Place Team By 19.88 Anyway.",
+        "headline": "Scott Howard Beat Doug Fields For The First Time In 14 Tries. He Missed The Playoffs Anyway.",
         "accent": "var(--gold)",
         "meta": "12 teams · snake · 0.5 PPR",
-        "note": ("Owner of the Week: Doug Fields, 121.64. "
-                 "Worst Owner: Geoff Cavender, 63.48, with 63.38 left on his bench."),
-        "date": "December 10, 2026",
-        "sub": "Six games, THE RACE with one week left, five pieces of hardware, the Bench Ledger, and twelve calls graded in public.",
+        "note": ("Owner of the Week: Scott Howard, 114.70. "
+                 "Worst Owner: Doug Fields, 89.34, with 33.34 left on his bench."),
+        "date": "December 17, 2026",
+        "sub": "Six games, the last edition of THE RACE, the playoff bracket, five pieces of hardware, the Bench Ledger, and twelve calls graded in public.",
     },
     "foh": {
         "league": "Friends of Herb",
-        "headline": "Aaron Jezioro Benched Brock Purdy, Who Scored 38.32, And Lost By 10.10.",
+        "headline": "Matt Davis Scored More Points Than Anyone In The League This Season. He Missed The Playoffs.",
         "accent": "var(--blue)",
         "indexAccent": "var(--gold)",
         "meta": "11 teams · auction · 0.5 PPR",
-        "note": ("Owner of the Week: Ryan Kelly, 136.96. Worst Owner: "
-                 "Billy Norton, 74.38, with a defense in his lineup that was on its bye."),
-        "date": "December 10, 2026",
-        "sub": "Five games, a bye, THE RACE with one week left, the Freiermuth Rule, and eleven calls graded in public.",
+        "note": ("Owner of the Week: Rahul Pahuja, 147.56. Worst Owner: "
+                 "Matt Davis, 96.88, with two players in his lineup who did not play."),
+        "date": "December 17, 2026",
+        "sub": "Five games, a bye, the last edition of THE RACE, the playoff bracket, the Freiermuth Rule, and eleven calls graded in public.",
     },
 }
 
@@ -50,37 +50,37 @@ EXTRA_CARDS = {
 }
 
 TEASERS = {
-    "dlffl": """Week 13 Booth is up.
+    "dlffl": """Week 14 Booth is up. The bracket is set.
 
-Calvelage's quarterback scored 0.40. He beat first place by 19.88 anyway.
+Howard beat Doug Fields for the first time in 14 tries. Perfect lineup. Sixth straight win. He missed the playoffs on points.
 
-Cavender scored 63.48. He left 63.38 on his bench.
+Reisert got the last spot by 0.84. Hershberger had 31.50 on his bench in that game.
 
-Mama Beth beat DA by 1.32. DA is out.
+Cavender is the two seed. Six teams outscored him.
 
-Howard won his fifth straight. Sunday he plays Doug Fields to stay alive. He is 0 and 13 against Doug.
+DA finished third in points and 7 and 7.
 
-Three spots left. Six teams. One week.
+Semifinals, two weeks: Lentz vs Reisert, Cavender vs Frenger.
 
-Boomer went 6 and 6 and is picking against first place again.
+Boomer went 7 and 5.
 
-{site}/dlffl/week-13.html
+{site}/dlffl/week-14.html
 """,
-    "foh": """Week 13 Booth is up.
+    "foh": """Week 14 Booth is up. The bracket is set.
 
-Jezioro benched Brock Purdy. Purdy scored 38.32. Jezioro lost by 10.10.
+Davis led the league in points and missed the playoffs. Olson beat him for the ninth time in ten.
 
-Smith ended Spencer's streak at eight, one short of the record Smith shares.
+Davis started two players who did not play.
 
-Davis went three weeks without leaving a point on his bench. Then he left the win there.
+Pahuja had the high score of the week with 37.18 on his bench. He is out too.
 
-Norton started a defense that was on its bye.
+Smith is the four seed. He is seventh in points.
 
-Four teams want the last two spots.
+Semifinals this week: Lentz vs Smith, Rogers vs Olson.
 
-Boomer went 6 and 5.
+Boomer went 6 and 5 and picked Smith.
 
-{site}/foh/week-13.html
+{site}/foh/week-14.html
 """,
 }
 
