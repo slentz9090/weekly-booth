@@ -60,7 +60,7 @@ def dlffl():
     p.append(boomer("Well, that'll really take the sting off. Gil, back to you."))
     p.append(gia("(off mic) I'm requesting a transfer."))
     p.append(gil("Thank you both. The first seed won its last game with two players. The other seven combined for 63.16. Congratulations, Scott."))
-    p.append(figure("../img/dlffl-custer-wk14.jpg",
+    p.append(figure("../img/dlffl-custer-wk14.jpg?v=2",
                     "Live from the karaoke bar: Boomer holding the DLFFL Custer Award trophy and a beer, sideline reporter Gia Marchetti with a Weekly Booth microphone, and Scott giving a thumbs up.",
                     "Gia's crew got one photo before the bartender cut the lights."))
     return "".join(p)
@@ -101,3 +101,8 @@ def foh():
                     "Live from the karaoke bar: Boomer holding the FOHFFL Custer Award trophy and a beer, sideline reporter Gia Marchetti with a Weekly Booth microphone, and Matt giving a thumbs up.",
                     "One photo made it out before the DJ pulled the plug."))
     return "".join(p)
+
+
+PILL = ('<p style="margin:.25rem 0 1rem"><a href="#custer" style="display:inline-block;padding:.45rem 1rem;'
+        'border-radius:999px;background:#d4a640;color:#1a1408;font-weight:500;text-decoration:none;'
+        'letter-spacing:.02em">Special: The Custer Awards &#8595;</a></p>')

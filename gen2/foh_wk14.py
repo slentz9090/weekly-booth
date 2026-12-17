@@ -66,7 +66,7 @@ def race_section():
 
 
 def build():
-    parts = []
+    parts = [custer_wk14.PILL]
     teams = [(t["name"], SEASON["owners"][t["owner"]]["display"]) for t in FACTS["perTeam"]]
     parts.append(jump(teams))
 
