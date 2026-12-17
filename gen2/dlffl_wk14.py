@@ -31,6 +31,7 @@ WORST_OWNER = "Worst Owner · Doug Fields, 89.34"
 
 NAV = (
     '<nav class="nav" aria-label="Sections"><ul>'
+    '<li><a href="#custer" style="background:#d4a640;color:#1a1408;border-color:#d4a640;font-weight:600">The Custer Awards &#8595;</a></li>'
     '<li><a href="#board">The Scoreboard</a></li>'
     '<li><a href="#race">The Race</a></li>'
     '<li><a href="#calls">On The Record</a></li>'
@@ -38,7 +39,7 @@ NAV = (
     '<li><a href="#ledger">The Bench Ledger</a></li>'
     '<li><a href="#wire">The Waiver Wire</a></li>'
     '<li><a href="#next">The Playoffs</a></li>'
-    '<li><a href="#custer">The Custer Awards</a></li></ul></nav>'
+    '</ul></nav>'
 )
 
 HEADLINE = "Scott Howard Beat Doug Fields For The First Time In 14 Tries. He Missed The Playoffs Anyway."
@@ -67,7 +68,7 @@ def race_section():
 
 
 def build():
-    parts = [custer_wk14.PILL]
+    parts = []
     teams = [(t["name"], SEASON["owners"][t["owner"]]["display"]) for t in FACTS["perTeam"]]
     parts.append(jump(teams))
 
