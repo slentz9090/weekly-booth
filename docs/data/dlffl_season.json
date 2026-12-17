@@ -2,9 +2,9 @@
  "league": "dlffl",
  "leagueName": "Dewart Lake FFL",
  "season": 2026,
- "throughWeek": 13,
- "updated": "2026-12-10",
- "note": "Week 13 published 2026-12-10. Boomer went 6 and 6 and is 61 and 83 on the season. Boomer runs at full heat. THE RACE (gen2/race.py, FantasyPros playoff and title odds) runs after the Scoreboard through the playoff cut. No series line on the cards and no Owner Spotlight (both pulled after Week 8). Mama Beth is never the headline, Worst Owner or a jab target. Grade every call that resolves at the TOP of the next issue, right or wrong, before anything else, then make a new call on every team at the bottom.",
+ "throughWeek": 14,
+ "updated": "2026-12-17",
+ "note": "Week 14 published 2026-12-17. Boomer went 7 and 5 and is 68 and 88 on the season. The regular season is over; Dewart Lake playoff rounds are two weeks, so Week 15 calls are on players, lineups and scores, never a matchup result. Boomer runs at full heat. THE RACE (gen2/race.py, FantasyPros playoff and title odds) ran after the Scoreboard through the playoff cut (Week 14 was the final edition). No series line on the cards and no Owner Spotlight (both pulled after Week 8). Mama Beth is never the headline, Worst Owner or a jab target. Grade every call that resolves at the TOP of the next issue, right or wrong, before anything else, then make a new call on every team at the bottom.",
  "owners": {
   "dennis couture": {
    "team": "DA The Badenov's",
@@ -233,14 +233,32 @@
       "startedPts": 2,
       "cost": 13.8
      }
+    },
+    {
+     "week": 14,
+     "score": 128.54,
+     "benchPoints": 6.4,
+     "optimal": 134.94,
+     "allPlayW": 10,
+     "allPlayL": 1,
+     "result": "won",
+     "margin": 27.16,
+     "opponent": "Ryan Reed",
+     "worstSit": {
+      "benched": "Tucker Kraft",
+      "pts": 6.7,
+      "started": "Dalton Kincaid",
+      "startedPts": 5.8,
+      "cost": 0.9
+     }
     }
    ],
    "totals": {
-    "pointsFor": 1480.58,
-    "benchPoints": 99.9,
-    "allPlayW": 82,
-    "allPlayL": 61,
-    "weeksPlayed": 13
+    "pointsFor": 1609.12,
+    "benchPoints": 106.3,
+    "allPlayW": 92,
+    "allPlayL": 62,
+    "weeksPlayed": 14
    },
    "awards": {
     "ownerOfWeek": [
@@ -486,14 +504,32 @@
       "startedPts": 9.8,
       "cost": 6.4
      }
+    },
+    {
+     "week": 14,
+     "score": 89.82,
+     "benchPoints": 3.3,
+     "optimal": 93.12,
+     "allPlayW": 1,
+     "allPlayL": 10,
+     "result": "lost",
+     "margin": 31.46,
+     "opponent": "Adam Calvelage",
+     "worstSit": {
+      "benched": "Rachaad White",
+      "pts": 3,
+      "started": "Ty Johnson",
+      "startedPts": 0.6,
+      "cost": 2.4
+     }
     }
    ],
    "totals": {
-    "pointsFor": 1228.4,
-    "benchPoints": 184.68,
-    "allPlayW": 45,
-    "allPlayL": 98,
-    "weeksPlayed": 13
+    "pointsFor": 1318.22,
+    "benchPoints": 187.98,
+    "allPlayW": 46,
+    "allPlayL": 108,
+    "weeksPlayed": 14
    },
    "awards": {
     "ownerOfWeek": [
@@ -738,14 +774,32 @@
       "startedPts": 10.2,
       "cost": 4.9
      }
+    },
+    {
+     "week": 14,
+     "score": 115.58,
+     "benchPoints": 9.3,
+     "optimal": 124.88,
+     "allPlayW": 8,
+     "allPlayL": 3,
+     "result": "lost",
+     "margin": 31.68,
+     "opponent": "Spencer Lentz",
+     "worstSit": {
+      "benched": "Bhayshul Tuten",
+      "pts": 13.9,
+      "started": "Kenneth Walker III",
+      "startedPts": 9,
+      "cost": 4.9
+     }
     }
    ],
    "totals": {
-    "pointsFor": 1579.02,
-    "benchPoints": 116.12,
-    "allPlayW": 98,
-    "allPlayL": 45,
-    "weeksPlayed": 13
+    "pointsFor": 1694.6,
+    "benchPoints": 125.42,
+    "allPlayW": 106,
+    "allPlayL": 48,
+    "weeksPlayed": 14
    },
    "awards": {
     "ownerOfWeek": [
@@ -982,14 +1036,32 @@
       "startedPts": 2.2,
       "cost": 8.6
      }
+    },
+    {
+     "week": 14,
+     "score": 95.44,
+     "benchPoints": 37.7,
+     "optimal": 133.14,
+     "allPlayW": 3,
+     "allPlayL": 8,
+     "result": "lost",
+     "margin": 14.54,
+     "opponent": "Geoff Cavender",
+     "worstSit": {
+      "benched": "Baker Mayfield",
+      "pts": 31.24,
+      "started": "Fernando Mendoza",
+      "startedPts": 10.34,
+      "cost": 20.9
+     }
     }
    ],
    "totals": {
-    "pointsFor": 1204.92,
-    "benchPoints": 154.28,
-    "allPlayW": 46,
-    "allPlayL": 97,
-    "weeksPlayed": 13
+    "pointsFor": 1300.36,
+    "benchPoints": 191.98,
+    "allPlayW": 49,
+    "allPlayL": 105,
+    "weeksPlayed": 14
    },
    "awards": {
     "ownerOfWeek": [],
@@ -1000,7 +1072,9 @@
     ],
     "startOfWeek": [],
     "sitOfWeek": [],
-    "wasteOfWeek": []
+    "wasteOfWeek": [
+     14
+    ]
    }
   },
   "Spencer Lentz": {
@@ -1223,14 +1297,32 @@
       "startedPts": 7,
       "cost": 1
      }
+    },
+    {
+     "week": 14,
+     "score": 147.26,
+     "benchPoints": 18.1,
+     "optimal": 165.36,
+     "allPlayW": 11,
+     "allPlayL": 0,
+     "result": "won",
+     "margin": 31.68,
+     "opponent": "Kent Frenger",
+     "worstSit": {
+      "benched": "Cade Otton",
+      "pts": 17,
+      "started": "Tee Higgins",
+      "startedPts": 6.1,
+      "cost": 10.9
+     }
     }
    ],
    "totals": {
-    "pointsFor": 1774.62,
-    "benchPoints": 181.18,
-    "allPlayW": 114,
+    "pointsFor": 1921.88,
+    "benchPoints": 199.28,
+    "allPlayW": 125,
     "allPlayL": 29,
-    "weeksPlayed": 13
+    "weeksPlayed": 14
    },
    "awards": {
     "ownerOfWeek": [
@@ -1241,7 +1333,8 @@
     "worstOwner": [],
     "startOfWeek": [
      3,
-     8
+     8,
+     14
     ],
     "sitOfWeek": [
      9
@@ -1488,14 +1581,32 @@
       "startedPts": 4,
       "cost": 9
      }
+    },
+    {
+     "week": 14,
+     "score": 101.38,
+     "benchPoints": 15.5,
+     "optimal": 116.88,
+     "allPlayW": 5,
+     "allPlayL": 6,
+     "result": "lost",
+     "margin": 27.16,
+     "opponent": "dennis couture",
+     "worstSit": {
+      "benched": "Seahawks D/ST",
+      "pts": 17,
+      "started": "Texans D/ST",
+      "startedPts": 5,
+      "cost": 12
+     }
     }
    ],
    "totals": {
-    "pointsFor": 1214.16,
-    "benchPoints": 208.06,
-    "allPlayW": 48,
-    "allPlayL": 95,
-    "weeksPlayed": 13
+    "pointsFor": 1315.54,
+    "benchPoints": 223.56,
+    "allPlayW": 53,
+    "allPlayL": 101,
+    "weeksPlayed": 14
    },
    "awards": {
     "ownerOfWeek": [],
@@ -1728,14 +1839,25 @@
       "startedPts": 15.32,
       "cost": 11.78
      }
+    },
+    {
+     "week": 14,
+     "score": 95.94,
+     "benchPoints": 0,
+     "optimal": 95.94,
+     "allPlayW": 4,
+     "allPlayL": 7,
+     "result": "won",
+     "margin": 0.84,
+     "opponent": "Adam Hershberger"
     }
    ],
    "totals": {
-    "pointsFor": 1505.42,
+    "pointsFor": 1601.36,
     "benchPoints": 108.38,
-    "allPlayW": 84,
-    "allPlayL": 59,
-    "weeksPlayed": 13
+    "allPlayW": 88,
+    "allPlayL": 66,
+    "weeksPlayed": 14
    },
    "awards": {
     "ownerOfWeek": [
@@ -1975,21 +2097,40 @@
       "startedPts": 13.24,
       "cost": 12.44
      }
+    },
+    {
+     "week": 14,
+     "score": 89.34,
+     "benchPoints": 33.34,
+     "optimal": 122.68,
+     "allPlayW": 0,
+     "allPlayL": 11,
+     "result": "lost",
+     "margin": 25.36,
+     "opponent": "Scott Howard",
+     "worstSit": {
+      "benched": "Tre Tucker",
+      "pts": 17.2,
+      "started": "DeVonta Smith",
+      "startedPts": 0,
+      "cost": 17.2
+     }
     }
    ],
    "totals": {
-    "pointsFor": 1331.58,
-    "benchPoints": 161.84,
+    "pointsFor": 1420.92,
+    "benchPoints": 195.18,
     "allPlayW": 68,
-    "allPlayL": 75,
-    "weeksPlayed": 13
+    "allPlayL": 86,
+    "weeksPlayed": 14
    },
    "awards": {
     "ownerOfWeek": [
      13
     ],
     "worstOwner": [
-     11
+     11,
+     14
     ],
     "startOfWeek": [
      12
@@ -2230,14 +2371,32 @@
       "startedPts": 2.9,
       "cost": 27.5
      }
+    },
+    {
+     "week": 14,
+     "score": 95.1,
+     "benchPoints": 32.5,
+     "optimal": 127.6,
+     "allPlayW": 2,
+     "allPlayL": 9,
+     "result": "lost",
+     "margin": 0.84,
+     "opponent": "Scott Reisert",
+     "worstSit": {
+      "benched": "Jameson Williams",
+      "pts": 31.5,
+      "started": "Malik Nabers",
+      "startedPts": 10.1,
+      "cost": 21.4
+     }
     }
    ],
    "totals": {
-    "pointsFor": 1279.38,
-    "benchPoints": 253.6,
-    "allPlayW": 62,
-    "allPlayL": 81,
-    "weeksPlayed": 13
+    "pointsFor": 1374.48,
+    "benchPoints": 286.1,
+    "allPlayW": 64,
+    "allPlayL": 90,
+    "weeksPlayed": 14
    },
    "awards": {
     "ownerOfWeek": [],
@@ -2248,7 +2407,8 @@
      6
     ],
     "sitOfWeek": [
-     10
+     10,
+     14
     ],
     "wasteOfWeek": [
      13
@@ -2482,14 +2642,32 @@
       "startedPts": 3.8,
       "cost": 27.9
      }
+    },
+    {
+     "week": 14,
+     "score": 109.98,
+     "benchPoints": 15.58,
+     "optimal": 125.56,
+     "allPlayW": 6,
+     "allPlayL": 5,
+     "result": "won",
+     "margin": 14.54,
+     "opponent": "Casey Couture",
+     "worstSit": {
+      "benched": "Jaguars D/ST",
+      "pts": 10,
+      "started": "Bears D/ST",
+      "startedPts": -1,
+      "cost": 11
+     }
     }
    ],
    "totals": {
-    "pointsFor": 1354.02,
-    "benchPoints": 179.48,
-    "allPlayW": 64,
-    "allPlayL": 79,
-    "weeksPlayed": 13
+    "pointsFor": 1464.0,
+    "benchPoints": 195.06,
+    "allPlayW": 70,
+    "allPlayL": 84,
+    "weeksPlayed": 14
    },
    "awards": {
     "ownerOfWeek": [],
@@ -2735,19 +2913,31 @@
       "startedPts": 1.5,
       "cost": 8.6
      }
+    },
+    {
+     "week": 14,
+     "score": 114.7,
+     "benchPoints": 0,
+     "optimal": 114.7,
+     "allPlayW": 7,
+     "allPlayL": 4,
+     "result": "won",
+     "margin": 25.36,
+     "opponent": "Doug Fields"
     }
    ],
    "totals": {
-    "pointsFor": 1458.08,
+    "pointsFor": 1572.78,
     "benchPoints": 282.9,
-    "allPlayW": 80,
-    "allPlayL": 63,
-    "weeksPlayed": 13
+    "allPlayW": 87,
+    "allPlayL": 67,
+    "weeksPlayed": 14
    },
    "awards": {
     "ownerOfWeek": [
      7,
-     9
+     9,
+     14
     ],
     "worstOwner": [
      1,
@@ -2987,14 +3177,32 @@
       "startedPts": 0.4,
       "cost": 31.92
      }
+    },
+    {
+     "week": 14,
+     "score": 121.28,
+     "benchPoints": 5.4,
+     "optimal": 126.68,
+     "allPlayW": 9,
+     "allPlayL": 2,
+     "result": "won",
+     "margin": 31.46,
+     "opponent": "Beth Couture",
+     "worstSit": {
+      "benched": "Kaelon Black",
+      "pts": 12.5,
+      "started": "Jonah Coleman",
+      "startedPts": 10.4,
+      "cost": 2.1
+     }
     }
    ],
    "totals": {
-    "pointsFor": 1389.72,
-    "benchPoints": 149.18,
-    "allPlayW": 67,
-    "allPlayL": 76,
-    "weeksPlayed": 13
+    "pointsFor": 1511.0,
+    "benchPoints": 154.58,
+    "allPlayW": 76,
+    "allPlayL": 78,
+    "weeksPlayed": 14
    },
    "awards": {
     "ownerOfWeek": [],
@@ -5501,15 +5709,16 @@
    "owner": "Spencer Lentz",
    "call": "Chuba Hubbard clears 15 for Spencer Lentz.",
    "resolvesWeek": 14,
-   "graded": null,
-   "correct": null,
+   "graded": 14,
+   "correct": true,
    "check": {
     "type": "playerAtLeast",
     "owner": "Spencer Lentz",
     "week": 14,
     "player": "Chuba Hubbard",
     "value": 15
-   }
+   },
+   "evidence": "Chuba Hubbard scored 41.50"
   },
   {
    "n": 146,
@@ -5518,14 +5727,15 @@
    "owner": "Kent Frenger",
    "call": "Kent Frenger beats Spencer Lentz.",
    "resolvesWeek": 14,
-   "graded": null,
-   "correct": null,
+   "graded": 14,
+   "correct": false,
    "check": {
     "type": "h2h",
     "winner": "Kent Frenger",
     "loser": "Spencer Lentz",
     "week": 14
-   }
+   },
+   "evidence": "Kent Frenger lost to Spencer Lentz by 31.68"
   },
   {
    "n": 147,
@@ -5534,14 +5744,15 @@
    "owner": "Geoff Cavender",
    "call": "Geoff Cavender beats Casey Couture.",
    "resolvesWeek": 14,
-   "graded": null,
-   "correct": null,
+   "graded": 14,
+   "correct": true,
    "check": {
     "type": "h2h",
     "winner": "Geoff Cavender",
     "loser": "Casey Couture",
     "week": 14
-   }
+   },
+   "evidence": "Geoff Cavender beat Casey Couture by 14.54"
   },
   {
    "n": 148,
@@ -5550,15 +5761,16 @@
    "owner": "Casey Couture",
    "call": "Jonathan Taylor clears 15 for Casey Couture.",
    "resolvesWeek": 14,
-   "graded": null,
-   "correct": null,
+   "graded": 14,
+   "correct": true,
    "check": {
     "type": "playerAtLeast",
     "owner": "Casey Couture",
     "week": 14,
     "player": "Jonathan Taylor",
     "value": 15
-   }
+   },
+   "evidence": "Jonathan Taylor scored 24.50"
   },
   {
    "n": 149,
@@ -5567,14 +5779,15 @@
    "owner": "Scott Reisert",
    "call": "Scott Reisert beats Adam Hershberger.",
    "resolvesWeek": 14,
-   "graded": null,
-   "correct": null,
+   "graded": 14,
+   "correct": true,
    "check": {
     "type": "h2h",
     "winner": "Scott Reisert",
     "loser": "Adam Hershberger",
     "week": 14
-   }
+   },
+   "evidence": "Scott Reisert beat Adam Hershberger by 0.84"
   },
   {
    "n": 150,
@@ -5583,14 +5796,15 @@
    "owner": "Adam Hershberger",
    "call": "Adam Hershberger leaves under 20 on his bench in Week 14.",
    "resolvesWeek": 14,
-   "graded": null,
-   "correct": null,
+   "graded": 14,
+   "correct": false,
    "check": {
     "type": "benchUnder",
     "owner": "Adam Hershberger",
     "week": 14,
     "value": 20
-   }
+   },
+   "evidence": "left 32.50 behind"
   },
   {
    "n": 151,
@@ -5599,14 +5813,15 @@
    "owner": "Scott Howard",
    "call": "Scott Howard beats Doug Fields.",
    "resolvesWeek": 14,
-   "graded": null,
-   "correct": null,
+   "graded": 14,
+   "correct": true,
    "check": {
     "type": "h2h",
     "winner": "Scott Howard",
     "loser": "Doug Fields",
     "week": 14
-   }
+   },
+   "evidence": "Scott Howard beat Doug Fields by 25.36"
   },
   {
    "n": 152,
@@ -5615,14 +5830,15 @@
    "owner": "Doug Fields",
    "call": "Doug Fields scores 100 or more in Week 14.",
    "resolvesWeek": 14,
-   "graded": null,
-   "correct": null,
+   "graded": 14,
+   "correct": false,
    "check": {
     "type": "scoreAtLeast",
     "owner": "Doug Fields",
     "week": 14,
     "value": 100
-   }
+   },
+   "evidence": "scored 89.34"
   },
   {
    "n": 153,
@@ -5631,15 +5847,16 @@
    "owner": "Adam Calvelage",
    "call": "Jayden Daniels clears 15 for Adam Calvelage.",
    "resolvesWeek": 14,
-   "graded": null,
-   "correct": null,
+   "graded": 14,
+   "correct": false,
    "check": {
     "type": "playerAtLeast",
     "owner": "Adam Calvelage",
     "week": 14,
     "player": "Jayden Daniels",
     "value": 15
-   }
+   },
+   "evidence": "Jayden Daniels did not start for Adam Calvelage"
   },
   {
    "n": 154,
@@ -5648,14 +5865,15 @@
    "owner": "Beth Couture",
    "call": "Mama Beth beats Adam Calvelage.",
    "resolvesWeek": 14,
-   "graded": null,
-   "correct": null,
+   "graded": 14,
+   "correct": false,
    "check": {
     "type": "h2h",
     "winner": "Beth Couture",
     "loser": "Adam Calvelage",
     "week": 14
-   }
+   },
+   "evidence": "Beth Couture lost to Adam Calvelage by 31.46"
   },
   {
    "n": 155,
@@ -5664,14 +5882,15 @@
    "owner": "dennis couture",
    "call": "DA beats Ryan Reed.",
    "resolvesWeek": 14,
-   "graded": null,
-   "correct": null,
+   "graded": 14,
+   "correct": true,
    "check": {
     "type": "h2h",
     "winner": "dennis couture",
     "loser": "Ryan Reed",
     "week": 14
-   }
+   },
+   "evidence": "dennis couture beat Ryan Reed by 27.16"
   },
   {
    "n": 156,
@@ -5680,20 +5899,217 @@
    "owner": "Ryan Reed",
    "call": "Ryan Reed scores 85 or more in Week 14.",
    "resolvesWeek": 14,
-   "graded": null,
-   "correct": null,
+   "graded": 14,
+   "correct": true,
    "check": {
     "type": "scoreAtLeast",
     "owner": "Ryan Reed",
     "week": 14,
     "value": 85
+   },
+   "evidence": "scored 101.38"
+  },
+  {
+   "n": 157,
+   "week": 14,
+   "by": "Boomer",
+   "owner": "Spencer Lentz",
+   "call": "C.J. Stroud clears 15 for Spencer Lentz.",
+   "resolvesWeek": 15,
+   "graded": null,
+   "correct": null,
+   "check": {
+    "type": "playerAtLeast",
+    "owner": "Spencer Lentz",
+    "week": 15,
+    "player": "C.J. Stroud",
+    "value": 15
+   }
+  },
+  {
+   "n": 158,
+   "week": 14,
+   "by": "Boomer",
+   "owner": "Scott Reisert",
+   "call": "Scott Reisert scores 100 or more in Week 15.",
+   "resolvesWeek": 15,
+   "graded": null,
+   "correct": null,
+   "check": {
+    "type": "scoreAtLeast",
+    "owner": "Scott Reisert",
+    "week": 15,
+    "value": 100
+   }
+  },
+  {
+   "n": 159,
+   "week": 14,
+   "by": "Boomer",
+   "owner": "Geoff Cavender",
+   "call": "Jordan Love clears 18 for Geoff Cavender.",
+   "resolvesWeek": 15,
+   "graded": null,
+   "correct": null,
+   "check": {
+    "type": "playerAtLeast",
+    "owner": "Geoff Cavender",
+    "week": 15,
+    "player": "Jordan Love",
+    "value": 18
+   }
+  },
+  {
+   "n": 160,
+   "week": 14,
+   "by": "Boomer",
+   "owner": "Kent Frenger",
+   "call": "Kent Frenger scores 115 or more in Week 15.",
+   "resolvesWeek": 15,
+   "graded": null,
+   "correct": null,
+   "check": {
+    "type": "scoreAtLeast",
+    "owner": "Kent Frenger",
+    "week": 15,
+    "value": 115
+   }
+  },
+  {
+   "n": 161,
+   "week": 14,
+   "by": "Boomer",
+   "owner": "Scott Howard",
+   "call": "Scott Howard scores 100 or more in Week 15.",
+   "resolvesWeek": 15,
+   "graded": null,
+   "correct": null,
+   "check": {
+    "type": "scoreAtLeast",
+    "owner": "Scott Howard",
+    "week": 15,
+    "value": 100
+   }
+  },
+  {
+   "n": 162,
+   "week": 14,
+   "by": "Boomer",
+   "owner": "Adam Calvelage",
+   "call": "Brock Purdy starts for Adam Calvelage in Week 15.",
+   "resolvesWeek": 15,
+   "graded": null,
+   "correct": null,
+   "check": {
+    "type": "startsPlayer",
+    "owner": "Adam Calvelage",
+    "week": 15,
+    "player": "Brock Purdy"
+   }
+  },
+  {
+   "n": 163,
+   "week": 14,
+   "by": "Boomer",
+   "owner": "dennis couture",
+   "call": "Josh Allen clears 20 for DA.",
+   "resolvesWeek": 15,
+   "graded": null,
+   "correct": null,
+   "check": {
+    "type": "playerAtLeast",
+    "owner": "dennis couture",
+    "week": 15,
+    "player": "Josh Allen",
+    "value": 20
+   }
+  },
+  {
+   "n": 164,
+   "week": 14,
+   "by": "Boomer",
+   "owner": "Doug Fields",
+   "call": "Doug Fields leaves under 20 on his bench in Week 15.",
+   "resolvesWeek": 15,
+   "graded": null,
+   "correct": null,
+   "check": {
+    "type": "benchUnder",
+    "owner": "Doug Fields",
+    "week": 15,
+    "value": 20
+   }
+  },
+  {
+   "n": 165,
+   "week": 14,
+   "by": "Boomer",
+   "owner": "Adam Hershberger",
+   "call": "Jameson Williams starts for Adam Hershberger in Week 15.",
+   "resolvesWeek": 15,
+   "graded": null,
+   "correct": null,
+   "check": {
+    "type": "startsPlayer",
+    "owner": "Adam Hershberger",
+    "week": 15,
+    "player": "Jameson Williams"
+   }
+  },
+  {
+   "n": 166,
+   "week": 14,
+   "by": "Boomer",
+   "owner": "Casey Couture",
+   "call": "Baker Mayfield starts for Casey Couture in Week 15.",
+   "resolvesWeek": 15,
+   "graded": null,
+   "correct": null,
+   "check": {
+    "type": "startsPlayer",
+    "owner": "Casey Couture",
+    "week": 15,
+    "player": "Baker Mayfield"
+   }
+  },
+  {
+   "n": 167,
+   "week": 14,
+   "by": "Boomer",
+   "owner": "Ryan Reed",
+   "call": "Bryce Young clears 15 for Ryan Reed.",
+   "resolvesWeek": 15,
+   "graded": null,
+   "correct": null,
+   "check": {
+    "type": "playerAtLeast",
+    "owner": "Ryan Reed",
+    "week": 15,
+    "player": "Bryce Young",
+    "value": 15
+   }
+  },
+  {
+   "n": 168,
+   "week": 14,
+   "by": "Boomer",
+   "owner": "Beth Couture",
+   "call": "Mama Beth scores 90 or more in Week 15.",
+   "resolvesWeek": 15,
+   "graded": null,
+   "correct": null,
+   "check": {
+    "type": "scoreAtLeast",
+    "owner": "Beth Couture",
+    "week": 15,
+    "value": 90
    }
   }
  ],
  "record": {
-  "graded": 144,
-  "right": 61,
-  "wrong": 83,
+  "graded": 156,
+  "right": 68,
+  "wrong": 88,
   "open": 12
  },
  "usedInsights": [
