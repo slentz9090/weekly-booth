@@ -2,8 +2,8 @@
 
 PLAYOFF EDITION (Spencer, 2026-12-22: "It's the playoffs, so note the differences. Put the winners
 bracket and consolation bracket into separate sections this week."). Playoff rounds in this league
-are one week, so the semifinals are final: the Scoreboard is split into The Winners Bracket and The
-Consolation Bracket. Billy Norton had the consolation bye.
+are one week, so the semifinals are final: the Scoreboard is split into The Winner's Bracket and The
+Consolation Bracket. Billy Norton had the Toilet Bowl bye.
 
 Boomer runs SCORCHING (standing). Gil is the straight man. Nobody is safe, Spencer gets no alibis and
 never gloats, clean language on the page. THE RACE ended with the playoff cut. No podium count for
@@ -29,23 +29,21 @@ WORST_OWNER = "Worst Owner · Aron Rogers, 83.90"
 
 NAV = (
     '<nav class="nav" aria-label="Sections"><ul>'
-    '<li><a href="#winners">The Winners Bracket</a></li>'
-    '<li><a href="#consolation">The Consolation Bracket</a></li>'
-    '<li><a href="#freiermuth">The Freiermuth Rule</a></li>'
-    '<li><a href="#calls">On The Record</a></li>'
-    '<li><a href="#hardware">The Hardware</a></li>'
-    '<li><a href="#ledger">The Bench Ledger</a></li>'
-    '<li><a href="#wire">The Waiver Wire</a></li>'
-    '<li><a href="#next">The Final</a></li>'
+    "<li><a href=\"#winners\">The Winner's Bracket</a></li>"
+    "<li><a href=\"#hardware\">The Hardware</a></li>"
+    "<li><a href=\"#toilet\">The Toilet Bowl</a></li>"
+    "<li><a href=\"#freiermuth\">The Freiermuth Rule</a></li>"
+    "<li><a href=\"#ledger\">The Bench Ledger</a></li>"
+    "<li><a href=\"#wire\">The Waiver Wire</a></li>"
     '</ul></nav>'
 )
 
 HEADLINE = "Aron Rogers Was The Second Seed. He Scored 83.90 In The Semifinal, The Lowest Score In The League."
 DEK = (
-    "Eric Olson beat him by 49.24 and is in the final in his first season in this league since 2014. Spencer Lentz beat Michael Smith by 46.62 and is the other finalist. In the consolation bracket, for the second straight week, Matt Davis started a player who did not play, and he lost by 8.12 with 8.50 on his bench, and Aaron Jezioro left 41.90 behind in a game he lost by 10.12. Boomer went 6 and 5."
+    "Eric Olson beat him by 49.24 and is in the final in his first season in this league since 2014. Spencer Lentz beat Michael Smith by 46.62 and is the other finalist. In the Toilet Bowl, for the second straight week, Matt Davis started a player who did not play, and he lost by 8.12 with 8.50 on his bench, and Aaron Jezioro left 41.90 behind in a game he lost by 10.12. Boomer went 6 and 5."
 )
 META = (
-    "Gil and Boomer call the Friends of Herb semifinals: second seed Aron Rogers scores the lowest total in the league, Eric Olson and Spencer Lentz reach the final, and the consolation bracket gets its own section."
+    "Gil and Boomer call the Friends of Herb semifinals: second seed Aron Rogers scores the lowest total in the league, Eric Olson and Spencer Lentz reach the final, and the Toilet Bowl gets its own section."
 )
 
 
@@ -64,12 +62,12 @@ def build():
 
     parts.append('<h2 id="board">The Scoreboard</h2>')
     parts.append(gil(
-        "This is the playoff edition. The four playoff teams are in The Winners Bracket, where a loss ends the title run. The other seven are in The Consolation Bracket, which plays for fifth place down to eleventh, and they get their own section. Playoff games do not change anybody's regular season record."))
+        "This is the playoff edition. The four playoff teams are in The Winner's Bracket, where a loss ends the title run. The other seven are in The Toilet Bowl, which plays for fifth place down to eleventh, and they get their own section. Playoff games do not change anybody's regular season record."))
     parts.append(boomer(
         "Two games that mattered and three that were played out of politeness. I am covering all five. Some of the best scores of the week came from the politeness."))
 
     # ================= THE WINNERS BRACKET
-    parts.append('<h2 id="winners">The Winners Bracket</h2>')
+    parts.append("<h2 id=\"winners\">The Winner's Bracket</h2>")
     parts.append(gil(
         "Two semifinals, one week each. The winners play for the title in Week 16. The losers play for third."))
 
@@ -95,7 +93,7 @@ def build():
         "Chuba Hubbard 26.50, Kenneth Walker III 26.30, Cam Ward 22.76, Tee Higgins 19.60 and Harold Fannin Jr. 16.90 for Spencer Lentz, with Javonte Williams at 8.80, Nico Collins at 6.20 and Sean Tucker's 21.30 on his bench. Dak Prescott 28.04 and Mike Evans 15.10 for Michael Smith, with Jonathan Taylor at 7.10 and Deebo Samuel Sr. at 7.50, and Fernando Mendoza's 31.96 and Khalil Shakir's 24.50 on his bench.",
         SCALE))
     parts.append(gil(
-        "Spencer Lentz, the first seed, beats Michael Smith, the fourth seed, 145.06 to 98.44. It was the high score of the week and outscored all nine other teams that played. Lentz left 12.50 behind. Smith left 20.92 behind, and his best possible lineup, 119.36, loses by 25.70. It was their first meeting in the winners bracket. Lentz leads the lifetime series 13 and 12, and Smith had won both regular season meetings this year."))
+        "Spencer Lentz, the first seed, beats Michael Smith, the fourth seed, 145.06 to 98.44. It was the high score of the week and outscored all nine other teams that played. Lentz left 12.50 behind. Smith left 20.92 behind, and his best possible lineup, 119.36, loses by 25.70. It was their first meeting in the Winner's Bracket. Lentz leads the lifetime series 13 and 12, and Smith had won both regular season meetings this year."))
     parts.append(boomer(
         "I picked Michael Smith. I said he beat this team twice already and a third time was just manners. He lost by 46. So let me find something else to say about the first seed. He signed Sean Tucker this week. Tucker scored 21.30. On the bench. Behind Javonte Williams, who scored 8.80. He went out, found the right running back, brought him home, and sat him down in front of the television. He is second on the bench ledger and first in the standings, and I have stopped trying to explain it."))
     parts.append(gil(
@@ -103,76 +101,7 @@ def build():
     parts.append(boomer(
         "The cleanest bench in the league all year. That was the whole case for Michael Smith. He does not have many points, he uses every one. And in the semifinal he left 20.92 on the bench, with a quarterback at 31.96 watching. It would not have saved him. But the one thing he was better at than everybody, he stopped doing on the one day it was his only chance."))
 
-    # ================= THE CONSOLATION BRACKET
-    parts.append('<h2 id="consolation">The Consolation Bracket</h2>')
-    parts.append(gil(
-        "Seven teams, three games and a bye. Nobody in this section can win the title. The winners keep playing for fifth place."))
-    parts.append(boomer(
-        "The second and third highest scores of the week are in this section. They played each other. That is how good the wrong side of this league was this week."))
-
-    # ---- 3. Pahuja over Davis
-    w, l = card_rows("Rahul Pahuja", "Matt Davis")
-    parts.append(mcard(
-        "m-pahuja", "Consolation · Pahuja by 8.12 in the best game of the week, over a lineup with a zero in it", w, l,
-        "Bryce Young 39.50, Christian McCaffrey 29.70 and Luther Burden III 18.20 for Rahul Pahuja, with Isaiah Likely at 3.00. Tetairoa McMillan 36.60, Jahmyr Gibbs 30.70 and Joe Burrow 20.18 for Matt Davis, with Quinshon Judkins at zero in the flex and Tyler Warren's 8.50 on his bench.",
-        SCALE))
-    parts.append(gil(
-        "Rahul Pahuja beats Matt Davis 143.00 to 134.88. They were the second and third highest scores of the week, and Davis's 134.88 is one of the 25 highest losing scores in more than 1,300 games in this league since 2011. Quinshon Judkins did not play and was in Davis's flex spot for zero. Tyler Warren scored 8.50 on his bench. Davis lost by 8.12. His best possible lineup, 143.38, wins by 0.38. Pahuja has won three straight. Davis leads the lifetime series 13 and 9."))
-    parts.append(boomer(
-        "Last week Matt Davis started two players who did not play, scored 96.88, and missed the playoffs with the most points in the league. One of them was Quinshon Judkins. So this week he started Quinshon Judkins. Who did not play. Zero. And he lost by 8.12 with a tight end at 8.50 sitting right there, eligible for that exact spot. Thirty-eight hundredths of a point, Matt. The answer was on your bench and it was not even a hard question."))
-    parts.append(gil(
-        "In fairness to Matt Davis, Tetairoa McMillan's 36.60 was the best start anyone made this week, and he outscored both teams that lost in the semifinals."))
-    parts.append(boomer(
-        "Rahul Pahuja has scored 147.56 and 143.00 the last two weeks. Bryce Young gave him 39.50. 143.00 this week beats three of the four teams that played a semifinal. He is 8 and 5 and playing for fifth, and nobody left in the title game is playing better."))
-
-    # ---- 4. Dorsch over Jezioro
-    w, l = card_rows("Bob Dorsch", "Aaron Jezioro")
-    parts.append(mcard(
-        "m-dorsch", "Consolation · Dorsch by 10.12 with a perfect lineup, over 41.90 left on a bench", w, l,
-        "Jordan Love 31.30 and DeVonta Smith 20.90 for Bob Dorsch, with Bijan Robinson at 10.00 and Spencer Shrader at 2.00. Brock Purdy 29.58 and Ja'Marr Chase 24.60 for Aaron Jezioro, with Jaylen Warren at 3.90, Carnell Tate at 3.60 and Dalton Kincaid at 1.10, and Braelon Allen's 19.10, Brock Bowers's 17.50 and Konata Mumpfield's 13.90 on his bench.",
-        SCALE))
-    parts.append(gil(
-        "Bob Dorsch beats Aaron Jezioro 109.70 to 99.58. Dorsch left nothing behind. His lineup was the best one his roster could make. Jezioro left 41.90 behind, the most in the league this week, and lost by 10.12. His best possible lineup was 141.48. Dorsch leads the lifetime series 16 and 6."))
-    parts.append(boomer(
-        "Three. Aaron Jezioro had three different ways to win this game and every one of them was on his bench. Brock Bowers for Dalton Kincaid is 16.40. That wins it. Braelon Allen for Jaylen Warren is 15.20. That wins it. Konata Mumpfield for Carnell Tate is 10.30. That wins it, by eighteen hundredths. He needed one. Any one. He went zero for three and lost to the defending champion. And Bob Dorsch, out of the title race, playing for fifth, turned in the only perfect lineup in the league this week. Some men cannot leave a job half done. Last week on the bye Aaron set the cleanest lineup I had seen from him in a month. I told him to tape it to something. He did not tape it to anything."))
-    parts.append(gil(
-        "In fairness to Aaron Jezioro, Kincaid, Warren and Tate were projected for 36 between them and scored 8.60. In fairness to Bob Dorsch, a perfect lineup is the hardest thing to do in this game and he did it with Bijan Robinson at 10."))
-
-    # ---- 5. Kelly over Turner
-    w, l = card_rows("Ryan Kelly", "Michael Turner")
-    parts.append(mcard(
-        "m-kelly", "Consolation · Kelly by 37.56 over a lineup with two zeros in it", w, l,
-        "Caleb Williams 35.04, Blake Corum 24.40, Cam Skattebo 20.70 and the Lions defense 17.00 for Ryan Kelly, with Rashee Rice at 1.70 and Kyle Pitts Sr.'s 14.70 on his bench. Chris Olave 22.90, Jayden Daniels 17.78 and Josh Jacobs 17.00 for Michael Turner, with Drake London and Dallas Goedert at zero and Garrett Wilson's 15.70 on his bench.",
-        SCALE))
-    parts.append(gil(
-        "Ryan Kelly beats Michael Turner 124.54 to 86.98. Kelly's score outscored five of the nine other teams that played. Turner started Dallas Goedert, who did not play, and Drake London, who was projected for 13 and scored zero. He left 18.10 behind. Kelly leads the lifetime series 17 and 10."))
-    parts.append(boomer(
-        "Ryan Kelly went 3 and 9 and just scored 124.54 in the consolation bracket. Caleb Williams, 35. A defense that scored 17. And Michael Turner started a tight end who was not playing while Garrett Wilson scored 15.70 on his bench. He also has Lamar Jackson and Aaron Rodgers on that bench, and they scored zero between them, and I am not sure either one has been informed he is on the team."))
-
-    # ---- 6. Norton, consolation bye
-    o = T["Billy Norton"]
-    parts.append(byecard(
-        "m-bye", "Consolation bye · Billy Norton, 121.98 with nobody across from him",
-        {"team": o["name"], "owner": "Billy Norton", "score": o["score"], "left": o["left"]},
-        "DJ Moore 28.30, Kirk Cousins 24.78 and Malik Nabers 18.40 for Billy Norton, with Cameron Dicker at 1.00 and Ladd McConkey's 2.80 on his bench. Bye-week scores never take a trophy.",
-        SCALE))
-    parts.append(gil(
-        "Billy Norton had the consolation bye. His lineup scored 121.98 and left 2.10 behind. He finished the regular season 2 and 11."))
-    parts.append(boomer(
-        "121.98, his best score of the season, against nobody. And I called Ladd McConkey to start for him. Billy benched McConkey, McConkey scored 2.80, and Billy was right. Two and eleven and he beat me clean on the one week nothing was at stake for either of us."))
-
-    # ---- FREIERMUTH RULE
-    parts.append('<h2 id="freiermuth">The Freiermuth Rule</h2>')
-    parts.append(gil(
-        "The rule: do not leave the answer on your own bench. Two owners broke it this week, both in the consolation bracket. Aaron Jezioro left 41.90 and lost by 10.12. Matt Davis left 8.50 and lost by 8.12. In the winners bracket nobody did: Aron Rogers's best lineup loses by 23.94 and Michael Smith's by 25.70."))
-    parts.append(boomer(
-        "Jezioro broke it three times in one game. Davis broke it by 0.38 with a player who was not in uniform. And the two men who lost semifinals can sleep fine, because there was no lineup on either roster that wins. That is the cruel part of this rule. It only ever catches the people who had a chance."))
-
-    # ---- ON THE RECORD
-    parts.append('<h2 id="calls">On The Record</h2>')
-    parts.append(boomer(
-        "Eleven calls came due. Six right, five wrong. Season record 76 and 77. I picked both semifinals and lost both, by a combined 95.86. Every call is below, in ink."))
-    parts.append(graded_list([
+    GRADED = ([
         ("Midget Grinders", "Michael Smith beats Spencer Lentz.", "WRONG",
          "Lost by 46.62. I said a third time was just manners. He left his manners on the bench with Khalil Shakir."),
         ("Balls Deep", "Chuba Hubbard clears 18 for Spencer Lentz.", "RIGHT",
@@ -195,10 +124,8 @@ def build():
          "124.54. I asked for 90 and he cleared it by 34.54. Caleb Williams scored 35.04. He beat my number with one man."),
         ("I Loved You Tom Brady", "Ladd McConkey starts for Billy Norton on the bye.", "WRONG",
          "Benched, 2.80. Billy had it right."),
-    ]))
-    parts.append(gil(
-        "Six right, five wrong. Eleven new ones for Week 16, the last week of the season. The Texans and Eagles play Thursday night. Friday is Christmas, with the Packers at the Bears, the Bills at the Broncos, and the Rams at the Seahawks. The Bengals and Colts and the Commanders and Vikings play Saturday, and the Giants and Lions finish it Monday night."))
-    parts.append(calls_list([
+    ])
+    CALLS = ([
         ("Colorado Narcoleptic Kestrels", "Eric Olson beats Spencer Lentz for the title.",
          "I picked against the first seed last week and lost by 46. I am doing it again. Josh Allen has scored 83.68 in two weeks and Buffalo plays Friday in Denver. One player can win a one-week final, and Eric has the one."),
         ("Balls Deep", "Kenneth Walker III clears 18 for Spencer Lentz.",
@@ -208,7 +135,7 @@ def build():
         ("Midget Grinders", "Khalil Shakir starts for Michael Smith in Week 16.",
          "24.50 on the bench in a semifinal. Buffalo is in Denver on Friday. Michael, you made the playoffs by using everything you had. Go back to that."),
         ("Pack Up", "Rahul Pahuja beats Bob Dorsch.",
-         "147.56 and 143.00 the last two weeks. The hottest team in the league is in the consolation bracket and I am riding it to fifth place."),
+         "147.56 and 143.00 the last two weeks. The hottest team in the league is in the Toilet Bowl and I am riding it to fifth place."),
         ("WPB Steel City", "Bob Dorsch leaves under 10 on his bench in Week 16.",
          "Zero this week. He is the defending champion, he is playing for fifth, and he still set a perfect lineup. I am betting he does it again."),
         ("Dallas Dawgs", "Matt Davis beats Ryan Kelly.",
@@ -221,7 +148,24 @@ def build():
          "121.98 on the bye and he out-thought me doing it. Billy gets my last pick of his season."),
         ("Napoleon's Army", "Michael Turner scores 90 or more on the bye.",
          "86.98 with two zeros in the lineup. He has the last bye of the year. All I want is a lineup of players who are playing."),
-    ]))
+    ])
+    WB = {"Balls Deep", "Midget Grinders", "Kim Jong Un Pleasure Squad", "Colorado Narcoleptic Kestrels"}
+    WBO = {"Spencer Lentz", "Michael Smith", "Aron Rogers", "Eric Olson"}
+    # ---- WINNER'S BRACKET: ON THE RECORD
+    parts.append('<h2 id="calls">Winner\'s Bracket · On The Record</h2>')
+    parts.append(boomer(
+        "Eleven calls came due across the league. Six right, five wrong. Season record 76 and 77. Four were on the playoff teams and I split them, two and two. I picked both semifinals and lost both, by a combined 95.86. In ink."))
+    parts.append(graded_list([g for g in GRADED if g[0] in WB]))
+    parts.append(gil(
+        "Four new ones for Week 16, the last week of the season. The Texans and Eagles play Thursday night. Friday is Christmas, with the Packers at the Bears, the Bills at the Broncos, and the Rams at the Seahawks. The Bengals and Colts and the Commanders and Vikings play Saturday, and the Giants and Lions finish it Monday night."))
+    parts.append(calls_list([c for c in CALLS if c[0] in WB]))
+
+    # ---- WINNER'S BRACKET: THE FINAL
+    parts.append('<h2 id="next">Winner\'s Bracket · The Final</h2>')
+    parts.append(gil(
+        "Spencer Lentz, the first seed, plays Eric Olson, the third seed, for the title. Lentz leads the lifetime series 4 and 3 and won 144.50 to 87.02 in Week 4. Lentz has never won this league. Olson won it in 2005. His last final was 2014, when he scored 79.40 and lost to Billy Norton. Aron Rogers plays Michael Smith for third place. A tie stands in this league."))
+    parts.append(boomer(
+        "One of them has never won this league and has been in it the whole time. The other one won it before some of these players were born and then left for eleven years. Somebody is ending a very long wait on the last weekend of December. I have made my pick. It is in ink, right above this, and I have been wrong about the first seed before."))
 
     # ---- HARDWARE
     parts.append('<h2 id="hardware">The Hardware</h2>')
@@ -248,11 +192,96 @@ def build():
         "Khalil Shakir 24.50 behind Deebo Samuel Sr.'s 7.50 and Fernando Mendoza 31.96 behind Dak Prescott's 28.04, in a semifinal. Aaron Jezioro left 41.90 and Aron Rogers 25.30, and each already holds a trophy this week.",
         "Third Waste of the Week of his season. The man with the cleanest bench in the league went into a semifinal and left 20.92 on it. He had a quarterback score 31.96 and it was his backup. It did not lose him the game. It took away the only compliment I had for him."))
 
+    # ================= THE CONSOLATION BRACKET
+    parts.append('<h2 id="toilet">The Toilet Bowl</h2>')
+    parts.append(gil(
+        "Seven teams, three games and a bye. Officially it is the consolation bracket. Around here it is the Toilet Bowl. Nobody in it can win the title. The winners keep playing for fifth place."))
+    parts.append(boomer(
+        "The second and third highest scores of the week are in this section. They played each other. That is how good the wrong side of this league was this week."))
+
+    # ---- 3. Pahuja over Davis
+    w, l = card_rows("Rahul Pahuja", "Matt Davis")
+    parts.append(mcard(
+        "m-pahuja", "Toilet Bowl · Pahuja by 8.12 in the best game of the week, over a lineup with a zero in it", w, l,
+        "Bryce Young 39.50, Christian McCaffrey 29.70 and Luther Burden III 18.20 for Rahul Pahuja, with Isaiah Likely at 3.00. Tetairoa McMillan 36.60, Jahmyr Gibbs 30.70 and Joe Burrow 20.18 for Matt Davis, with Quinshon Judkins at zero in the flex and Tyler Warren's 8.50 on his bench.",
+        SCALE))
+    parts.append(gil(
+        "Rahul Pahuja beats Matt Davis 143.00 to 134.88. They were the second and third highest scores of the week, and Davis's 134.88 is one of the 25 highest losing scores in more than 1,300 games in this league since 2011. Quinshon Judkins did not play and was in Davis's flex spot for zero. Tyler Warren scored 8.50 on his bench. Davis lost by 8.12. His best possible lineup, 143.38, wins by 0.38. Pahuja has won three straight. Davis leads the lifetime series 13 and 9."))
+    parts.append(boomer(
+        "Last week Matt Davis started two players who did not play, scored 96.88, and missed the playoffs with the most points in the league. One of them was Quinshon Judkins. So this week he started Quinshon Judkins. Who did not play. Zero. And he lost by 8.12 with a tight end at 8.50 sitting right there, eligible for that exact spot. Thirty-eight hundredths of a point, Matt. The answer was on your bench and it was not even a hard question."))
+    parts.append(gil(
+        "In fairness to Matt Davis, Tetairoa McMillan's 36.60 was the best start anyone made this week, and he outscored both teams that lost in the semifinals."))
+    parts.append(boomer(
+        "Rahul Pahuja has scored 147.56 and 143.00 the last two weeks. Bryce Young gave him 39.50. 143.00 this week beats three of the four teams that played a semifinal. He is 8 and 5 and playing for fifth, and nobody left in the title game is playing better."))
+
+    # ---- 4. Dorsch over Jezioro
+    w, l = card_rows("Bob Dorsch", "Aaron Jezioro")
+    parts.append(mcard(
+        "m-dorsch", "Toilet Bowl · Dorsch by 10.12 with a perfect lineup, over 41.90 left on a bench", w, l,
+        "Jordan Love 31.30 and DeVonta Smith 20.90 for Bob Dorsch, with Bijan Robinson at 10.00 and Spencer Shrader at 2.00. Brock Purdy 29.58 and Ja'Marr Chase 24.60 for Aaron Jezioro, with Jaylen Warren at 3.90, Carnell Tate at 3.60 and Dalton Kincaid at 1.10, and Braelon Allen's 19.10, Brock Bowers's 17.50 and Konata Mumpfield's 13.90 on his bench.",
+        SCALE))
+    parts.append(gil(
+        "Bob Dorsch beats Aaron Jezioro 109.70 to 99.58. Dorsch left nothing behind. His lineup was the best one his roster could make. Jezioro left 41.90 behind, the most in the league this week, and lost by 10.12. His best possible lineup was 141.48. Dorsch leads the lifetime series 16 and 6."))
+    parts.append(boomer(
+        "Three. Aaron Jezioro had three different ways to win this game and every one of them was on his bench. Brock Bowers for Dalton Kincaid is 16.40. That wins it. Braelon Allen for Jaylen Warren is 15.20. That wins it. Konata Mumpfield for Carnell Tate is 10.30. That wins it, by eighteen hundredths. He needed one. Any one. He went zero for three and lost to the defending champion. And Bob Dorsch, out of the title race, playing for fifth, turned in the only perfect lineup in the league this week. Some men cannot leave a job half done. Last week on the bye Aaron set the cleanest lineup I had seen from him in a month. I told him to tape it to something. He did not tape it to anything."))
+    parts.append(gil(
+        "In fairness to Aaron Jezioro, Kincaid, Warren and Tate were projected for 36 between them and scored 8.60. In fairness to Bob Dorsch, a perfect lineup is the hardest thing to do in this game and he did it with Bijan Robinson at 10."))
+
+    # ---- 5. Kelly over Turner
+    w, l = card_rows("Ryan Kelly", "Michael Turner")
+    parts.append(mcard(
+        "m-kelly", "Toilet Bowl · Kelly by 37.56 over a lineup with two zeros in it", w, l,
+        "Caleb Williams 35.04, Blake Corum 24.40, Cam Skattebo 20.70 and the Lions defense 17.00 for Ryan Kelly, with Rashee Rice at 1.70 and Kyle Pitts Sr.'s 14.70 on his bench. Chris Olave 22.90, Jayden Daniels 17.78 and Josh Jacobs 17.00 for Michael Turner, with Drake London and Dallas Goedert at zero and Garrett Wilson's 15.70 on his bench.",
+        SCALE))
+    parts.append(gil(
+        "Ryan Kelly beats Michael Turner 124.54 to 86.98. Kelly's score outscored five of the nine other teams that played. Turner started Dallas Goedert, who did not play, and Drake London, who was projected for 13 and scored zero. He left 18.10 behind. Kelly leads the lifetime series 17 and 10."))
+    parts.append(boomer(
+        "Ryan Kelly went 3 and 9 and just scored 124.54 in the Toilet Bowl. Caleb Williams, 35. A defense that scored 17. And Michael Turner started a tight end who was not playing while Garrett Wilson scored 15.70 on his bench. He also has Lamar Jackson and Aaron Rodgers on that bench, and they scored zero between them, and I am not sure either one has been informed he is on the team."))
+
+    # ---- 6. Norton, consolation bye
+    o = T["Billy Norton"]
+    parts.append(byecard(
+        "m-bye", "Toilet Bowl bye · Billy Norton, 121.98 with nobody across from him",
+        {"team": o["name"], "owner": "Billy Norton", "score": o["score"], "left": o["left"]},
+        "DJ Moore 28.30, Kirk Cousins 24.78 and Malik Nabers 18.40 for Billy Norton, with Cameron Dicker at 1.00 and Ladd McConkey's 2.80 on his bench. Bye-week scores never take a trophy.",
+        SCALE))
+    parts.append(gil(
+        "Billy Norton had the Toilet Bowl bye. His lineup scored 121.98 and left 2.10 behind. He finished the regular season 2 and 11."))
+    parts.append(boomer(
+        "121.98, his best score of the season, against nobody. And I called Ladd McConkey to start for him. Billy benched McConkey, McConkey scored 2.80, and Billy was right. Two and eleven and he beat me clean on the one week nothing was at stake for either of us."))
+
+    # ---- TOILET BOWL: ON THE RECORD
+    parts.append('<h2 id="toilet-calls">Toilet Bowl · On The Record</h2>')
+    parts.append(boomer(
+        "Seven of my eleven calls were down here. Four right, three wrong. It is the only bracket where I had a winning record this week."))
+    parts.append(graded_list([g for g in GRADED if g[0] not in WB]))
+    parts.append(gil(
+        "Seven new ones for Week 16, one per team."))
+    parts.append(calls_list([c for c in CALLS if c[0] not in WB]))
+
+    # ---- TOILET BOWL: WEEK 16
+    parts.append('<h2 id="toilet-next">Toilet Bowl · Week 16</h2>')
+    parts.append(gil(
+        "Rahul Pahuja plays Bob Dorsch, Matt Davis plays Ryan Kelly, Aaron Jezioro plays Billy Norton, and Michael Turner has the bye."))
+    parts.append(boomer(
+        "Rahul Pahuja against the defending champion is the best game left in this league that does not have a trophy on it. See you at the final."))
+
+    # ---- FREIERMUTH RULE
+    parts.append('<h2 id="freiermuth">The Freiermuth Rule</h2>')
+    parts.append(gil(
+        "The rule: do not leave the answer on your own bench. Two owners broke it this week, both in the Toilet Bowl. Aaron Jezioro left 41.90 and lost by 10.12. Matt Davis left 8.50 and lost by 8.12. In the Winner's Bracket nobody did: Aron Rogers's best lineup loses by 23.94 and Michael Smith's by 25.70."))
+    parts.append(boomer(
+        "Jezioro broke it three times in one game. Davis broke it by 0.38 with a player who was not in uniform. And the two men who lost semifinals can sleep fine, because there was no lineup on either roster that wins. That is the cruel part of this rule. It only ever catches the people who had a chance."))
+
     # ---- LEDGER
     parts.append('<h2 id="ledger">The Bench Ledger</h2>')
     parts.append(boomer(
         "All eleven of you, every week, and the playoffs count. New leader. Aaron Jezioro added 41.90 and passed the first seed. He is at 273.24. Spencer Lentz is second at 249.18, and he added 12.50 by signing a running back and not playing him. Bob Dorsch is third at 202.90 and Rahul Pahuja is 0.06 behind him. Michael Smith still has the cleanest bench in the league at 119.96, even after this week."))
-    parts.append(ledger(ledger_rows(FACTS, SEASON), 15, season_note=(
+    _rows = ledger_rows(FACTS, SEASON)
+    parts.append(gil("The Winner's Bracket."))
+    parts.append(ledger([r for r in _rows if r[0] in WBO], 15))
+    parts.append(gil("The Toilet Bowl."))
+    parts.append(ledger([r for r in _rows if r[0] not in WBO], 15, season_note=(
         "Season totals come from the season ledger through Week 15 and include bye weeks. Aaron Jezioro leads at 273.24, Spencer Lentz is second at 249.18, Bob Dorsch third at 202.90. Michael Smith has left the fewest, 119.96.")))
     parts.append(gil(
         "Two benches cost a game this week. Aaron Jezioro left 41.90 and lost by 10.12. Matt Davis left 8.50 and lost by 8.12. Bob Dorsch left nothing and won."))
@@ -269,13 +298,10 @@ def build():
         "The best pickup of the week was Sean Tucker, 21.30, and it does not count as the best move because the man who signed him did not play him. So the trophy goes to a defense. And Aron Rogers cut a running back who scored 20.30 in the same week his second running back gave him 1.40. That is the semifinal in one transaction."))
     parts.append(gil(
         "Seven moves went through, four fewer than last week."))
-
-    # ---- NEXT
-    parts.append('<h2 id="next">The Final</h2>')
+    _wb = sum(1 for m in FACTS["moves"] if m["owner"] in WBO)
     parts.append(gil(
-        "Week 16 is the last week of the season. Spencer Lentz, the first seed, plays Eric Olson, the third seed, for the title. Lentz leads the lifetime series 4 and 3 and won 144.50 to 87.02 in Week 4. Lentz has never won this league. Olson won it in 2005. His last final was 2014, when he scored 79.40 and lost to Billy Norton. Aron Rogers plays Michael Smith for third place. In the consolation bracket, Rahul Pahuja plays Bob Dorsch, Matt Davis plays Ryan Kelly, Aaron Jezioro plays Billy Norton, and Michael Turner has the bye. A tie stands in this league. The Texans and Eagles start it Thursday night."))
-    parts.append(boomer(
-        "One of them has never won this league and has been in it the whole time. The other one won it before some of these players were born and then left for eleven years. Somebody is ending a very long wait on the last weekend of December. I have made my pick. It is in ink, up the page, and I have been wrong about the first seed before. See you at the final."))
+        f"By bracket: the four Winner's Bracket teams made {_wb} of the {len(FACTS['moves'])} moves and the seven Toilet Bowl teams made {len(FACTS['moves']) - _wb}."))
+
     return "".join(parts)
 
 

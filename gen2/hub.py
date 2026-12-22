@@ -25,7 +25,7 @@ HEAD = {
         "note": ("Owner of the Week: Kent Frenger, 171.54. "
                  "Worst Owner: Doug Fields, 79.18, with 29.90 left on his bench."),
         "date": "December 22, 2026",
-        "sub": "The playoff edition: two semifinals at the halfway mark, the consolation bracket in its own section, five pieces of hardware, the Bench Ledger, and twelve calls graded in public.",
+        "sub": "The playoff edition: the Winner's Bracket at the halfway mark, the Toilet Bowl in its own half of the page, five pieces of hardware, the Bench Ledger, and twelve calls graded in public.",
     },
     "foh": {
         "league": "Friends of Herb",
@@ -36,7 +36,7 @@ HEAD = {
         "note": ("Owner of the Week: Eric Olson, 133.14. Worst Owner: "
                  "Aron Rogers, 83.90, in a semifinal."),
         "date": "December 22, 2026",
-        "sub": "The playoff edition: both semifinals, the consolation bracket in its own section, the Freiermuth Rule, the finalists, and eleven calls graded in public.",
+        "sub": "The playoff edition: the Winner's Bracket, the Toilet Bowl in its own half of the page, the Freiermuth Rule, the finalists, and eleven calls graded in public.",
     },
 }
 
@@ -50,39 +50,37 @@ EXTRA_CARDS = {
 }
 
 TEASERS = {
-    "dlffl": """THIS IS THE PLAYOFFS. Week 15 Booth is up and nobody has won a damn thing yet. Two-week rounds. This is halftime.
+    "dlffl": """IT'S THE PLAYOFFS. Week 15 Booth is up.
 
-Frenger dropped 171.54 on the two seed. Cavender needs 59.24 in one week. Good luck.
+Nobody is through. Nobody is dead. Two-week rounds, one week left, and all of it gets settled by Monday night.
 
-Lentz leads Reisert by 19.04. Reisert has Gibbs next Monday night, last game of the week. Lentz has Hubbard, JSN and Bowers. Nineteen points and seven days. Buckle up.
+WINNER'S BRACKET
+Frenger hung 171.54 on the two seed. Cavender is down 59 and needs the week of his life.
+Lentz is up 19.04 on Reisert. Gibbs goes last, Monday night in Detroit, and he has topped 30 in three of his last five. Lentz gets Hubbard, JSN and Bowers first. Whoever blinks is done.
 
-DA hung 151.14 in the consolation bracket. Outscored three of the four playoff teams. Playing for fifth.
+TOILET BOWL
+DA dropped 151.14 down here. More than three of the four playoff teams. For fifth place.
+Hershberger started a QB who was out and had no backup on the roster. Casey still only leads him by 6.36.
+Doug Fields has two quarterbacks and has picked the wrong one three weeks running.
 
-Hershberger started a quarterback who did not play. Did not have another one. Trails by 6.36.
-
-Doug Fields has started the wrong quarterback three weeks in a row.
-
-Winners bracket and consolation bracket each get their own section.
-
-Boomer went 6 and 6. One week left in the semis. Somebody's season ends Monday night.
+Boomer went 6 and 6 and bet against first place again. Go read what he said about you.
 
 {site}/dlffl/week-15.html
 """,
-    "foh": """Week 15 Booth is up. Playoff edition. The final is set.
+    "foh": """IT'S THE PLAYOFFS. Week 15 Booth is up and the final is set.
 
-Rogers was the second seed. He scored 83.90 in the semifinal, the lowest score in the league.
+WINNER'S BRACKET
+Olson 133.14, Rogers 83.90. Rogers was the two seed and put up the lowest score in the league.
+Lentz 145.06, Smith 98.44.
+Final: Lentz vs Olson. Lentz has never won this league. Olson won it in 2005 and was gone from 2015 until this year. One of those waits ends Monday.
+Third place: Rogers vs Smith.
 
-Olson beat him by 49 and is in the final in his first season back since 2014.
+TOILET BOWL
+Davis started a guy who did not play, for the second week in a row. He lost to Pahuja by 8.12 with 8.50 sitting on his bench.
+Jezioro had three bench swaps that each win his game. He made none of them and lost to Dorsch by 10.12.
+Kelly hung 124.54 on Turner. Norton had the bye.
 
-For the second straight week, Davis started a guy who did not play. He lost by 8.12 with 8.50 on his bench.
-
-Jezioro had three different ways to win on his bench. He used none of them.
-
-The consolation games have their own section this week.
-
-Final: Lentz vs Olson. Third place: Rogers vs Smith.
-
-Boomer went 6 and 5 and missed on both semifinals.
+Boomer went 6 and 5 and whiffed on both semifinals. He is taking Olson in the final.
 
 {site}/foh/week-15.html
 """,
