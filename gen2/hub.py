@@ -14,29 +14,29 @@ from compute import DATA, load
 DOCS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "docs")
 SITE = "https://slentz9090.github.io/weekly-booth"
 
-WK = int(os.environ.get("WEEK", "14"))
+WK = int(os.environ.get("WEEK", "15"))
 
 HEAD = {
     "dlffl": {
         "league": "Dewart Lake FFL",
-        "headline": "Scott Howard Beat Doug Fields For The First Time In 14 Tries. He Missed The Playoffs Anyway.",
+        "headline": "DA Outscored Three Of The Four Playoff Teams This Week. He Is Playing For Fifth Place.",
         "accent": "var(--gold)",
         "meta": "12 teams · snake · 0.5 PPR",
-        "note": ("Owner of the Week: Scott Howard, 114.70. "
-                 "Worst Owner: Doug Fields, 89.34, with 33.34 left on his bench."),
-        "date": "December 17, 2026",
-        "sub": "Six games, the last edition of THE RACE, the playoff bracket, five pieces of hardware, the Bench Ledger, and twelve calls graded in public.",
+        "note": ("Owner of the Week: Kent Frenger, 171.54. "
+                 "Worst Owner: Doug Fields, 79.18, with 29.90 left on his bench."),
+        "date": "December 22, 2026",
+        "sub": "The playoff edition: two semifinals at the halfway mark, the consolation bracket in its own section, five pieces of hardware, the Bench Ledger, and twelve calls graded in public.",
     },
     "foh": {
         "league": "Friends of Herb",
-        "headline": "Matt Davis Scored More Points Than Anyone In The League This Season. He Missed The Playoffs.",
+        "headline": "Aron Rogers Was The Second Seed. He Scored 83.90 In The Semifinal, The Lowest Score In The League.",
         "accent": "var(--blue)",
         "indexAccent": "var(--gold)",
         "meta": "11 teams · auction · 0.5 PPR",
-        "note": ("Owner of the Week: Rahul Pahuja, 147.56. Worst Owner: "
-                 "Matt Davis, 96.88, with two players in his lineup who did not play."),
-        "date": "December 17, 2026",
-        "sub": "Five games, a bye, the last edition of THE RACE, the playoff bracket, the Freiermuth Rule, and eleven calls graded in public.",
+        "note": ("Owner of the Week: Eric Olson, 133.14. Worst Owner: "
+                 "Aron Rogers, 83.90, in a semifinal."),
+        "date": "December 22, 2026",
+        "sub": "The playoff edition: both semifinals, the consolation bracket in its own section, the Freiermuth Rule, the finalists, and eleven calls graded in public.",
     },
 }
 
@@ -50,41 +50,41 @@ EXTRA_CARDS = {
 }
 
 TEASERS = {
-    "dlffl": """Week 14 Booth is up. The bracket is set.
+    "dlffl": """Week 15 Booth is up. Playoff edition. Nobody won and nobody lost, because every round is two weeks.
 
-Howard beat Doug Fields for the first time in 14 tries. Perfect lineup. Sixth straight win. He missed the playoffs on points.
+DA scored 151.14 in the consolation bracket. He outscored three of the four playoff teams.
 
-Reisert won by 0.84 to take the last spot. Hershberger had 31.50 on his bench in that game.
+Frenger scored 171.54 to open the semifinals. Cavender trails by 59.24.
 
-Cavender is the two seed. Six teams outscored him.
+Lentz leads Reisert by 19.04. Gibbs plays Monday night.
 
-DA finished third in points and 7 and 7.
+Hershberger started a quarterback who did not play. He did not have another one. He trails by 6.36.
 
-Semifinals, two weeks: Lentz vs Reisert, Cavender vs Frenger.
+Doug Fields has started the wrong quarterback three weeks in a row.
 
-Boomer went 7 and 5.
+Winners bracket and consolation bracket each get their own section this week.
 
-Stay to the end of the page for the Custer Awards.
+Boomer went 6 and 6.
 
-{site}/dlffl/week-14.html
+{site}/dlffl/week-15.html
 """,
-    "foh": """Week 14 Booth is up. Four teams left, and the guy with the most points is not one of them.
+    "foh": """Week 15 Booth is up. Playoff edition. The final is set.
 
-Davis led the league in points and missed the playoffs. Olson beat him for the ninth time in ten.
+Rogers was the second seed. He scored 83.90 in the semifinal, the lowest score in the league.
 
-Davis started two players who did not play.
+Olson beat him by 49 and is in the final in his first season back since 2014.
 
-Pahuja had the high score of the week with 37.18 on his bench. He is out too.
+For the second straight week, Davis started a guy who did not play. He lost by 8.12 with 8.50 on his bench.
 
-Smith is the four seed. He is seventh in points.
+Jezioro had three different ways to win on his bench. He used none of them.
 
-Semifinals this week: Lentz vs Smith, Rogers vs Olson.
+The consolation games have their own section this week.
 
-Boomer went 6 and 5 and picked Smith.
+Final: Lentz vs Olson. Third place: Rogers vs Smith.
 
-Stay to the end of the page for the Custer Awards.
+Boomer went 6 and 5 and missed on both semifinals.
 
-{site}/foh/week-14.html
+{site}/foh/week-15.html
 """,
 }
 

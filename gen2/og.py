@@ -21,6 +21,22 @@ TX = "#e6eaf0"
 MUT = "#9aa4b2"
 
 CARDS = {
+    "dlffl-week-15.png": {
+        "league": "Dewart Lake FFL",
+        "week": "Week 15 · Playoffs · 2026",
+        "accent": GOLD,
+        "headline": "DA Outscored Three Of The Four Playoff Teams This Week. He Is Playing For Fifth Place.",
+        "owner": "Owner of the Week · Kent Frenger, 171.54",
+        "worst": "Worst Owner · Doug Fields, 79.18",
+    },
+    "foh-week-15.png": {
+        "league": "Friends of Herb",
+        "week": "Week 15 · Playoffs · 2026",
+        "accent": BLUE,
+        "headline": "Aron Rogers Was The Second Seed. He Scored 83.90 In The Semifinal, The Lowest Score In The League.",
+        "owner": "Owner of the Week · Eric Olson, 133.14",
+        "worst": "Worst Owner · Aron Rogers, 83.90",
+    },
     "dlffl-week-14.png": {
         "league": "Dewart Lake FFL",
         "week": "Week 14 · 2026",
