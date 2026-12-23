@@ -29,7 +29,7 @@ HEAD = {
     },
     "foh": {
         "league": "Friends of Herb",
-        "headline": "Aron Rogers Was The Second Seed. He Scored 83.90 In The Semifinal, The Lowest Score In The League.",
+        "headline": "Lentz Has Finished Second Four Times And Never Won. Olson Last Won In 2005. One Drought Ends Monday Night.",
         "accent": "var(--blue)",
         "indexAccent": "var(--gold)",
         "meta": "11 teams · auction · 0.5 PPR",
@@ -67,20 +67,25 @@ Boomer went 6 and 6 and bet against first place again. Go read what he said abou
 
 {site}/dlffl/week-15.html
 """,
-    "foh": """IT'S THE PLAYOFFS. Week 15 Booth is up and the final is set.
+    "foh": """THE FINAL IS SET. Lentz vs Olson for the Friends of Herb title.
+
+Lentz: zero titles. Runner-up four times (2009, 2010, 2012, 2022). Third four times. 7 and 11 in the playoffs since 2011. Lost last year's semifinal by 1.68.
+
+Olson: won it in 2005. Lost the 2014 final with 79.40 and was not seen again until this year. First season back and he is playing for it.
+
+Head to head: Lentz 4, Olson 3. Never once with the title on it. Week 4 this year went to Lentz, 144.50 to 87.02.
+
+One drought ends Monday night. Boomer is taking Olson.
 
 WINNER'S BRACKET
-Olson 133.14, Rogers 83.90. Rogers was the two seed and put up the lowest score in the league.
 Lentz 145.06, Smith 98.44.
-Final: Lentz vs Olson. Lentz has never won this league. Olson won it in 2005 and was gone from 2015 until this year. One of those waits ends Monday.
+Olson 133.14, Rogers 83.90. Rogers was the two seed and put up the lowest score in the league.
 Third place: Rogers vs Smith.
 
 TOILET BOWL
 Davis started a guy who did not play, for the second week in a row. He lost to Pahuja by 8.12 with 8.50 sitting on his bench.
 Jezioro had three bench swaps that each win his game. He made none of them and lost to Dorsch by 10.12.
 Kelly hung 124.54 on Turner. Norton had the bye.
-
-Boomer went 6 and 5 and whiffed on both semifinals. He is taking Olson in the final.
 
 {site}/foh/week-15.html
 """,

@@ -16,7 +16,7 @@ foh_history.json and gen2/data with Weeks 1 to 14 appended.
 import os
 
 import booth
-from booth import award, boomer, byecard, calls_list, gil, graded_list, jump, ledger, mcard
+from booth import award, boomer, byecard, calls_list, esc, gil, graded_list, halftime_tiles, jump, ledger, mcard
 from compute import by_owner, ledger_rows, load
 
 FACTS = load("foh_wk15_facts.json")
@@ -29,6 +29,7 @@ WORST_OWNER = "Worst Owner · Aron Rogers, 83.90"
 
 NAV = (
     '<nav class="nav" aria-label="Sections"><ul>'
+    "<li><a href=\"#final\">The Final</a></li>"
     "<li><a href=\"#winners\">The Winner's Bracket</a></li>"
     "<li><a href=\"#hardware\">The Hardware</a></li>"
     "<li><a href=\"#toilet\">The Toilet Bowl</a></li>"
@@ -38,12 +39,32 @@ NAV = (
     '</ul></nav>'
 )
 
-HEADLINE = "Aron Rogers Was The Second Seed. He Scored 83.90 In The Semifinal, The Lowest Score In The League."
+HEADLINE = "Lentz Has Finished Second Four Times And Never Won. Olson Last Won In 2005. One Drought Ends Monday Night."
 DEK = (
-    "Eric Olson beat him by 49.24 and is in the final in his first season in this league since 2014. Spencer Lentz beat Michael Smith by 46.62 and is the other finalist. In the Toilet Bowl, for the second straight week, Matt Davis started a player who did not play, and he lost by 8.12 with 8.50 on his bench, and Aaron Jezioro left 41.90 behind in a game he lost by 10.12. Boomer went 6 and 5."
+    "Spencer Lentz, the first seed, plays Eric Olson, the third seed, for the Friends of Herb title in Week 16. Lentz has eight top-three finishes and no titles. Olson won in 2005, lost the 2014 final and was away for eleven seasons. Lentz leads the series 4 and 3, and they have never played with the title on it. In the semifinals Olson beat second seed Aron Rogers by 49.24 and Lentz beat Michael Smith by 46.62. In the Toilet Bowl, for the second straight week, Matt Davis started a player who did not play. Boomer went 6 and 5."
 )
 META = (
-    "Gil and Boomer call the Friends of Herb semifinals: second seed Aron Rogers scores the lowest total in the league, Eric Olson and Spencer Lentz reach the final, and the Toilet Bowl gets its own section."
+    "Gil and Boomer set up the Friends of Herb final: Spencer Lentz, eight top-three finishes and no titles, against Eric Olson, the 2005 champion back after eleven seasons away. Tale of the tape, the semifinals, and the Toilet Bowl."
+)
+
+
+def tape(caption, head, rows, note=None):
+    th = "".join(f'<th scope="col">{esc(h)}</th>' for h in head)
+    trs = "".join(
+        f'<tr><th scope="row">{esc(r[0])}</th>' + "".join(f"<td>{esc(c)}</td>" for c in r[1:]) + "</tr>"
+        for r in rows)
+    extra = f'<p class="mc-note">{note}</p>' if note else ""
+    return (f'<table class="tape"><caption>{esc(caption)}</caption><thead><tr>{th}</tr></thead>'
+            f"<tbody>{trs}</tbody></table>{extra}")
+
+
+TAPE_CSS = (
+    "<style>.tape{width:100%;border-collapse:collapse;margin:0 0 14px;font-size:15px}"
+    ".tape caption{text-align:left;font-weight:700;padding:0 0 6px}"
+    ".tape th,.tape td{padding:7px 8px 7px 0;border-bottom:1px solid var(--hair);text-align:left;vertical-align:top}"
+    ".tape thead th{font-size:12px;text-transform:uppercase;letter-spacing:.04em}"
+    ".tape td{width:34%}.tape tbody th{font-weight:600}"
+    "@media (max-width:380px){.tape{font-size:13.5px}}</style>"
 )
 
 
@@ -65,6 +86,63 @@ def build():
         "This is the playoff edition. The four playoff teams are in The Winner's Bracket, where a loss ends the title run. The other seven are in The Toilet Bowl, which plays for fifth place down to eleventh, and they get their own section. Playoff games do not change anybody's regular season record."))
     parts.append(boomer(
         "Two games that mattered and three that were played out of politeness. I am covering all five. Some of the best scores of the week came from the politeness."))
+
+    # ================= THE FINAL: TALE OF THE TAPE
+    parts.append(TAPE_CSS)
+    parts.append('<h2 id="final">The Final · Tale Of The Tape</h2>')
+    parts.append(gil(
+        "Spencer Lentz, the first seed at 10 and 3, plays Eric Olson, the third seed at 9 and 4, for the Friends of Herb title. It is one game, in Week 16, and it ends Monday night with the Giants at the Lions. A tie stands in this league."))
+    parts.append(boomer(
+        "One of these men has finished in the top three of this league eight times and has never won it. The other one won it in 2005, lost a final in 2014 with 79.40, and was not seen again for eleven seasons. One of those waits ends this weekend. The other man carries his into next year."))
+    parts.append(halftime_tiles([
+        ("0 for 8", "Lentz titles in eight top-three finishes"),
+        ("2005", "Olson's one title, twenty-one years ago"),
+        ("4 and 3", "Lentz leads the series since 2011"),
+        ("26.32", "average margin of their six one-week games"),
+    ]))
+    parts.append(tape(
+        "The record",
+        ["", "Lentz", "Olson"],
+        [
+            ("Titles", "0", "1 (2005)"),
+            ("Runner-up", "4 (2009, 2010, 2012, 2022)", "1 (2014)"),
+            ("Third place", "4 (2006, 2011, 2013, 2023)", "None on record"),
+            ("Winner's bracket since 2011", "7 and 11", "2 and 3"),
+            ("Title games since 2011", "0 and 2", "0 and 1"),
+            ("This season", "10 and 3, first seed", "9 and 4, third seed"),
+            ("Regular season points", "1,681.28", "1,516.64"),
+            ("Semifinal", "145.06, won by 46.62", "133.14, won by 49.24"),
+        ],
+        "Titles and finishes cover both eras of the league. Weekly scores begin in 2011, so playoff records start there. Third place is not on record for 2004 or 2010."))
+    parts.append(gil(
+        "Lentz was the runner-up in 2009, 2010, 2012 and 2022, and finished third in 2006, 2011, 2013 and 2023. He is 7 and 11 in the winner's bracket since 2011. He lost the 2012 final to Bob Dorsch by 9.56 and the 2022 final to Billy Norton, 114.62 to 56.40. Last year he lost a semifinal to Dorsch by 1.68."))
+    parts.append(boomer(
+        "Eight times on the podium and never on the top step. Four seconds. Four thirds. Seven and eleven in the playoffs. I looked up the two finals. He lost one by nine and a half. In the other one he scored 56.40. In a final. Billy Norton doubled him. And here is my favorite. His two lowest scores since 2011 are 50.60 and 56.40, and both of them came in Week 16. This final is in Week 16."))
+    parts.append(gil(
+        "Olson won the league in 2005 as the Blind Squirrels. Since 2011 he is 2 and 3 in the winner's bracket. He lost a two-week semifinal to Dorsch by 4.93 in 2011 and the 2014 final to Norton, 96.98 to 79.40. He has no season on record from 2015 through 2025. He came back this year, went 9 and 4, and beat the second seed by 49.24."))
+    parts.append(boomer(
+        "Twenty-one years since the trophy. He scored 79.40 in a final and nobody saw him for eleven seasons. I have had grudges shorter than that. Now he walks back in, takes the third seed, and is one win from doing it again. And the man across from him was here for every one of those eleven years and has nothing to show for them."))
+    parts.append(gil(
+        "They have played seven times since 2011 and Lentz leads 4 and 3. The regular season is 3 and 3. The seventh game was the 2011 third place game, played over two weeks, which Lentz won 279.11 to 199.57. They have never played with the title on it. Their six one-week games were decided by an average of 26.32. Lentz won in Week 4 this year, 144.50 to 87.02, the biggest margin of the six and Olson's lowest score of the season."))
+    parts.append(boomer(
+        "They have met in the playoffs once. For third place. Fifteen years ago. Two men who go back to the CBS days of this league and have never played each other for anything that mattered. And in Week 4 Lentz beat him by 57. Remember that number. I am about to ignore it."))
+    parts.append(tape(
+        "Position by position, from the lineups that won the semifinals",
+        ["", "Lentz", "Olson"],
+        [
+            ("Quarterback", "Cam Ward 22.76", "Josh Allen 40.54"),
+            ("Running backs", "Chuba Hubbard 26.50, Kenneth Walker III 26.30", "Ashton Jeanty 20.50, Bhayshul Tuten 13.40"),
+            ("Receivers", "Tee Higgins 19.60, Nico Collins 6.20", "Christian Watson 14.60, Emeka Egbuka 3.10"),
+            ("Tight end", "Harold Fannin Jr. 16.90", "Trey McBride 10.10"),
+            ("Flex", "Javonte Williams 8.80", "Travis Etienne Jr. 12.90"),
+            ("Kicker", "Ka'imi Fairbairn 6.00", "Cam Little 12.00"),
+            ("Defense", "Commanders 12.00", "Chiefs 6.00"),
+            ("Total", "145.06", "133.14"),
+        ]))
+    parts.append(gil(
+        "From the lineups that won the semifinals, Lentz had the better of it at running back, 52.80 to 33.90, at receiver, 25.80 to 17.70, at tight end and on defense. Olson had it at quarterback, 40.54 to 22.76, in the flex and at kicker. Lentz has topped 140 in six of his fourteen games this season. Olson has done it three times. Aron Rogers plays Michael Smith for third place."))
+    parts.append(boomer(
+        "On paper it is Lentz. More points, the better record, four positions to three, and he already beat this man by 57. I am taking Olson. It is in ink, further down this page. Josh Allen has scored 83.68 in two weeks and he plays Friday in Denver. One player can win a one-game final, and Eric has that player. And I have seen what the other man does when there is a trophy in the room. 56.40."))
 
     # ================= THE WINNERS BRACKET
     parts.append("<h2 id=\"winners\">The Winner's Bracket</h2>")
@@ -159,13 +237,6 @@ def build():
     parts.append(gil(
         "Four new ones for Week 16, the last week of the season. The Texans and Eagles play Thursday night. Friday is Christmas, with the Packers at the Bears, the Bills at the Broncos, and the Rams at the Seahawks. The Bengals and Colts and the Commanders and Vikings play Saturday, and the Giants and Lions finish it Monday night."))
     parts.append(calls_list([c for c in CALLS if c[0] in WB]))
-
-    # ---- WINNER'S BRACKET: THE FINAL
-    parts.append('<h2 id="next">Winner\'s Bracket · The Final</h2>')
-    parts.append(gil(
-        "Spencer Lentz, the first seed, plays Eric Olson, the third seed, for the title. Lentz leads the lifetime series 4 and 3 and won 144.50 to 87.02 in Week 4. Lentz has never won this league. Olson won it in 2005. His last final was 2014, when he scored 79.40 and lost to Billy Norton. Aron Rogers plays Michael Smith for third place. A tie stands in this league."))
-    parts.append(boomer(
-        "One of them has never won this league and has been in it the whole time. The other one won it before some of these players were born and then left for eleven years. Somebody is ending a very long wait on the last weekend of December. I have made my pick. It is in ink, right above this, and I have been wrong about the first seed before."))
 
     # ---- HARDWARE
     parts.append('<h2 id="hardware">The Hardware</h2>')

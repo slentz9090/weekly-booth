@@ -33,9 +33,9 @@ CARDS = {
         "league": "Friends of Herb",
         "week": "Week 15 · Playoffs · 2026",
         "accent": BLUE,
-        "headline": "Aron Rogers Was The Second Seed. He Scored 83.90 In The Semifinal, The Lowest Score In The League.",
+        "headline": "Lentz Has Finished Second Four Times And Never Won. Olson Last Won In 2005. One Drought Ends Monday Night.",
         "owner": "Owner of the Week · Eric Olson, 133.14",
-        "worst": "Worst Owner · Aron Rogers, 83.90",
+        "worst": "The Final · Lentz v Olson, Week 16",
     },
     "dlffl-week-14.png": {
         "league": "Dewart Lake FFL",
