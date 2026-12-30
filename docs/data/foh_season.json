@@ -2,9 +2,9 @@
  "league": "foh",
  "leagueName": "Friends of Herb",
  "season": 2026,
- "throughWeek": 15,
- "updated": "2026-12-22",
- "note": "Week 15 published 2026-12-22, the playoff edition: the Scoreboard is split into The Winners Bracket and The Consolation Bracket. Boomer went 6 and 5 and is 76 and 77 on the season. The final is Week 16, Spencer Lentz against Eric Olson; Aron Rogers and Michael Smith play for third. Grade every call that resolves at the TOP of the next issue, right or wrong.",
+ "throughWeek": 16,
+ "updated": "2026-12-30",
+ "note": "Week 16 published 2026-12-30: the season is over. Eric Olson beat Spencer Lentz 119.50 to 100.30 in the final; Aron Rogers beat Michael Smith for third. Boomer went 5 and 6 in the last week and finished the season 81 and 83. No open calls remain.",
  "owners": {
   "Spencer Lentz": {
    "team": "Balls Deep",
@@ -271,14 +271,34 @@
       "startedPts": 8.8,
       "cost": 12.5
      }
+    },
+    {
+     "week": 16,
+     "score": 100.3,
+     "benchPoints": 15.24,
+     "optimal": 115.54,
+     "allPlayW": 5,
+     "allPlayL": 4,
+     "result": "lost",
+     "tier": "WINNERS_BRACKET",
+     "playoff": true,
+     "margin": 19.2,
+     "opponent": "Eric Olson",
+     "worstSit": {
+      "benched": "Trevor Lawrence",
+      "pts": 17.64,
+      "started": "Cam Ward",
+      "startedPts": 8.5,
+      "cost": 9.14
+     }
     }
    ],
    "totals": {
-    "pointsFor": 1973.46,
-    "benchPoints": 249.18,
-    "allPlayW": 92,
-    "allPlayL": 34,
-    "weeksPlayed": 15
+    "pointsFor": 2073.76,
+    "benchPoints": 264.42,
+    "allPlayW": 97,
+    "allPlayL": 38,
+    "weeksPlayed": 16
    },
    "awards": {
     "ownerOfWeek": [],
@@ -288,7 +308,8 @@
      12
     ],
     "sitOfWeek": [
-     8
+     8,
+     16
     ],
     "wasteOfWeek": [
      4,
@@ -548,19 +569,40 @@
       "startedPts": 3.1,
       "cost": 5.8
      }
+    },
+    {
+     "week": 16,
+     "score": 119.5,
+     "benchPoints": 25.7,
+     "optimal": 145.2,
+     "allPlayW": 7,
+     "allPlayL": 2,
+     "result": "won",
+     "tier": "WINNERS_BRACKET",
+     "playoff": true,
+     "margin": 19.2,
+     "opponent": "Spencer Lentz",
+     "worstSit": {
+      "benched": "Emeka Egbuka",
+      "pts": 18.9,
+      "started": "Jordan Addison",
+      "startedPts": 4.7,
+      "cost": 14.2
+     }
     }
    ],
    "totals": {
-    "pointsFor": 1752.14,
-    "benchPoints": 140.52,
-    "allPlayW": 79,
-    "allPlayL": 47,
-    "weeksPlayed": 15
+    "pointsFor": 1871.64,
+    "benchPoints": 166.22,
+    "allPlayW": 86,
+    "allPlayL": 49,
+    "weeksPlayed": 16
    },
    "awards": {
     "ownerOfWeek": [
      8,
-     15
+     15,
+     16
     ],
     "worstOwner": [],
     "startOfWeek": [
@@ -828,14 +870,34 @@
       "startedPts": 3.1,
       "cost": 14.8
      }
+    },
+    {
+     "week": 16,
+     "score": 137.92,
+     "benchPoints": 26.3,
+     "optimal": 164.22,
+     "allPlayW": 9,
+     "allPlayL": 0,
+     "result": "won",
+     "tier": "WINNERS_CONSOLATION_LADDER",
+     "playoff": true,
+     "margin": 76.98,
+     "opponent": "Michael Smith",
+     "worstSit": {
+      "benched": "George Pickens",
+      "pts": 26.3,
+      "started": "CeeDee Lamb",
+      "startedPts": 9.2,
+      "cost": 17.1
+     }
     }
    ],
    "totals": {
-    "pointsFor": 1814.16,
-    "benchPoints": 130.88,
-    "allPlayW": 78,
+    "pointsFor": 1952.08,
+    "benchPoints": 157.18,
+    "allPlayW": 87,
     "allPlayL": 48,
-    "weeksPlayed": 15
+    "weeksPlayed": 16
    },
    "awards": {
     "ownerOfWeek": [
@@ -848,7 +910,8 @@
     ],
     "startOfWeek": [
      7,
-     10
+     10,
+     16
     ],
     "sitOfWeek": [
      9,
@@ -1118,14 +1181,34 @@
       "startedPts": 0,
       "cost": 15.7
      }
+    },
+    {
+     "week": 16,
+     "score": 74.22,
+     "benchPoints": 31.1,
+     "optimal": 105.32,
+     "allPlayW": 0,
+     "allPlayL": 0,
+     "result": "bye",
+     "tier": "LOSERS_CONSOLATION_LADDER",
+     "playoff": true,
+     "margin": 0.0,
+     "opponent": null,
+     "worstSit": {
+      "benched": "Garrett Wilson",
+      "pts": 24.1,
+      "started": "Drake London",
+      "startedPts": 0,
+      "cost": 24.1
+     }
     }
    ],
    "totals": {
-    "pointsFor": 1336.32,
-    "benchPoints": 193.92,
+    "pointsFor": 1410.54,
+    "benchPoints": 225.02,
     "allPlayW": 32,
     "allPlayL": 85,
-    "weeksPlayed": 15
+    "weeksPlayed": 16
    },
    "awards": {
     "ownerOfWeek": [
@@ -1388,14 +1471,34 @@
       "startedPts": 0,
       "cost": 8.5
      }
+    },
+    {
+     "week": 16,
+     "score": 123.08,
+     "benchPoints": 13.3,
+     "optimal": 136.38,
+     "allPlayW": 8,
+     "allPlayL": 1,
+     "result": "won",
+     "tier": "LOSERS_CONSOLATION_LADDER",
+     "playoff": true,
+     "margin": 48.78,
+     "opponent": "Ryan Kelly",
+     "worstSit": {
+      "benched": "Tyler Warren",
+      "pts": 17.8,
+      "started": "Quinshon Judkins",
+      "startedPts": 4.5,
+      "cost": 13.3
+     }
     }
    ],
    "totals": {
-    "pointsFor": 1977.64,
-    "benchPoints": 142.5,
-    "allPlayW": 85,
-    "allPlayL": 41,
-    "weeksPlayed": 15
+    "pointsFor": 2100.72,
+    "benchPoints": 155.8,
+    "allPlayW": 93,
+    "allPlayL": 42,
+    "weeksPlayed": 16
    },
    "awards": {
     "ownerOfWeek": [
@@ -1674,14 +1777,34 @@
       "startedPts": 1.4,
       "cost": 13.3
      }
+    },
+    {
+     "week": 16,
+     "score": 74.3,
+     "benchPoints": 11.8,
+     "optimal": 86.1,
+     "allPlayW": 3,
+     "allPlayL": 6,
+     "result": "lost",
+     "tier": "LOSERS_CONSOLATION_LADDER",
+     "playoff": true,
+     "margin": 48.78,
+     "opponent": "Matt Davis",
+     "worstSit": {
+      "benched": "Jakobi Meyers",
+      "pts": 13.6,
+      "started": "Cam Skattebo",
+      "startedPts": 3.3,
+      "cost": 10.3
+     }
     }
    ],
    "totals": {
-    "pointsFor": 1381.72,
-    "benchPoints": 166.52,
-    "allPlayW": 36,
-    "allPlayL": 81,
-    "weeksPlayed": 15
+    "pointsFor": 1456.02,
+    "benchPoints": 178.32,
+    "allPlayW": 39,
+    "allPlayL": 87,
+    "weeksPlayed": 16
    },
    "awards": {
     "ownerOfWeek": [
@@ -1949,14 +2072,34 @@
       "startedPts": 6.4,
       "cost": 2.9
      }
+    },
+    {
+     "week": 16,
+     "score": 103.18,
+     "benchPoints": 6.38,
+     "optimal": 109.56,
+     "allPlayW": 6,
+     "allPlayL": 3,
+     "result": "won",
+     "tier": "LOSERS_CONSOLATION_LADDER",
+     "playoff": true,
+     "margin": 31.48,
+     "opponent": "Bob Dorsch",
+     "worstSit": {
+      "benched": "Kyle Monangai",
+      "pts": 7.3,
+      "started": "Luther Burden III",
+      "startedPts": 3.7,
+      "cost": 3.6
+     }
     }
    ],
    "totals": {
-    "pointsFor": 1912.46,
-    "benchPoints": 202.84,
-    "allPlayW": 81,
-    "allPlayL": 45,
-    "weeksPlayed": 15
+    "pointsFor": 2015.64,
+    "benchPoints": 209.22,
+    "allPlayW": 87,
+    "allPlayL": 48,
+    "weeksPlayed": 16
    },
    "awards": {
     "ownerOfWeek": [
@@ -2226,14 +2369,34 @@
      "playoff": true,
      "margin": 10.12,
      "opponent": "Aaron Jezioro"
+    },
+    {
+     "week": 16,
+     "score": 71.7,
+     "benchPoints": 12.4,
+     "optimal": 84.1,
+     "allPlayW": 2,
+     "allPlayL": 7,
+     "result": "lost",
+     "tier": "LOSERS_CONSOLATION_LADDER",
+     "playoff": true,
+     "margin": 31.48,
+     "opponent": "Rahul Pahuja",
+     "worstSit": {
+      "benched": "Jalen Coker",
+      "pts": 12.3,
+      "started": "DeVonta Smith",
+      "startedPts": 5.9,
+      "cost": 6.4
+     }
     }
    ],
    "totals": {
-    "pointsFor": 1680.26,
-    "benchPoints": 202.9,
-    "allPlayW": 62,
-    "allPlayL": 64,
-    "weeksPlayed": 15
+    "pointsFor": 1751.96,
+    "benchPoints": 215.3,
+    "allPlayW": 64,
+    "allPlayL": 71,
+    "weeksPlayed": 16
    },
    "awards": {
     "ownerOfWeek": [
@@ -2513,14 +2676,34 @@
       "startedPts": 6.6,
       "cost": 2.1
      }
+    },
+    {
+     "week": 16,
+     "score": 89.24,
+     "benchPoints": 12.1,
+     "optimal": 101.34,
+     "allPlayW": 4,
+     "allPlayL": 5,
+     "result": "won",
+     "tier": "LOSERS_CONSOLATION_LADDER",
+     "playoff": true,
+     "margin": 33.3,
+     "opponent": "Aaron Jezioro",
+     "worstSit": {
+      "benched": "RJ Harvey",
+      "pts": 10.7,
+      "started": "Stefon Diggs",
+      "startedPts": 1.2,
+      "cost": 9.5
+     }
     }
    ],
    "totals": {
-    "pointsFor": 1339.96,
-    "benchPoints": 172.8,
-    "allPlayW": 26,
-    "allPlayL": 91,
-    "weeksPlayed": 15
+    "pointsFor": 1429.2,
+    "benchPoints": 184.9,
+    "allPlayW": 30,
+    "allPlayL": 96,
+    "weeksPlayed": 16
    },
    "awards": {
     "ownerOfWeek": [],
@@ -2787,20 +2970,42 @@
       "startedPts": 7.5,
       "cost": 17
      }
+    },
+    {
+     "week": 16,
+     "score": 60.94,
+     "benchPoints": 73.24,
+     "optimal": 134.18,
+     "allPlayW": 1,
+     "allPlayL": 8,
+     "result": "lost",
+     "tier": "WINNERS_CONSOLATION_LADDER",
+     "playoff": true,
+     "margin": 76.98,
+     "opponent": "Aron Rogers",
+     "worstSit": {
+      "benched": "Samaje Perine",
+      "pts": 32.1,
+      "started": "Mike Evans",
+      "startedPts": 0,
+      "cost": 32.1
+     }
     }
    ],
    "totals": {
-    "pointsFor": 1619.2,
-    "benchPoints": 119.96,
-    "allPlayW": 55,
-    "allPlayL": 71,
-    "weeksPlayed": 15
+    "pointsFor": 1680.14,
+    "benchPoints": 193.2,
+    "allPlayW": 56,
+    "allPlayL": 79,
+    "weeksPlayed": 16
    },
    "awards": {
     "ownerOfWeek": [
      4
     ],
-    "worstOwner": [],
+    "worstOwner": [
+     16
+    ],
     "startOfWeek": [
      11
     ],
@@ -3070,14 +3275,34 @@
       "startedPts": 1.1,
       "cost": 16.4
      }
+    },
+    {
+     "week": 16,
+     "score": 55.94,
+     "benchPoints": 43.8,
+     "optimal": 99.74,
+     "allPlayW": 0,
+     "allPlayL": 9,
+     "result": "lost",
+     "tier": "LOSERS_CONSOLATION_LADDER",
+     "playoff": true,
+     "margin": 33.3,
+     "opponent": "Billy Norton",
+     "worstSit": {
+      "benched": "Braelon Allen",
+      "pts": 21.5,
+      "started": "Chase Brown",
+      "startedPts": 0,
+      "cost": 21.5
+     }
     }
    ],
    "totals": {
-    "pointsFor": 1565.48,
-    "benchPoints": 273.24,
+    "pointsFor": 1621.42,
+    "benchPoints": 317.04,
     "allPlayW": 49,
-    "allPlayL": 68,
-    "weeksPlayed": 15
+    "allPlayL": 77,
+    "weeksPlayed": 16
    },
    "awards": {
     "ownerOfWeek": [],
@@ -3093,7 +3318,8 @@
      15
     ],
     "wasteOfWeek": [
-     2
+     2,
+     16
     ]
    }
   }
@@ -5735,14 +5961,15 @@
    "owner": "Eric Olson",
    "call": "Eric Olson beats Spencer Lentz for the title.",
    "resolvesWeek": 16,
-   "graded": null,
-   "correct": null,
+   "graded": 16,
+   "correct": true,
    "check": {
     "type": "h2h",
     "winner": "Eric Olson",
     "loser": "Spencer Lentz",
     "week": 16
-   }
+   },
+   "evidence": "Eric Olson beat Spencer Lentz by 19.20"
   },
   {
    "n": 155,
@@ -5751,15 +5978,16 @@
    "owner": "Spencer Lentz",
    "call": "Kenneth Walker III clears 18 for Spencer Lentz.",
    "resolvesWeek": 16,
-   "graded": null,
-   "correct": null,
+   "graded": 16,
+   "correct": false,
    "check": {
     "type": "playerAtLeast",
     "owner": "Spencer Lentz",
     "week": 16,
     "player": "Kenneth Walker III",
     "value": 18
-   }
+   },
+   "evidence": "Kenneth Walker III scored 15.60"
   },
   {
    "n": 156,
@@ -5768,14 +5996,15 @@
    "owner": "Aron Rogers",
    "call": "Aron Rogers beats Michael Smith for third place.",
    "resolvesWeek": 16,
-   "graded": null,
-   "correct": null,
+   "graded": 16,
+   "correct": true,
    "check": {
     "type": "h2h",
     "winner": "Aron Rogers",
     "loser": "Michael Smith",
     "week": 16
-   }
+   },
+   "evidence": "Aron Rogers beat Michael Smith by 76.98"
   },
   {
    "n": 157,
@@ -5784,14 +6013,15 @@
    "owner": "Michael Smith",
    "call": "Khalil Shakir starts for Michael Smith in Week 16.",
    "resolvesWeek": 16,
-   "graded": null,
-   "correct": null,
+   "graded": 16,
+   "correct": false,
    "check": {
     "type": "startsPlayer",
     "owner": "Michael Smith",
     "week": 16,
     "player": "Khalil Shakir"
-   }
+   },
+   "evidence": "Khalil Shakir did not start for Michael Smith"
   },
   {
    "n": 158,
@@ -5800,14 +6030,15 @@
    "owner": "Rahul Pahuja",
    "call": "Rahul Pahuja beats Bob Dorsch.",
    "resolvesWeek": 16,
-   "graded": null,
-   "correct": null,
+   "graded": 16,
+   "correct": true,
    "check": {
     "type": "h2h",
     "winner": "Rahul Pahuja",
     "loser": "Bob Dorsch",
     "week": 16
-   }
+   },
+   "evidence": "Rahul Pahuja beat Bob Dorsch by 31.48"
   },
   {
    "n": 159,
@@ -5816,14 +6047,15 @@
    "owner": "Bob Dorsch",
    "call": "Bob Dorsch leaves under 10 on his bench in Week 16.",
    "resolvesWeek": 16,
-   "graded": null,
-   "correct": null,
+   "graded": 16,
+   "correct": false,
    "check": {
     "type": "benchUnder",
     "owner": "Bob Dorsch",
     "week": 16,
     "value": 10
-   }
+   },
+   "evidence": "left 12.40 behind"
   },
   {
    "n": 160,
@@ -5832,14 +6064,15 @@
    "owner": "Matt Davis",
    "call": "Matt Davis beats Ryan Kelly.",
    "resolvesWeek": 16,
-   "graded": null,
-   "correct": null,
+   "graded": 16,
+   "correct": true,
    "check": {
     "type": "h2h",
     "winner": "Matt Davis",
     "loser": "Ryan Kelly",
     "week": 16
-   }
+   },
+   "evidence": "Matt Davis beat Ryan Kelly by 48.78"
   },
   {
    "n": 161,
@@ -5848,15 +6081,16 @@
    "owner": "Ryan Kelly",
    "call": "Caleb Williams clears 20 for Ryan Kelly.",
    "resolvesWeek": 16,
-   "graded": null,
-   "correct": null,
+   "graded": 16,
+   "correct": false,
    "check": {
     "type": "playerAtLeast",
     "owner": "Ryan Kelly",
     "week": 16,
     "player": "Caleb Williams",
     "value": 20
-   }
+   },
+   "evidence": "Caleb Williams scored 9.40"
   },
   {
    "n": 162,
@@ -5865,14 +6099,15 @@
    "owner": "Aaron Jezioro",
    "call": "Brock Bowers starts for Aaron Jezioro in Week 16.",
    "resolvesWeek": 16,
-   "graded": null,
-   "correct": null,
+   "graded": 16,
+   "correct": false,
    "check": {
     "type": "startsPlayer",
     "owner": "Aaron Jezioro",
     "week": 16,
     "player": "Brock Bowers"
-   }
+   },
+   "evidence": "Brock Bowers did not start for Aaron Jezioro"
   },
   {
    "n": 163,
@@ -5881,14 +6116,15 @@
    "owner": "Billy Norton",
    "call": "Billy Norton beats Aaron Jezioro.",
    "resolvesWeek": 16,
-   "graded": null,
-   "correct": null,
+   "graded": 16,
+   "correct": true,
    "check": {
     "type": "h2h",
     "winner": "Billy Norton",
     "loser": "Aaron Jezioro",
     "week": 16
-   }
+   },
+   "evidence": "Billy Norton beat Aaron Jezioro by 33.30"
   },
   {
    "n": 164,
@@ -5897,21 +6133,22 @@
    "owner": "Michael Turner",
    "call": "Michael Turner scores 90 or more on the bye.",
    "resolvesWeek": 16,
-   "graded": null,
-   "correct": null,
+   "graded": 16,
+   "correct": false,
    "check": {
     "type": "scoreAtLeast",
     "owner": "Michael Turner",
     "week": 16,
     "value": 90
-   }
+   },
+   "evidence": "scored 74.22"
   }
  ],
  "record": {
-  "graded": 153,
-  "right": 76,
-  "wrong": 77,
-  "open": 11
+  "graded": 164,
+  "right": 81,
+  "wrong": 83,
+  "open": 0
  },
  "usedInsights": [
   {
