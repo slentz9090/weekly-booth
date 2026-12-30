@@ -14,29 +14,29 @@ from compute import DATA, load
 DOCS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "docs")
 SITE = "https://slentz9090.github.io/weekly-booth"
 
-WK = int(os.environ.get("WEEK", "15"))
+WK = int(os.environ.get("WEEK", "16"))
 
 HEAD = {
     "dlffl": {
         "league": "Dewart Lake FFL",
-        "headline": "DA Outscored Three Of The Four Playoff Teams This Week. He Is Playing For Fifth Place.",
+        "headline": "Kent Frenger Lost Week 16 By 35.80 And Made The Final Anyway. He Plays Spencer Lentz For The Title Over The Next Two Weeks.",
         "accent": "var(--gold)",
         "meta": "12 teams · snake · 0.5 PPR",
-        "note": ("Owner of the Week: Kent Frenger, 171.54. "
-                 "Worst Owner: Doug Fields, 79.18, with 29.90 left on his bench."),
-        "date": "December 22, 2026",
-        "sub": "The playoff edition: the Winner's Bracket at the halfway mark, the Toilet Bowl in its own half of the page, five pieces of hardware, the Bench Ledger, and twelve calls graded in public.",
+        "note": ("Owner of the Week: Spencer Lentz, 120.86. "
+                 "Worst Owner: Ryan Reed, 71.78, the low score of the week in a round he won."),
+        "date": "December 30, 2026",
+        "sub": "The final is set: the tale of the tape for Lentz and Frenger, both two-week semifinals, the Toilet Bowl, five pieces of hardware, the Bench Ledger, and twelve calls graded in public.",
     },
     "foh": {
         "league": "Friends of Herb",
-        "headline": "Lentz Has Finished Second Four Times And Never Won. Olson Last Won In 2005. One Drought Ends Monday Night.",
+        "headline": "Eric Olson Was Gone For Eleven Seasons. He Came Back And Won The Title. Spencer Lentz Finished Second For The Fifth Time.",
         "accent": "var(--blue)",
         "indexAccent": "var(--gold)",
         "meta": "11 teams · auction · 0.5 PPR",
-        "note": ("Owner of the Week: Eric Olson, 133.14. Worst Owner: "
-                 "Aron Rogers, 83.90, in a semifinal."),
-        "date": "December 22, 2026",
-        "sub": "The playoff edition: the Winner's Bracket, the Toilet Bowl in its own half of the page, the Freiermuth Rule, the finalists, and eleven calls graded in public.",
+        "note": ("Owner of the Week: Eric Olson, 119.50, the champion. Worst Owner: "
+                 "Michael Smith, 60.94, with 73.24 left on his bench."),
+        "date": "December 30, 2026",
+        "sub": "The last issue of the season: the title game, third place, the Toilet Bowl, the Freiermuth Rule, the final Bench Ledger, and the last eleven calls graded in public.",
     },
 }
 
@@ -50,44 +50,49 @@ EXTRA_CARDS = {
 }
 
 TEASERS = {
-    "dlffl": """IT'S THE PLAYOFFS. Week 15 Booth is up.
+    "dlffl": """THE FINAL IS SET!!!! Week 16 Booth is up.
 
-Nobody is through. Nobody is dead. Two-week rounds, one week left, and all of it gets settled by Monday night.
+Lentz vs Frenger for the Dewart Lake title. Two weeks, Weeks 17 and 18, and it starts Thursday night.
+
+Lentz: four titles, none since 2019. A fifth ties Casey for the most ever.
+Frenger: defending champ, trying to go back to back. Only Casey has done that.
+They have played 28 times and for the title once. Their one two-week game in the Winner's Bracket went to Frenger by 47.
+Hubbard, JSN and Bowers on one side. Walker, Chase and Caleb Williams on the other. Higgins and Chase are both in Thursday night's game.
 
 WINNER'S BRACKET
-Frenger hung 171.54 on the two seed. Cavender is down 59 and needs the week of his life.
-Lentz is up 19.04 on Reisert. Gibbs goes last, Monday night in Detroit, and he has topped 30 in three of his last five. Lentz gets Hubbard, JSN and Bowers first. Whoever blinks is done.
+Frenger 262.24, Cavender 238.80. Cavender won the week by 35.80 and left Samaje Perine's 33.10 on his bench. He lost the round by 23.44.
+Lentz 253.26, Reisert 202.46.
+Third place: Cavender vs Reisert.
 
 TOILET BOWL
-DA dropped 151.14 down here. More than three of the four playoff teams. For fifth place.
-Hershberger started a QB who was out and had no backup on the roster. Casey still only leads him by 6.36.
-Doug Fields has two quarterbacks and has picked the wrong one three weeks running.
+DA put up 259.24 over two weeks, more than Lentz, and beat Fields by 96.
+Reed had the lowest score in the league and advanced anyway.
+Casey started a tight end and a kicker who scored zero and still beat Hershberger.
+Mama Beth benched Mahomes for a QB she signed this week and was right by 10.68.
 
-Boomer went 6 and 6 and bet against first place again. Go read what he said about you.
+Boomer went 1 and 11 and still picked against Lentz in the final. Go read what he said about you.
 
-{site}/dlffl/week-15.html
+{site}/dlffl/week-16.html
 """,
-    "foh": """THE FINAL IS SET. Lentz vs Olson for the Friends of Herb title.
+    "foh": """WE HAVE A CHAMPION. Eric Olson wins the Friends of Herb title.
 
-Lentz: zero titles. Runner-up four times (2009, 2010, 2012, 2022). Third four times. 7 and 11 in the playoffs since 2011. Lost last year's semifinal by 1.68.
+Olson 119.50, Lentz 100.30.
 
-Olson: won it in 2005. Lost the 2014 final with 79.40 and was not seen again until this year. First season back and he is playing for it.
+Olson: first title since 2005. Gone eleven seasons, came back, took the three seed and won the whole thing. Josh Allen 32.14.
 
-Head to head: Lentz 4, Olson 3. Never once with the title on it. Week 4 this year went to Lentz, 144.50 to 87.02.
+Lentz: second place for the fifth time (2009, 2010, 2012, 2022, 2026). Nine top-three finishes, zero titles. 0 and 3 in finals since 2011. He cut Mahomes, benched Lawrence and started Cam Ward, who scored 8.50. Boomer had a lot to say about it.
 
-One drought ends Monday night. Boomer is taking Olson.
-
-WINNER'S BRACKET
-Lentz 145.06, Smith 98.44.
-Olson 133.14, Rogers 83.90. Rogers was the two seed and put up the lowest score in the league.
-Third place: Rogers vs Smith.
+Third place: Rogers 137.92, Smith 60.94. Smith's bench outscored his lineup, 100.08 to 60.94.
 
 TOILET BOWL
-Davis started a guy who did not play, for the second week in a row. He lost to Pahuja by 8.12 with 8.50 sitting on his bench.
-Jezioro had three bench swaps that each win his game. He made none of them and lost to Dorsch by 10.12.
-Kelly hung 124.54 on Turner. Norton had the bye.
+Pahuja beat the defending champ by 31.48.
+Davis finished with the most points in the league and no playoff spot.
+Jezioro started two guys who did not play and left 43.80 on his bench.
+Kelly had two kickers who combined for minus 2. Turner had the bye.
 
-{site}/foh/week-15.html
+Boomer called the final in ink and finishes the year 81 and 83. Last Booth of the season.
+
+{site}/foh/week-16.html
 """,
 }
 

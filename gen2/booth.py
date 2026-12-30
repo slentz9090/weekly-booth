@@ -297,6 +297,27 @@ def halftime_tiles(tiles):
     return '<div class="ht">' + "".join(f"<div><b>{esc(b)}</b><span>{c}</span></div>" for b, c in tiles) + "</div>"
 
 
+# Tale Of The Tape table (moved here from foh_wk15.py in Week 16 so both leagues can use it).
+def tape(caption, head, rows, note=None):
+    th = "".join(f'<th scope="col">{esc(h)}</th>' for h in head)
+    trs = "".join(
+        f'<tr><th scope="row">{esc(r[0])}</th>' + "".join(f"<td>{esc(c)}</td>" for c in r[1:]) + "</tr>"
+        for r in rows)
+    extra = f'<p class="mc-note">{note}</p>' if note else ""
+    return (f'<table class="tape"><caption>{esc(caption)}</caption><thead><tr>{th}</tr></thead>'
+            f"<tbody>{trs}</tbody></table>{extra}")
+
+
+TAPE_CSS = (
+    "<style>.tape{width:100%;border-collapse:collapse;margin:0 0 14px;font-size:15px}"
+    ".tape caption{text-align:left;font-weight:700;padding:0 0 6px}"
+    ".tape th,.tape td{padding:7px 8px 7px 0;border-bottom:1px solid var(--hair);text-align:left;vertical-align:top}"
+    ".tape thead th{font-size:12px;text-transform:uppercase;letter-spacing:.04em}"
+    ".tape td{width:34%}.tape tbody th{font-weight:600}"
+    "@media (max-width:380px){.tape{font-size:13.5px}}</style>"
+)
+
+
 def spotlight(kicker, who, sub, tiles):
     """THE OWNER SPOTLIGHT header block (added Week 8): kicker line, the owner, a sub line, and the
     big-number tiles (same markup as the Week 7 tiles). The dialogue follows outside the block."""

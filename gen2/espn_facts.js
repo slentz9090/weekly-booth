@@ -65,13 +65,22 @@ async function boothFacts(league, week) {
   d.teams.forEach(t => { T[t.id] = { name: t.name || `${t.location} ${t.nickname}`, owner: members[(t.owners || [])[0]], t }; });
   const slotCounts = d.settings.rosterSettings.lineupSlotCounts;
 
-  const games = d.schedule.filter(m => m.matchupPeriodId === week);
+  // Playoff mode (committed Week 16, 2026-12-30). A matchup period can span several scoring
+  // periods (Dewart Lake playoff rounds are two weeks). `week` is always the NFL scoring period;
+  // the matchup period is looked up from the league's own schedule settings.
+  const mpMap = (d.settings.scheduleSettings || {}).matchupPeriods || {};
+  let mp = week, mpWeeks = [week];
+  for (const [k, v] of Object.entries(mpMap)) if ((v || []).includes(week)) { mp = +k; mpWeeks = v.slice().sort((a, b) => a - b); }
+  const lastOfRound = mpWeeks[mpWeeks.length - 1] === week;
+  const games = d.schedule.filter(m => m.matchupPeriodId === mp);
   const undecided = games.filter(m => m.away && m.winner === 'UNDECIDED');
-  if (undecided.length) throw new Error(`Week ${week} not final: ${undecided.length} matchup(s) UNDECIDED`);
+  if (undecided.length && lastOfRound) throw new Error(`Week ${week} not final: ${undecided.length} matchup(s) UNDECIDED`);
+  const wkPts = (s, w) => ((s.pointsByScoringPeriod || {})[w] || 0);
+  const roundPts = s => mpWeeks.reduce((a, w) => a + wkPts(s, w), 0);
 
   // per team, from the week's roster
   const per = {};
-  const sideScore = s => (s.totalPoints || s.totalPointsLive || 0);
+  const sideScore = s => (mpWeeks.length > 1 ? wkPts(s, week) : (s.totalPoints || s.totalPointsLive || 0));
   for (const m of games) {
     for (const side of [m.home, m.away]) {
       if (!side) continue;
@@ -133,17 +142,36 @@ async function boothFacts(league, week) {
     const hs = sideScore(m.home), as = sideScore(m.away);
     const win = m.winner === 'HOME' ? h : m.winner === 'AWAY' ? a : null;
     const lose = win === h ? a : win === a ? h : null;
-    return {
+    const ht = r2(roundPts(m.home)), at = r2(roundPts(m.away));
+    const out = {
       homeId: h.teamId, home: h.name, homeOwner: h.owner, homeScore: r2(hs),
       awayId: a.teamId, away: a.name, awayOwner: a.owner, awayScore: r2(as),
       winnerId: win ? win.teamId : null, winner: win ? win.name : null, loserId: lose ? lose.teamId : null,
       margin: r2(Math.abs(hs - as)),
+      tier: m.playoffTierType || 'NONE', decided: m.winner !== 'UNDECIDED',
+      leaderId: ht === at ? null : (ht > at ? h.teamId : a.teamId),
     };
+    if (mpWeeks.length > 1) {
+      // homeScore / awayScore / margin are THIS WEEK only (the calls are checked on them).
+      // The round is decided on the totals; winnerId follows ESPN (bench points break a tie).
+      out.round = { mp, weeks: mpWeeks, homeTotal: ht, awayTotal: at, totalMargin: r2(Math.abs(ht - at)),
+        homeByWeek: Object.fromEntries(mpWeeks.map(w => [w, r2(wkPts(m.home, w))])),
+        awayByWeek: Object.fromEntries(mpWeeks.map(w => [w, r2(wkPts(m.away, w))])) };
+    }
+    return out;
   });
   const byes = games.filter(m => !m.away).map(m => {
     const t = per[m.home.teamId];
-    return { teamId: t.teamId, name: t.name, owner: t.owner, score: t.score };
+    return { teamId: t.teamId, name: t.name, owner: t.owner, score: t.score, tier: m.playoffTierType || 'NONE' };
   });
+  const firstPlayoffMp = (d.settings.scheduleSettings || {}).matchupPeriodCount + 1 || 15;
+  const bracket = d.schedule.filter(m => m.matchupPeriodId >= firstPlayoffMp).map(m => ({
+    mp: m.matchupPeriodId, tier: m.playoffTierType || 'NONE',
+    home: m.home ? T[m.home.teamId].owner : null, away: m.away ? T[m.away.teamId].owner : null,
+    homePts: m.home ? (m.home.pointsByScoringPeriod || {}) : {}, awayPts: m.away ? (m.away.pointsByScoringPeriod || {}) : {},
+    homeTotal: m.home ? r2(m.home.totalPoints || 0) : null, awayTotal: m.away ? r2(m.away.totalPoints || 0) : null,
+    winner: m.winner,
+  }));
 
   const standings = d.teams.map(t => {
     const o = t.record.overall, p = per[t.id];
@@ -172,9 +200,11 @@ async function boothFacts(league, week) {
     dropped: (x.items || []).filter(i => i.type === 'DROP').map(i => info[i.playerId] || { n: String(i.playerId), pos: '?', pts: 0 }),
   }));
 
-  const nextWeek = d.schedule.filter(m => m.matchupPeriodId === week + 1).map(m => ({
+  const nextMp = lastOfRound ? mp + 1 : mp;
+  const nextWeek = d.schedule.filter(m => m.matchupPeriodId === nextMp && m.home).map(m => ({
     home: T[m.home.teamId].name, homeOwner: T[m.home.teamId].owner,
     away: m.away ? T[m.away.teamId].name : null, awayOwner: m.away ? T[m.away.teamId].owner : null,
+    tier: m.playoffTierType || 'NONE', mp: nextMp, weeks: mpMap[nextMp] || [nextMp],
   }));
 
   const played = matchups.flatMap(m => [
@@ -186,6 +216,7 @@ async function boothFacts(league, week) {
 
   return {
     league, leagueId: id, leagueName, week, generatedAt: new Date().toISOString(),
+    matchupPeriod: mp, roundWeeks: mpWeeks, bracket,
     matchups, byes, perTeam: Object.values(per), standings, moves, nextWeek, high, low, biggestMargin, closest,
   };
 }

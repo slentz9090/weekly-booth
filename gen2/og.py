@@ -21,6 +21,22 @@ TX = "#e6eaf0"
 MUT = "#9aa4b2"
 
 CARDS = {
+    "dlffl-week-16.png": {
+        "league": "Dewart Lake FFL",
+        "week": "Week 16 · Playoffs · 2026",
+        "accent": GOLD,
+        "headline": "Kent Frenger Lost Week 16 By 35.80 And Made The Final Anyway. He Plays Spencer Lentz For The Title Over The Next Two Weeks.",
+        "owner": "The Final · Lentz v Frenger, Weeks 17 and 18",
+        "worst": "Worst Owner · Ryan Reed, 71.78",
+    },
+    "foh-week-16.png": {
+        "league": "Friends of Herb",
+        "week": "Week 16 · The Final · 2026",
+        "accent": BLUE,
+        "headline": "Eric Olson Was Gone For Eleven Seasons. He Came Back And Won The Title. Spencer Lentz Finished Second For The Fifth Time.",
+        "owner": "Champion · Eric Olson, 119.50 to 100.30",
+        "worst": "Worst Owner · Michael Smith, 60.94",
+    },
     "dlffl-week-15.png": {
         "league": "Dewart Lake FFL",
         "week": "Week 15 · Playoffs · 2026",
@@ -116,5 +132,8 @@ def card(name, spec):
 
 
 if __name__ == "__main__":
+    import sys
+    only = sys.argv[1:]          # e.g. python3 og.py dlffl-week-16.png foh-week-16.png
     for n, s in CARDS.items():
-        card(n, s)
+        if not only or n in only:
+            card(n, s)
